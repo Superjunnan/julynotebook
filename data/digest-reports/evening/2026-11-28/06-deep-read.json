@@ -1,0 +1,386 @@
+{
+  "run_date": "2026-11-28",
+  "selected_topic_ids": [
+    41,
+    45,
+    5,
+    7,
+    21,
+    8,
+    40,
+    46,
+    17,
+    18,
+    13,
+    31,
+    25,
+    9,
+    11,
+    10
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 17,
+    "expanded_added": 3,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 19,
+  "materials_by_source": {
+    "Latent Space": 1,
+    "AITNT 资讯": 7,
+    "Hugging Face Papers": 9,
+    "Hugging Face Posts": 1,
+    "量子位": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 45,
+      "topic_title": "Qwen3.8-27B MLX量化",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/hletrd/772317292121160",
+          "title": "Qwen3.8-27B in MLX, text only: and At 8-bit (28.58 GB), KL against BF16 is 0.00038 on WikiText-2, 0.00024 on held-out text and 0.00178 on chat text. The 4-bit is 15.13 GB. There is also an Uncensored variant (refusal direction removed) in MLX 4-bit and 8-bit: Xylolabs/Qwen3.8-27B-Uncensored-MLX-4bit.",
+          "pub_date": "2026-11-28",
+          "content": "Qwen3.8-27B in MLX, text only: Xylolabs/Qwen3.8-27B-MLX-8bit and Xylolabs/Qwen3.8-27B-MLX-4bitAt 8-bit (28.58 GB), KL against BF16 is 0.00038 on WikiText-2, 0.00024 on held-out text and 0.00178 on chat text. The 4-bit is 15.13 GB.There is also an Uncensored variant (refusal direction removed) in MLX 4-bit and 8-bit: Xylolabs/Qwen3.8-27B-Uncensored-MLX-4bit."
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_title": "Anthropic调研AI应用价值",
+      "topic_type": "news",
+      "cross_source_score": 58,
+      "mention_count": 2,
+      "source_count": 1,
+      "member_count": 2,
+      "refs": [
+        2,
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 2,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31690",
+          "title": "「离营收越近，模型越难做好」Anthropic调研300个AI应用的真相",
+          "pub_date": "2026-11-28",
+          "content": "Anthropic访谈了58家企业客户，调研了近300个AI应用场景，并对其中140个AI开发的软件项目进行了分析，我从原文中提炼了10条核心结论。 1. AI应用创造价值的方式是增产，而非降本 受访者反馈的绝大多数AI应用，在于提升企业产出创造价值，而非降成本。在增产类场景中，一半来自AI提速、扩大原有业务规模，另一半来自提升产品服务质量，或创造全新产品。 2. 离营收越近的环节，模型越难做好 AI 在coding、数据处理、文档整理等内部任务上已经表现出很强的能力，但越接近销售、客户关系、产品战略等直接影响营收的环节，越依赖复杂的业务判断和组织协作。企业可能很快就能开发出一个产品，却迟迟无法完成上线；也可能提高了生产效率，却发现营销和销售跟不上。 3. 高价值场景都伴随着大范围组织重构 数据分析、制作PPT等很多轻量级应用可以直接嵌入工作流，但业务价值普遍不高。反而是那些需要改变工作流程、调整岗位职责的项目，更容易产生重大经济价值。 多名受访者将AI的应用本质上描述为组织变革的挑战：扁平化组织、调整汇报关系或裁撤职能部门。 AI拉平了部分技术差距，却正在放大组织能力的差距。 AI应用场景按业务价值、组织变革程度两个维度划分，横轴（X）组织变革程度 0–100，纵轴（Y）企业自评业务价值 0–100，r = +0.39说明中等正相关。 4."
+        },
+        {
+          "ref_id": 3,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31712",
+          "title": "200亿美元…史上最贵AI自媒体",
+          "pub_date": "2026-11-28",
+          "content": "200亿美元。 这可能是有史以来，ROI（投资回报率）最高的个人博客。 作者叫Chris Olah，没有本科学位，没有博士头衔，甚至连大一都没读完就搞自媒体去了。 但如今，他是硅谷AI第一股——Anthropic的联创。 18岁从多伦多大学退学，此后，他拿着硅谷创投教父彼得·蒂尔（Peter Thiel）给的10万美元「辍学奖金」，开始在个人网站colah.github.io上手搓机器学习科普文章。 这些图文并茂的博客，火遍了全球各大顶级AI实验室。 甚至连前谷歌二进制能力者Jeff Dean都曾亲自下场捞人，点名要招他当实习生。 如今，随着Anthropic敲钟纳斯达克，Olah 身价一度超过200亿。 而这位联合创始人的草莽故事，也开始在X病毒式传。 原帖作者感慨万千地总结道： 零学位，仅仅是一个优秀的博客，就帮他搞定了这一切。 至于他的前Mentor——Jeff Dean——更是亲自下场转发这条热帖，在线认领这位昔日门徒： 祝贺我以前的实习生@ch402！ （我愿称姐夫为世上唯一能正面压制A➗之人😭） 从用爱发电的AI自媒体人，到身价百亿的Anthropic联创—— Chris Olah到底经历了什么？ 让Jeff Dean破例捞人的「三无」少年 Chris Olah在加拿大多伦多长大，是个不折不扣的极客少年。"
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_title": "生物制造智能体平台发布",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31704",
+          "title": "重磅！江南大学发布生物制造垂直领域智能体平台BioManuAgent！",
+          "pub_date": "2026-11-28",
+          "content": "11月21日，以“智融生物·AI赋能生物制造新范式”为主题的第十一届全国发酵工程学术研讨会在无锡举行。来自国内相关领域的院士、专家学者出席会议。会上，江南大学发布生物制造垂直领域智能体平台BioManuAgent。 江南大学生物工程学院院长尹健介绍，BioManuAgent是一款面向生物制造全流程的多模块智能化工作站，融合江南大学的学科优势与深厚科研积淀，以及火山引擎的技术优势。平台以大模型为智能底座，以专业知识资源为支撑，融合知识检索、工具调用与科研分析方法，构建模型、知识、工具和应用相互衔接的技术架构。平台采用“1+3”架构，在一个智能核心平台之上，重点布局生物合成路径解析、菌株构建与改造分析、发酵放大预测三大核心应用模块，着力贯通从目标产物设计、工程菌株构建到发酵工艺优化与规模化生产的关键环节，尤其关注实验室成果走向产业化过程中的工艺优化与放大需求，为产业研发提供分析与决策支持。 “目前，BioManuAgent已汇聚超过3.2亿条学术成果记录、2.16亿条科技文献、2.1亿条全球专利，并融合3.3万余个化合物、3.6万余条有效生化反应记录等专业数据。”江南大学生物工程学院副院长聂尧表示，之后，学院将分批、逐步开放用户注册试用，并结合试用反馈，持续更新平台版本、提升服务能力。 文章来自于微信公众号 “食品信息学”，作者 “食品信息学”。"
+        }
+      ]
+    },
+    {
+      "topic_id": 21,
+      "topic_title": "GPT-6.2 Astra 3D生成",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31692",
+          "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
+          "pub_date": "2026-11-28",
+          "content": "这段时间，大家拿GPT-6.2 Astra跑出来的3D效果真有点东西。 见过不少让人眼前一亮的建模成果，这次我们想冲一把硬核难度。 看Astra能不能扛住考验，完整复现这件结构繁复、细节密集的巴洛克雕塑。 3D模型刚一出来，我们都忍不住嘀咕。 这老Astra确实有点东西啊，挺牛！ 结果展开思考过程一看，好嘛，原来它自觉调用了VAST的开源模型TripoSR。 不允许调用别家模型的事发生！ 立刻命令GPT-6.2 Astra只准调用Blender，自己动手建模！ 结果是这样的—— 雕塑表面磨了个皮，人物、狮子和马集体走起了古意盎然的返朴路线。 有点淡淡的烧心。 难道这种地狱级雕塑已经超出当前AI 3D的能力上限了吗？？？ 抱着试试看的心态，我们找VAST要到了Tripo最新3D模型，听说更强—— 看效果，确实更强。 这位在“地狱级”群像雕塑里稳住阵脚的专业选手，就是VAST刚发布的新一代高精度AI 3D基座模型Tripo H3.5 Preview。 相比上一代H3.1，H3.5 Preview在复杂结构还原、精细几何生成、输入输出对齐，以及不可见部位的合理推断等方面均有显著提升。 目前，H3.5 Preview已上线Tripo Studio国际版。"
+        }
+      ]
+    },
+    {
+      "topic_id": 8,
+      "topic_title": "快思考浏览器Agent",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        5
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31713",
+          "title": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+          "pub_date": "2026-11-28",
+          "content": "Agent 最值钱的地方是判断力。 今年 9 月，Jev 模型震动了 AI 圈，它不像大模型那样输出完整句子，只能做「选择题」。这个被称作「决策模型」的品类迅速升温，成为了全球大厂的发展方向。 决策模型瞄准 Agent 链条里的高频环节：内容分类、请求路由、工具选择，还管 Agent 浏览器操作时「下一步点哪里」。面对这样的任务，通用大模型要先生成一段推理再做动作，决策模型则是直接上手判断，速度更快，也更省资源。 两个月前还不存在的赛道如今已挤满了人。Jev 之后，OpenAI 马上推出了基于 GPT-6 Luna 的 Decisions API，百万输入 token 0.1 美元，决策速度比常规 Responses API 快了十倍；11 月，谷歌和微软也急忙入场。创业公司这一侧，推出了 Jev 的 TypeSafe，只用 7 天年化收入就跨过了 1 亿美元，而现在 HuggingFace 上带 decision-model 标签的项目也已经超过了 3900 个。 最近，一家初创团队搞出了大动作。11 月 5 日，Karpo 开放原生多模态决策模型 Karpo Decision 31B 的权重，它在 Decision Index 上以 73.9 的 Full 分排名第一，只需要单张 RTX PRO 6000 推理，延迟仅为 95 毫秒。"
+        }
+      ]
+    },
+    {
+      "topic_id": 40,
+      "topic_title": "AI训练数据市场",
+      "topic_type": "news",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Latent Space",
+          "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+          "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+          "pub_date": "2026-11-28",
+          "content": "← The conversationsLatent Space PodcastA frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger Listen to this conversation32 minRead transcriptWatch on YouTubeA frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too."
+        }
+      ]
+    },
+    {
+      "topic_id": 46,
+      "topic_title": "Claude生成《文明》",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "量子位",
+          "link": "https://www.qbitai.com/2026/11/513428.html",
+          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+          "pub_date": "2026-11-28",
+          "content": "< img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"> 2026-11-28 13:54:46 来源：量子位 这种大模型现做的即时交互工具，能不能来一波知识付费？ henry发自 凹非寺 量子位 | 公众号QbitAI 亏贼！卡帕西的AI造《文明》，竟然被玩成了全球接力赛！ 就在两天前，大神卡帕西在推上晒了一个船新玩法： 让Claude把美国的真实数据，塞进一张《文明》风格的地图。 在这张可交互的网页地图里，美国的城市、产业、电厂、港口和大学，全被搬进了文明风格的、六边形地块组成的地图。 现实里的GDP变成了金币，各地的产业特长也变成了不同的城区。 在卡帕西的网页里，它看起来大概是这样的～ （有一说一，我在网页端拖动的时候有点卡，不是卡黑） 据卡帕西透露，为了搓出这玩意儿，Claude硬是连跑了约7小时，直接干掉他半周的额度，狂写了4.5万行代码。 而且，还顺手做了一个预告片。 在刚看到这个项目时，我相信大部分人跟我一样，也就是围观大神最近的新项目，看个热闹。 可没想到的是，就在这两天，网友们突然发力：全世界都快被Claude重做一遍了—— 完全一整个新的token maxxing大赛。"
+        }
+      ]
+    },
+    {
+      "topic_id": 17,
+      "topic_title": "下沉市场AI应用",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31700",
+          "title": "北上广3000公里外的小城，AI当上“店长”",
+          "pub_date": "2026-11-28",
+          "content": "\" 这两年，关于AI的故事大多发生在一种地方：聚光灯下的发布会，参数一路飙升的大模型，和“改变世界”的宣言。 但在中国，有7800多万个体工商户开在下沉市场，其中86%在做服务业，它们不在任何科技叙事的中心。这里的老板们不需要懂大模型，他们只关心一个更实际的问题：明天的生意，怎么做才能比今天好一点。 这两年，AI焦虑也是实打实传到了小城里。算法把AI课程一条条推给小老板们，有人真金白银试过一圈工具，最后大多吃灰，这种“不对味”主要源于不够懂本地生意——AI到了真实的门店里，不知道一家餐馆的老客正在流失，也看不到一家酒店当天的房态和周边房源的价格。 不过这样的尝试并没有停。美团数据显示，近一个月，三线及以下城市使用美团AI助手的商家数量环比增长超200%，这些商家主动发起的对话量环比增长约3倍。小城老板们在AI风口下，一遍遍试：这门技术，到底能不能解决经营碰到的问题。 在广西防城港卖了16年炸鸡汉堡的刘志林，最近就感觉这门生意越来越难干了。方圆不大的商圈里，同类型门店至少有五六家。 在新疆伊犁开酒店的史凯也在发愁，去年新疆旅游大热，周边新增了一百多家酒店，今年又增加了四五十家。 小城市人口增长缓慢，就算是旅游城市，一年到头也就是旺季有增量。当市场有限，生意就得算得更细。曝光、转化、复购、价格，每一项都可能影响收入。可对小本经营的商家来说，日常事务已经够多，专业运营团队更是请不起。"
+        }
+      ]
+    },
+    {
+      "topic_id": 18,
+      "topic_title": "大厂AI招聘与预算",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31696",
+          "title": "大厂的应届生名额，正在先让给 AI 预算",
+          "pub_date": "2026-11-28",
+          "content": "初级活少了，新人还怎么变成有经验的人才。 在 AI 时代，最敢给自身组织结构动刀、同时也最能整活的大厂微软，又成为了新的 AI 组织实践者。但这次微软带来的不是好消息，而是公开承认「微软已经延缓了应届生的招聘进度」。 不久前的 The Pragmatic Engineer 播客里，主持人问微软 CEO 萨提亚·纳德拉「微软还招不招应届生」时，纳德拉在节目上公开承认微软应届生招聘的确放慢了，还表示「很多公司都这样」。 对于这个结论，他解释道眼下「首要任务是确保我们内部的所有人，都被调整到合适的位置」，先把人和 AI 分工写软件的「软件工厂」模式构建起来。 但在他的计划中，调岗后面的第二步，还是得先把 AI 预算花满。他谈到从一开始就围绕 AI 搭起来的 AI 原生公司，纳德拉说，「什么是 AI 原生公司，它们从一笔 AI 预算和一个人起步。这个人把 AI 预算用满了，然后说，再加一个人吧。」他还给出了自己的判断，「每家公司都会开始变成这样。」 这番言论不仅炸裂，而且与他本人十个月前的表态都反差明显。今年 1 月达沃斯论坛期间，纳德拉接受播客采访时还说的是「我仍然非常相信校园招聘，因为 AI 是帮新人更快上手的导师」。 1 月在达沃斯，他还说相信校园招聘｜图片来源：All-In 可能当时他自己也想不到的是，十个月之后，AI 就从带新人的导师，变成了招人前先要花完的预算。"
+        }
+      ]
+    },
+    {
+      "topic_id": 13,
+      "topic_title": "When an AI agent makes a mistake",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.30483",
+          "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+          "pub_date": "2026-11-27T00:00:00.000Z",
+          "content": "Published on Nov 23 Authors: Abstract AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers."
+        }
+      ]
+    },
+    {
+      "topic_id": 31,
+      "topic_title": "ProxyGenBench: Benchmarking Proxy",
+      "topic_type": "paper",
+      "cross_source_score": 53,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.34457",
+          "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+          "pub_date": "2026-11-27T00:00:00.000Z",
+          "content": "Published on Nov 25 · Submitted by Eddie on Nov 27 Authors: , , , , , , , , , , , , , Abstract A benchmark assesses how well video generators follow animated 3D blockouts while preserving structure, filling missing content, correcting proxy artifacts, and binding multimodal conditions to the correct entities and events. Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order."
+        }
+      ]
+    },
+    {
+      "topic_id": 25,
+      "topic_title": "Lost in Translation",
+      "topic_type": "paper",
+      "cross_source_score": 51,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        19
+      ],
+      "members": [
+        {
+          "ref_id": 19,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.33307",
+          "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+          "pub_date": "2026-11-26T00:00:00.000Z",
+          "content": "Published on Nov 24 Authors: , , , Abstract Decision models are language models fine-tuned to return a probability for each option of a typed query, which routers and guardrails threshold directly. They are built on multilingual bases but ranked almost entirely in English. We evaluate 25 top-ranked open-weight decision models on 17 tasks in 14 languages, comparing each language with English on parallel items."
+        }
+      ]
+    },
+    {
+      "topic_id": 9,
+      "topic_title": "Decision-Native Multimodal",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.32993",
+          "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+          "pub_date": "2026-11-27T00:00:00.000Z",
+          "content": "Published on Nov 24 Authors: , , , , , , , , , , , , Abstract Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical regions. We introduce Radev, a decision-native multimodal model that integrates anatomy-guided visual compression, direct candidate prediction, and counterfactual confidence supervision."
+        }
+      ]
+    },
+    {
+      "topic_id": 11,
+      "topic_title": "Revisiting LLMs as Context Engineers",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.30494",
+          "title": "Revisiting LLMs as Context Engineers",
+          "pub_date": "2026-11-27T00:00:00.000Z",
+          "content": "Published on Nov 23 · Submitted by Junrui on Nov 27 Authors: , , , , , , , , Abstract As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM itself as the engineer that draws generalizable instructions or experiences from offline trials as context."
+        }
+      ]
+    },
+    {
+      "topic_id": 10,
+      "topic_title": "Pretrained Tabular Features and",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.31491",
+          "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+          "pub_date": "2026-11-27T00:00:00.000Z",
+          "content": "Much of the excitement around foundation models in finance concerns their predictive capabilities. But what can their internal representations tell us about the economy itself? In our new paper, Pretrained Tabular Features and the Measurement of Financial Proximity, we explore foundation models as instruments of economic measurement.Spatial Arbitrage Pricing Theory (S-APT) extends conventional factor models to account for financial linkages between firms. Central to this framework is a deceptively simple question: what makes two firms financially similar?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1867 @@
+{
+  "run_date": "2026-11-28",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 16,
+      "representative_assignments": 16,
+      "assignments": 16,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 12829
+    },
+    {
+      "chunk_index": 2,
+      "chunk_size": 31,
+      "assignments": 31,
+      "fallback_assignments": 0,
+      "strategy": "deterministic_paper"
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 16,
+    "news_after_precluster": 16,
+    "paper_input": 31,
+    "paper_deterministic": 31,
+    "llm_chunk_count": 1
+  },
+  "assignments_count": 47,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 0,
+    "merged": 0,
+    "kept": 0,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [],
+    "note": "no_singletons"
+  },
+  "topic_cards": [
+    {
+      "topic_id": 41,
+      "topic_key": "Kimi K2发布",
+      "topic_title": "Kimi K2发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        42
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 57,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 150.99030780269877,
+        "cross_validation": 96,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 54,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "value:product_launch",
+          "domestic-ai-signal",
+          "edition:domestic-evening"
+        ]
+      },
+      "topic_total_score": 150.99030780269877
+    },
+    {
+      "topic_id": 45,
+      "topic_key": "Qwen3.8-27B MLX量化",
+      "topic_title": "Qwen3.8-27B MLX量化",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        46
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 16.807354922057606,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Qwen3.8-27B in MLX, text only: and At 8-bit (28.58 GB), KL against BF16 is 0.00038 on"
+      ],
+      "scorecard": {
+        "total": 114.46729908201439,
+        "cross_validation": 91.5,
+        "source_credibility": 11.765148445440323,
+        "recency": 7.202150636574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 48,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "domestic-ai-signal",
+          "edition:domestic-evening"
+        ]
+      },
+      "topic_total_score": 114.46729908201439
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "Anthropic调研AI应用价值",
+      "topic_title": "Anthropic调研AI应用价值",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5,
+        6
+      ],
+      "mention_count": 2,
+      "source_diversity": 1,
+      "cross_source_score": 58,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "「离营收越近，模型越难做好」Anthropic调研300个AI应用的真相",
+        "200亿美元 史上最贵AI自媒体"
+      ],
+      "scorecard": {
+        "total": 109.97947184929768,
+        "cross_validation": 106,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.202150706018519,
+        "entity_priority": 13,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -8,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic",
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 109.97947184929768
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "paper:2611.30483",
+      "topic_title": "When an AI agent makes a mistake",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "When an AI agent makes a mistake in a database, what decides the damage?"
+      ],
+      "scorecard": {
+        "total": 85.40215068287037,
+        "cross_validation": 91.5,
+        "source_credibility": 14.7,
+        "recency": 6.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 85.40215068287037
+    },
+    {
+      "topic_id": 31,
+      "topic_key": "paper:2611.34457",
+      "topic_title": "ProxyGenBench: Benchmarking Proxy",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        32
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ProxyGenBench: Benchmarking Proxy-Guided Video Generation"
+      ],
+      "scorecard": {
+        "total": 78.10215065972223,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 78.10215065972223
+    },
+    {
+      "topic_id": 25,
+      "topic_key": "paper:2611.33307",
+      "topic_title": "Lost in Translation",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        26
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision"
+      ],
+      "scorecard": {
+        "total": 75.50215067129629,
+        "cross_validation": 87,
+        "source_credibility": 13.299999999999999,
+        "recency": 5.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 75.50215067129629
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "生物制造智能体平台发布",
+      "topic_title": "生物制造智能体平台发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "重磅！江南大学发布生物制造垂直领域智能体平台BioManuAgent！"
+      ],
+      "scorecard": {
+        "total": 75.4794718377236,
+        "cross_validation": 94.5,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.202150694444445,
+        "entity_priority": 0,
+        "industry_value": 18,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update",
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 75.4794718377236
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "paper:2611.32993",
+      "topic_title": "Decision-Native Multimodal",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration"
+      ],
+      "scorecard": {
+        "total": 74.40215069444444,
+        "cross_validation": 91.5,
+        "source_credibility": 14.7,
+        "recency": 6.202150694444445,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 74.40215069444444
+    },
+    {
+      "topic_id": 10,
+      "topic_key": "paper:2611.31491",
+      "topic_title": "Pretrained Tabular Features and",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Pretrained Tabular Features and the Measurement of Financial Proximity"
+      ],
+      "scorecard": {
+        "total": 74.40215068287037,
+        "cross_validation": 91.5,
+        "source_credibility": 14.7,
+        "recency": 6.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 74.40215068287037
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "paper:2611.30494",
+      "topic_title": "Revisiting LLMs as Context Engineers",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        12
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Revisiting LLMs as Context Engineers"
+      ],
+      "scorecard": {
+        "total": 74.40215068287037,
+        "cross_validation": 91.5,
+        "source_credibility": 14.7,
+        "recency": 6.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 74.40215068287037
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "paper:2611.31619",
+      "topic_title": "What a Forecasting Leaderboard",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        13
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time"
+      ],
+      "scorecard": {
+        "total": 74.40215068287037,
+        "cross_validation": 91.5,
+        "source_credibility": 14.7,
+        "recency": 6.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 74.40215068287037
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "paper:2611.29969",
+      "topic_title": "CARE-3D: Reinforcement Learning",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes"
+      ],
+      "scorecard": {
+        "total": 71.80215074074073,
+        "cross_validation": 88.5,
+        "source_credibility": 16.099999999999998,
+        "recency": 5.202150740740741,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.80215074074073
+    },
+    {
+      "topic_id": 2,
+      "topic_key": "paper:2611.20844",
+      "topic_title": "DetourBench: Trajectory-Level",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds"
+      ],
+      "scorecard": {
+        "total": 71.80215072916666,
+        "cross_validation": 88.5,
+        "source_credibility": 16.099999999999998,
+        "recency": 5.202150729166666,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.80215072916666
+    },
+    {
+      "topic_id": 3,
+      "topic_key": "paper:2611.21155",
+      "topic_title": "Edit Recommendation",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?"
+      ],
+      "scorecard": {
+        "total": 71.80215070601851,
+        "cross_validation": 88.5,
+        "source_credibility": 16.099999999999998,
+        "recency": 5.202150706018518,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.80215070601851
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "paper:2611.21056",
+      "topic_title": "Evaluation-Free Recursive Self",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Evaluation-Free Recursive Self-Improvement for Coding Agents"
+      ],
+      "scorecard": {
+        "total": 71.80215070601851,
+        "cross_validation": 88.5,
+        "source_credibility": 16.099999999999998,
+        "recency": 5.202150706018518,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.80215070601851
+    },
+    {
+      "topic_id": 22,
+      "topic_key": "paper:2611.30025",
+      "topic_title": "Damped Atomic Wave Integration",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        23
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time"
+      ],
+      "scorecard": {
+        "total": 71.50215067129629,
+        "cross_validation": 90,
+        "source_credibility": 13.299999999999999,
+        "recency": 6.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.50215067129629
+    },
+    {
+      "topic_id": 23,
+      "topic_key": "paper:2611.34782",
+      "topic_title": "Generation as Reverse Encoding",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        24
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Generation as Reverse Encoding"
+      ],
+      "scorecard": {
+        "total": 71.50215067129629,
+        "cross_validation": 90,
+        "source_credibility": 13.299999999999999,
+        "recency": 6.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.50215067129629
+    },
+    {
+      "topic_id": 24,
+      "topic_key": "paper:2611.34719",
+      "topic_title": "Reading, Not Adapting",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        25
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection"
+      ],
+      "scorecard": {
+        "total": 71.50215067129629,
+        "cross_validation": 90,
+        "source_credibility": 13.299999999999999,
+        "recency": 6.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 71.50215067129629
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "paper:2611.34147",
+      "topic_title": "Letting Models Manage Their Own",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Letting Models Manage Their Own Context"
+      ],
+      "scorecard": {
+        "total": 70.40215068287037,
+        "cross_validation": 88.5,
+        "source_credibility": 14.7,
+        "recency": 5.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.40215068287037
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "paper:2611.29259",
+      "topic_title": "Look Back: Reinforcement Learning",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Look Back: Reinforcement Learning with Counterfactual World Models"
+      ],
+      "scorecard": {
+        "total": 70.40215068287037,
+        "cross_validation": 88.5,
+        "source_credibility": 14.7,
+        "recency": 5.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.40215068287037
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "paper:2611.34363",
+      "topic_title": "Single-Database Rewards Are",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL"
+      ],
+      "scorecard": {
+        "total": 70.40215068287037,
+        "cross_validation": 88.5,
+        "source_credibility": 14.7,
+        "recency": 5.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.40215068287037
+    },
+    {
+      "topic_id": 27,
+      "topic_key": "paper:2611.30723",
+      "topic_title": "BiSAT: Bidirectionally Aligned",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        28
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models"
+      ],
+      "scorecard": {
+        "total": 70.1021506712963,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.1021506712963
+    },
+    {
+      "topic_id": 28,
+      "topic_key": "paper:2611.28849",
+      "topic_title": "Guarding with Judgment",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        29
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Guarding with Judgment: Learning to Intervene for Multimodal Safety"
+      ],
+      "scorecard": {
+        "total": 70.10215065972223,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.10215065972223
+    },
+    {
+      "topic_id": 29,
+      "topic_key": "paper:2611.31516",
+      "topic_title": "InitFree-SfM: When Initialization",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        30
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion"
+      ],
+      "scorecard": {
+        "total": 70.10215065972223,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.10215065972223
+    },
+    {
+      "topic_id": 30,
+      "topic_key": "paper:2611.33885",
+      "topic_title": "LayoutRecall",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        31
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing"
+      ],
+      "scorecard": {
+        "total": 70.10215065972223,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.10215065972223
+    },
+    {
+      "topic_id": 32,
+      "topic_key": "paper:2611.34693",
+      "topic_title": "ShowNow: Fine-Grained Speculative",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        33
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models"
+      ],
+      "scorecard": {
+        "total": 70.10215065972223,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.10215065972223
+    },
+    {
+      "topic_id": 33,
+      "topic_key": "paper:2611.34051",
+      "topic_title": "Stable Gated DeltaNet-2",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        34
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability"
+      ],
+      "scorecard": {
+        "total": 70.10215065972223,
+        "cross_validation": 90,
+        "source_credibility": 11.899999999999999,
+        "recency": 6.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 70.10215065972223
+    },
+    {
+      "topic_id": 21,
+      "topic_key": "GPT-6.2 Astra 3D生成",
+      "topic_title": "GPT-6.2 Astra 3D生成",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        22
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "AI 3D界的“X光”来了！一图直出巴洛克雕塑"
+      ],
+      "scorecard": {
+        "total": 69.9809702061315,
+        "cross_validation": 94.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.202150671296296,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 69.9809702061315
+    },
+    {
+      "topic_id": 44,
+      "topic_key": "paper:2611.31155",
+      "topic_title": "So Many Ways to Multiply 3times3",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        45
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "So Many Ways to Multiply 3times3 Matrices"
+      ],
+      "scorecard": {
+        "total": 68.70215063657407,
+        "cross_validation": 90,
+        "source_credibility": 10.5,
+        "recency": 6.202150636574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 68.70215063657407
+    },
+    {
+      "topic_id": 8,
+      "topic_key": "快思考浏览器Agent",
+      "topic_title": "快思考浏览器Agent",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度"
+      ],
+      "scorecard": {
+        "total": 68.4794718377236,
+        "cross_validation": 94.5,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.202150694444445,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 68.4794718377236
+    },
+    {
+      "topic_id": 26,
+      "topic_key": "paper:2611.29829",
+      "topic_title": "Who Makes the Decision? Auditing",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        27
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency"
+      ],
+      "scorecard": {
+        "total": 67.50215067129629,
+        "cross_validation": 87,
+        "source_credibility": 13.299999999999999,
+        "recency": 5.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 67.50215067129629
+    },
+    {
+      "topic_id": 34,
+      "topic_key": "paper:2611.32938",
+      "topic_title": "Efficient Video Retrieval",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        35
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Efficient Video Retrieval Augmented Generation via Token Allocation"
+      ],
+      "scorecard": {
+        "total": 66.10215065972223,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.10215065972223
+    },
+    {
+      "topic_id": 35,
+      "topic_key": "paper:2611.28732",
+      "topic_title": "Entangle: Scaling Human-Video In",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        36
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts"
+      ],
+      "scorecard": {
+        "total": 66.10215065972223,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.10215065972223
+    },
+    {
+      "topic_id": 36,
+      "topic_key": "paper:2611.32335",
+      "topic_title": "GOLD-SLAM: Gaussian-splatting",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        37
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM"
+      ],
+      "scorecard": {
+        "total": 66.10215065972223,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.10215065972223
+    },
+    {
+      "topic_id": 37,
+      "topic_key": "paper:2611.32786",
+      "topic_title": "Simulator-as-Proxy World Model",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        38
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Simulator-as-Proxy World Model for Robot Manipulation"
+      ],
+      "scorecard": {
+        "total": 66.10215065972223,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.202150659722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.10215065972223
+    },
+    {
+      "topic_id": 38,
+      "topic_key": "paper:2611.30334",
+      "topic_title": "When Does Reasoning Help Entity",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        39
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "When Does Reasoning Help Entity Disambiguation? Small LLMs In-Domain and Under Shift"
+      ],
+      "scorecard": {
+        "total": 66.10215064814815,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.202150648148148,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.10215064814815
+    },
+    {
+      "topic_id": 39,
+      "topic_key": "paper:2611.34079",
+      "topic_title": "WorldBridge: Bridging Scattered",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        40
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-26",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation"
+      ],
+      "scorecard": {
+        "total": 66.10215063657408,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.202150636574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.10215063657408
+    },
+    {
+      "topic_id": 40,
+      "topic_key": "AI训练数据市场",
+      "topic_title": "AI训练数据市场",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        41
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 20.08746284125034,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "Latent Space"
+      ],
+      "top_source_groups": [
+        "newsletter"
+      ],
+      "sample_titles": [
+        "Inside the AI Training Data Market — Gabe Greenberg"
+      ],
+      "scorecard": {
+        "total": 64.76337462544932,
+        "cross_validation": 103.5,
+        "source_credibility": 14.061223988875236,
+        "recency": 7.202150636574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 64.76337462544932
+    },
+    {
+      "topic_id": 46,
+      "topic_key": "Claude生成《文明》",
+      "topic_title": "Claude生成《文明》",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        47
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 16.807354922057606,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "亏贼！卡帕西用Claude搓出“美国版《文明》”"
+      ],
+      "scorecard": {
+        "total": 63.46729907044032,
+        "cross_validation": 91.5,
+        "source_credibility": 11.765148445440323,
+        "recency": 7.202150625,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 63.46729907044032
+    },
+    {
+      "topic_id": 17,
+      "topic_key": "下沉市场AI应用",
+      "topic_title": "下沉市场AI应用",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        18
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "北上广3000公里外的小城"
+      ],
+      "scorecard": {
+        "total": 55.980970217705575,
+        "cross_validation": 94.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 55.980970217705575
+    },
+    {
+      "topic_id": 18,
+      "topic_key": "大厂AI招聘与预算",
+      "topic_title": "大厂AI招聘与预算",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        19
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "大厂的应届生名额，正在先让给 AI 预算"
+      ],
+      "scorecard": {
+        "total": 55.980970217705575,
+        "cross_validation": 94.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.2021506828703705,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 55.980970217705575
+    },
+    {
+      "topic_id": 20,
+      "topic_key": "AI与数学研究",
+      "topic_title": "AI与数学研究",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        21
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”"
+      ],
+      "scorecard": {
+        "total": 55.9809702061315,
+        "cross_validation": 94.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 55.9809702061315
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "AI制药与Scaling",
+      "topic_title": "AI制药与Scaling",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 55,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "对话 Geodesic 顾全全：AI 制药是一片有着巨量数据的 scaling 洼地"
+      ],
+      "scorecard": {
+        "total": 55.979471837723594,
+        "cross_validation": 93,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.202150694444445,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 55.979471837723594
+    },
+    {
+      "topic_id": 19,
+      "topic_key": "AI入口与趋势判断",
+      "topic_title": "AI入口与趋势判断",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        20
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 55,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "魔芯科技创始人、CEO陈天润：AI的下一个入口"
+      ],
+      "scorecard": {
+        "total": 54.4809702061315,
+        "cross_validation": 93,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.202150671296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 54.4809702061315
+    },
+    {
+      "topic_id": 42,
+      "topic_key": "Hugging Face社区动态",
+      "topic_title": "Hugging Face社区动态",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        43
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "ьуь всем ку опяц"
+      ],
+      "scorecard": {
+        "total": 35.50215063657407,
+        "cross_validation": 87,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.202150636574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 35.50215063657407
+    },
+    {
+      "topic_id": 43,
+      "topic_key": "AtMem去重技术",
+      "topic_title": "AtMem去重技术",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        44
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 55,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Read Twice, Pay Once? Inside AtMem’s Verified Context Deduplication AtMem 2.3.16b3 adds opt"
+      ],
+      "scorecard": {
+        "total": 28.10215063657408,
+        "cross_validation": 93,
+        "source_credibility": 11.899999999999999,
+        "recency": 7.202150636574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 28.10215063657408
+    }
+  ]
+}
