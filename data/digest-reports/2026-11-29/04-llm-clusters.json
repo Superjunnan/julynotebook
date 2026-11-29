@@ -1,0 +1,1447 @@
+{
+  "run_date": "2026-11-29",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 23,
+      "representative_assignments": 23,
+      "assignments": 23,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 74538
+    },
+    {
+      "chunk_index": 2,
+      "chunk_size": 13,
+      "assignments": 13,
+      "fallback_assignments": 0,
+      "strategy": "deterministic_paper"
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 23,
+    "news_after_precluster": 23,
+    "paper_input": 13,
+    "paper_deterministic": 13,
+    "llm_chunk_count": 1
+  },
+  "assignments_count": 36,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 3,
+    "merged": 0,
+    "kept": 0,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [],
+    "note": "llm_retryable_error_fallback_keep"
+  },
+  "topic_cards": [
+    {
+      "topic_id": 2,
+      "topic_key": "OpenAI起诉苹果强迫供应商",
+      "topic_title": "OpenAI起诉苹果强迫供应商",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 69,
+      "avg_candidate_score": 26.523561956057012,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+      ],
+      "scorecard": {
+        "total": 130.3748567257214,
+        "cross_validation": 114,
+        "source_credibility": 18.566493369239907,
+        "recency": 7.808363356481482,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 130.3748567257214
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "Anthropic否认Claude被设计为破坏工作",
+      "topic_title": "Anthropic否认Claude被设计为破坏工作",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 69,
+      "avg_candidate_score": 26.523561956057012,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Anthropic denies that Claude is ‘trained to sabotage work’"
+      ],
+      "scorecard": {
+        "total": 129.37485674886955,
+        "cross_validation": 114,
+        "source_credibility": 18.566493369239907,
+        "recency": 7.80836337962963,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 129.37485674886955
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "三星One UI AI照片重构图功能",
+      "topic_title": "三星One UI AI照片重构图功能",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 68,
+      "avg_candidate_score": 23.32192809488736,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+      ],
+      "scorecard": {
+        "total": 112.63371301132855,
+        "cross_validation": 112.5,
+        "source_credibility": 16.325349666421154,
+        "recency": 7.8083633449074075,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 112.63371301132855
+    },
+    {
+      "topic_id": 28,
+      "topic_key": "Chrome Gemini内存占用问题修复",
+      "topic_title": "Chrome Gemini内存占用问题修复",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        28,
+        31
+      ],
+      "mention_count": 2,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 13.848906886772356,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "谷歌修复 Chrome Gemini 内存问题：单个标签页曾吃掉 8.4GB，未登录会话也能涨到 1.3GB谷歌已修复Gemini网页应用在Chrome中长期占用过高内存的问题",
+        "#8关闭浏览器仍狂吃数百兆内存！Chrome隐藏的“AI内存刺客”被揪出"
+      ],
+      "scorecard": {
+        "total": 112.19423482074065,
+        "cross_validation": 95.5,
+        "source_credibility": 9.694234820740649,
+        "recency": 0,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -8,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Google/DeepMind"
+        ]
+      },
+      "topic_total_score": 112.19423482074065
+    },
+    {
+      "topic_id": 18,
+      "topic_key": "paper:2611.34457",
+      "topic_title": "ProxyGenBench: Benchmarking Proxy",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        18
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ProxyGenBench: Benchmarking Proxy-Guided Video Generation"
+      ],
+      "scorecard": {
+        "total": 110.70836333333334,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 110.70836333333334
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "paper:2611.31491",
+      "topic_title": "Pretrained Tabular Features and",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Pretrained Tabular Features and the Measurement of Financial Proximity"
+      ],
+      "scorecard": {
+        "total": 107.00836334490741,
+        "cross_validation": 88.5,
+        "source_credibility": 14.7,
+        "recency": 5.8083633449074075,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 107.00836334490741
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "paper:2611.31619",
+      "topic_title": "What a Forecasting Leaderboard",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time"
+      ],
+      "scorecard": {
+        "total": 107.00836334490741,
+        "cross_validation": 88.5,
+        "source_credibility": 14.7,
+        "recency": 5.8083633449074075,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 107.00836334490741
+    },
+    {
+      "topic_id": 32,
+      "topic_key": "Sakana AI发布Namazu Small模型",
+      "topic_title": "Sakana AI发布Namazu Small模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        33
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 48,
+      "avg_candidate_score": 12.735730994986255,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”当前AI行业陷入普遍“参数焦虑”：面对复杂逻辑推理"
+      ],
+      "scorecard": {
+        "total": 106.41501169649038,
+        "cross_validation": 82.5,
+        "source_credibility": 8.915011696490378,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 29,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "value:model_release",
+          "value:chip_compute_infra",
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 106.41501169649038
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "Sakana AI CEO谈日本AI国家安全",
+      "topic_title": "Sakana AI CEO谈日本AI国家安全",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        6
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 59,
+      "avg_candidate_score": 22.39231742277876,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
+      ],
+      "scorecard": {
+        "total": 105.48298554085255,
+        "cross_validation": 99,
+        "source_credibility": 15.674622195945132,
+        "recency": 6.8083633449074075,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 105.48298554085255
+    },
+    {
+      "topic_id": 8,
+      "topic_key": "paper:2611.30025",
+      "topic_title": "Damped Atomic Wave Integration",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time"
+      ],
+      "scorecard": {
+        "total": 104.1083633449074,
+        "cross_validation": 87,
+        "source_credibility": 13.299999999999999,
+        "recency": 5.8083633449074075,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 104.1083633449074
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "paper:2611.34782",
+      "topic_title": "Generation as Reverse Encoding",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Generation as Reverse Encoding"
+      ],
+      "scorecard": {
+        "total": 104.10836333333333,
+        "cross_validation": 87,
+        "source_credibility": 13.299999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 104.10836333333333
+    },
+    {
+      "topic_id": 10,
+      "topic_key": "paper:2611.34719",
+      "topic_title": "Reading, Not Adapting",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection"
+      ],
+      "scorecard": {
+        "total": 104.10836333333333,
+        "cross_validation": 87,
+        "source_credibility": 13.299999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 104.10836333333333
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "paper:2611.30723",
+      "topic_title": "BiSAT: Bidirectionally Aligned",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models"
+      ],
+      "scorecard": {
+        "total": 102.70836333333334,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.70836333333334
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "paper:2611.28849",
+      "topic_title": "Guarding with Judgment",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Guarding with Judgment: Learning to Intervene for Multimodal Safety"
+      ],
+      "scorecard": {
+        "total": 102.70836333333334,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.70836333333334
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "paper:2611.31516",
+      "topic_title": "InitFree-SfM: When Initialization",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion"
+      ],
+      "scorecard": {
+        "total": 102.70836333333334,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.70836333333334
+    },
+    {
+      "topic_id": 17,
+      "topic_key": "paper:2611.33885",
+      "topic_title": "LayoutRecall",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing"
+      ],
+      "scorecard": {
+        "total": 102.70836333333334,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.70836333333334
+    },
+    {
+      "topic_id": 19,
+      "topic_key": "paper:2611.34693",
+      "topic_title": "ShowNow: Fine-Grained Speculative",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        19
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models"
+      ],
+      "scorecard": {
+        "total": 102.70836333333334,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.70836333333334
+    },
+    {
+      "topic_id": 20,
+      "topic_key": "paper:2611.34051",
+      "topic_title": "Stable Gated DeltaNet-2",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        20
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability"
+      ],
+      "scorecard": {
+        "total": 102.70836332175926,
+        "cross_validation": 87,
+        "source_credibility": 11.899999999999999,
+        "recency": 5.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.70836332175926
+    },
+    {
+      "topic_id": 22,
+      "topic_key": "paper:2611.31155",
+      "topic_title": "So Many Ways to Multiply 3times3",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        22
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-11-27",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "So Many Ways to Multiply 3times3 Matrices"
+      ],
+      "scorecard": {
+        "total": 101.30836332175926,
+        "cross_validation": 87,
+        "source_credibility": 10.5,
+        "recency": 5.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 101.30836332175926
+    },
+    {
+      "topic_id": 3,
+      "topic_key": "SupraLabs发布Supra2.5 Ultra模型",
+      "topic_title": "SupraLabs发布Supra2.5 Ultra模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 25.459431618637296,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "BananaMind SLM Digest 🚀 The biggest release today is Supra2.5 Ultra, a compact 148.9M"
+      ],
+      "scorecard": {
+        "total": 98.6299654779535,
+        "cross_validation": 102,
+        "source_credibility": 17.821602133046106,
+        "recency": 7.8083633449074075,
+        "entity_priority": 0,
+        "industry_value": 19,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "value:model_release",
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 98.6299654779535
+    },
+    {
+      "topic_id": 25,
+      "topic_key": "AI Data淘金史与百亿级数据公司",
+      "topic_title": "AI Data淘金史与百亿级数据公司",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        25
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 14.962082778558457,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "AI Data淘金史：一批百亿级数据公司崛起，大模型在买什么？"
+      ],
+      "scorecard": {
+        "total": 87.28182126675017,
+        "cross_validation": 84,
+        "source_credibility": 10.473457944990919,
+        "recency": 6.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 87.28182126675017
+    },
+    {
+      "topic_id": 26,
+      "topic_key": "AI应用行业现状与Liblib融资",
+      "topic_title": "AI应用行业现状与Liblib融资",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        26
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 14.962082778558457,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "AI应用哀鸿遍野"
+      ],
+      "scorecard": {
+        "total": 87.28182126675017,
+        "cross_validation": 84,
+        "source_credibility": 10.473457944990919,
+        "recency": 6.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 87.28182126675017
+    },
+    {
+      "topic_id": 27,
+      "topic_key": "Boltz获1.1亿美元融资AI制药",
+      "topic_title": "Boltz获1.1亿美元融资AI制药",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        27
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 14.962082778558457,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Boltz 获 1.1 亿美元融资：AI 制药不再押注一款药"
+      ],
+      "scorecard": {
+        "total": 87.28182126675017,
+        "cross_validation": 84,
+        "source_credibility": 10.473457944990919,
+        "recency": 6.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 87.28182126675017
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "llama.cpp自动低误差量化配方",
+      "topic_title": "llama.cpp自动低误差量化配方",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        12
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 60,
+      "avg_candidate_score": 21.169925001442312,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "I’m thrilled that the llama.cpp maintainers have merged PR #15550, which brings automatic"
+      ],
+      "scorecard": {
+        "total": 86.12731083434295,
+        "cross_validation": 100.5,
+        "source_credibility": 14.818947501009617,
+        "recency": 7.808363333333333,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Meta"
+        ]
+      },
+      "topic_total_score": 86.12731083434295
+    },
+    {
+      "topic_id": 33,
+      "topic_key": "Kimi K2: Open Agentic Intelligence",
+      "topic_title": "Kimi K2: Open Agentic Intelligence",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        34
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 12.321928094887362,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 86.12534966642116,
+        "cross_validation": 94.5,
+        "source_credibility": 8.625349666421153,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 86.12534966642116
+    },
+    {
+      "topic_id": 29,
+      "topic_key": "腾讯混元开源Hy4 flash GGUF",
+      "topic_title": "腾讯混元开源Hy4 flash GGUF",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        29
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 48,
+      "avg_candidate_score": 12.735730994986255,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "#3腾讯混元开源 Hy4 flash GGUF 量化权重：224B 大模型塞进 64GB Mac mini"
+      ],
+      "scorecard": {
+        "total": 82.41501169649038,
+        "cross_validation": 82.5,
+        "source_credibility": 8.915011696490378,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:腾讯/混元",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 82.41501169649038
+    },
+    {
+      "topic_id": 31,
+      "topic_key": "GPT-6.2 Sol全量登陆ChatGPT",
+      "topic_title": "GPT-6.2 Sol全量登陆ChatGPT",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        32
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 48,
+      "avg_candidate_score": 12.735730994986255,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "#9GPT-6.2 Sol 全量登陆 ChatGPT：看得清停车标志"
+      ],
+      "scorecard": {
+        "total": 81.41501169649038,
+        "cross_validation": 82.5,
+        "source_credibility": 8.915011696490378,
+        "recency": 0,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 81.41501169649038
+    },
+    {
+      "topic_id": 21,
+      "topic_key": "Geodesic顾全全谈AI制药Scaling",
+      "topic_title": "Geodesic顾全全谈AI制药Scaling",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        21
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 17.154401331471153,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "对话 Geodesic 顾全全：AI 制药是一片有着巨量数据的 scaling 洼地"
+      ],
+      "scorecard": {
+        "total": 80.31644425378906,
+        "cross_validation": 85.5,
+        "source_credibility": 12.008080932029806,
+        "recency": 6.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 80.31644425378906
+    },
+    {
+      "topic_id": 23,
+      "topic_key": "魔芯科技陈天润谈AI入口",
+      "topic_title": "魔芯科技陈天润谈AI入口",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        23
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 14.962082778558457,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "魔芯科技创始人、CEO陈天润：AI的下一个入口"
+      ],
+      "scorecard": {
+        "total": 77.28182126675017,
+        "cross_validation": 84,
+        "source_credibility": 10.473457944990919,
+        "recency": 6.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 77.28182126675017
+    },
+    {
+      "topic_id": 24,
+      "topic_key": "陶哲轩谈AI批量生成数学证明",
+      "topic_title": "陶哲轩谈AI批量生成数学证明",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        24
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 14.962082778558457,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”"
+      ],
+      "scorecard": {
+        "total": 77.28182126675017,
+        "cross_validation": 84,
+        "source_credibility": 10.473457944990919,
+        "recency": 6.808363321759259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 77.28182126675017
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "DINOv2相机角度优化降低41%误差",
+      "topic_title": "DINOv2相机角度优化降低41%误差",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 60,
+      "avg_candidate_score": 21.169925001442312,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Mount it another way, DINOv2! 📷 A camera mounted another way drops a vision model to 41%."
+      ],
+      "scorecard": {
+        "total": 75.12731083434295,
+        "cross_validation": 100.5,
+        "source_credibility": 14.818947501009617,
+        "recency": 7.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 75.12731083434295
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "微软3D建模三角形优化",
+      "topic_title": "微软3D建模三角形优化",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        13
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 60,
+      "avg_candidate_score": 21.169925001442312,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "There are 682 triangles in both versions of this avocado. Why does a strip of the cut"
+      ],
+      "scorecard": {
+        "total": 75.12731083434295,
+        "cross_validation": 100.5,
+        "source_credibility": 14.818947501009617,
+        "recency": 7.808363333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 75.12731083434295
+    },
+    {
+      "topic_id": 35,
+      "topic_key": "昇腾训出285B大模型",
+      "topic_title": "8192张昇腾训出285B大模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        36
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 11.459431618637296,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "刚刚，8192张昇腾训出285B大模型！权重开源"
+      ],
+      "scorecard": {
+        "total": 74.82996544323129,
+        "cross_validation": 84,
+        "source_credibility": 8.021602133046107,
+        "recency": 6.808363310185185,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 74.82996544323129
+    },
+    {
+      "topic_id": 30,
+      "topic_key": "全AI制作故事片上线三家卫视",
+      "topic_title": "全AI制作故事片上线三家卫视",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        30
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 48,
+      "avg_candidate_score": 12.735730994986255,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "#490 分钟全 AI 造出的故事片上线三家卫视"
+      ],
+      "scorecard": {
+        "total": 74.41501169649038,
+        "cross_validation": 82.5,
+        "source_credibility": 8.915011696490378,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 74.41501169649038
+    },
+    {
+      "topic_id": 34,
+      "topic_key": "量子位获200亿美元融资",
+      "topic_title": "量子位获200亿美元融资",
+      "topic_type": "news",
+      "is_pr": true,
+      "member_candidate_ids": [
+        35
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 11.459431618637296,
+      "newest_pub_date": "2026-11-28",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "200亿美元 史上最贵AI自媒体"
+      ],
+      "scorecard": {
+        "total": 69.82996544323129,
+        "cross_validation": 84,
+        "source_credibility": 8.021602133046107,
+        "recency": 6.808363310185185,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -41,
+        "pr_penalty": -15,
+        "signals": [
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 69.82996544323129
+    }
+  ]
+}
