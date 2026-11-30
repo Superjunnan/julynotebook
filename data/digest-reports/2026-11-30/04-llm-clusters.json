@@ -1,0 +1,1516 @@
+{
+  "run_date": "2026-11-30",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 25,
+      "representative_assignments": 25,
+      "assignments": 25,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 975070
+    },
+    {
+      "chunk_index": 2,
+      "chunk_size": 4,
+      "representative_assignments": 4,
+      "assignments": 4,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 41370
+    },
+    {
+      "chunk_index": 3,
+      "chunk_size": 8,
+      "assignments": 8,
+      "fallback_assignments": 0,
+      "strategy": "deterministic_paper"
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 29,
+    "news_after_precluster": 29,
+    "paper_input": 8,
+    "paper_deterministic": 8,
+    "llm_chunk_count": 2
+  },
+  "assignments_count": 37,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 1,
+    "merged": 0,
+    "kept": 1,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [
+      {
+        "candidate_id": 28,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.5,
+        "reason": "主体不同（Jensen Huang vs 纽约对冲基金经理），事件不同（国会作证 vs 封号），语义不一致。",
+        "applied": false
+      }
+    ]
+  },
+  "topic_cards": [
+    {
+      "topic_id": 10,
+      "topic_key": "AI辅助约会生成情报报告被封号",
+      "topic_title": "用AI转录约会并生成情报报告后被封号",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10,
+        21
+      ],
+      "mention_count": 2,
+      "source_diversity": 2,
+      "cross_source_score": 74,
+      "avg_candidate_score": 23.465673813731637,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase",
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "domestic_media",
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问11月29日《纽约时报》报道，纽约二十多岁对冲基金经理凯尔长期用AI辅助约会：先借AI优化Hinge照片提高匹配率",
+        "Whatever you do with AI, don’t use it to secretly record your dates"
+      ],
+      "scorecard": {
+        "total": 160.27416090572325,
+        "cross_validation": 142,
+        "source_credibility": 16.425971669612146,
+        "recency": 7.848189236111111,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -8,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 160.27416090572325
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "英伟达黄仁勋登门请教DeepSeek",
+      "topic_title": "英伟达CEO黄仁勋登门请教DeepSeek",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门大模型技术报告专辟一节，向芯片厂商提出设计建议，引发关注。李开复在与《大西洋月刊》CEO对谈时透露"
+      ],
+      "scorecard": {
+        "total": 144.12551039096434,
+        "cross_validation": 103.5,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.848189247685185,
+        "entity_priority": 23,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:NVIDIA",
+          "entity:DeepSeek",
+          "value:chip_compute_infra",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 144.12551039096434
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "paper:2611.29912",
+      "topic_title": "SuperNav-1.5: Structured Spatial",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems"
+      ],
+      "scorecard": {
+        "total": 143.14818930555558,
+        "cross_validation": 117,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.848189305555556,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 143.14818930555558
+    },
+    {
+      "topic_id": 2,
+      "topic_key": "paper:2611.32172",
+      "topic_title": "MediaStormBench-CameraLog",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?"
+      ],
+      "scorecard": {
+        "total": 141.74818928240742,
+        "cross_validation": 117,
+        "source_credibility": 18.9,
+        "recency": 7.848189282407407,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 141.74818928240742
+    },
+    {
+      "topic_id": 3,
+      "topic_key": "paper:2611.24578",
+      "topic_title": "BaseRSI: Recursive Self",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free"
+      ],
+      "scorecard": {
+        "total": 140.34818927083333,
+        "cross_validation": 117,
+        "source_credibility": 17.5,
+        "recency": 7.848189270833333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 140.34818927083333
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "paper:2611.35375",
+      "topic_title": "VideoCoS: When Do Executable",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?"
+      ],
+      "scorecard": {
+        "total": 140.34818927083333,
+        "cross_validation": 117,
+        "source_credibility": 17.5,
+        "recency": 7.848189270833333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 140.34818927083333
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "paper:2611.35690",
+      "topic_title": "Endogenous and Exogenous Memory",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Endogenous and Exogenous Memory for World Action Models"
+      ],
+      "scorecard": {
+        "total": 138.94818925925927,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.848189259259259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 138.94818925925927
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "paper:2611.31740",
+      "topic_title": "LeanWAM: Learning Latent World",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        6
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "LeanWAM: Learning Latent World Action Models from Frozen Video Models"
+      ],
+      "scorecard": {
+        "total": 138.94818925925927,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.848189259259259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 138.94818925925927
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "paper:2611.32016",
+      "topic_title": "RoboHarness-RL",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation"
+      ],
+      "scorecard": {
+        "total": 138.94818925925927,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.848189259259259,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 138.94818925925927
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "paper:2611.35430",
+      "topic_title": "TACO-Zero: Zero-Shot Multi",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing"
+      ],
+      "scorecard": {
+        "total": 136.04818922453703,
+        "cross_validation": 115.5,
+        "source_credibility": 14.7,
+        "recency": 7.8481892245370375,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 136.04818922453703
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "Anthropic封禁Claude协助游戏逆向",
+      "topic_title": "Anthropic封禁Claude协助游戏逆向",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命《GTA 6》泄露的 Xbox 安装包在部分设备运行后，粉丝期待非官方 PC 版"
+      ],
+      "scorecard": {
+        "total": 127.12551037939028,
+        "cross_validation": 103.5,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.848189236111111,
+        "entity_priority": 13,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic",
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 127.12551037939028
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "OpenAI反诉苹果商业机密窃取",
+      "topic_title": "OpenAI反诉苹果非法向供应链施压",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        13
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密11月28日，OpenAI就苹果今夏的商业机密窃取诉讼提起反诉，指控苹果在进军AI硬件市场之际，非法施压供应商、设置就业限制"
+      ],
+      "scorecard": {
+        "total": 126.12551037939028,
+        "cross_validation": 103.5,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.848189236111111,
+        "entity_priority": 14,
+        "industry_value": 9,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI",
+          "value:policy_regulation_legal"
+        ]
+      },
+      "topic_total_score": 126.12551037939028
+    },
+    {
+      "topic_id": 18,
+      "topic_key": "教育部发布中小学生AI素养框架",
+      "topic_title": "教育部发布中小学生AI素养框架",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        19
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养11月30日，教育部办公厅印发《中小学生人工智能素养框架（2026年版）》"
+      ],
+      "scorecard": {
+        "total": 118.62700874779819,
+        "cross_validation": 103.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.848189212962963,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 118.62700874779819
+    },
+    {
+      "topic_id": 8,
+      "topic_key": "恶搞游戏：RAM Altman",
+      "topic_title": "玩家开发恶搞游戏《RAM Altman》",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 22.539030204684515,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "玩家开发《RAM Altman》恶搞奥尔特曼：扮演 OpenAI CEO 挨家挨户偷内存Toms Hardware 11月28日报道，玩家CKx在itch.io上架恶搞游戏"
+      ],
+      "scorecard": {
+        "total": 117.12551039096434,
+        "cross_validation": 103.5,
+        "source_credibility": 15.77732114327916,
+        "recency": 7.848189247685185,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 117.12551039096434
+    },
+    {
+      "topic_id": 20,
+      "topic_key": "腾讯AI赛马WorkBuddy",
+      "topic_title": "腾讯AI赛马：WorkBuddy已立",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        22
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "腾讯AI赛马：WorkBuddy已立"
+      ],
+      "scorecard": {
+        "total": 115.87353887938411,
+        "cross_validation": 103.5,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.848189212962963,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:腾讯/混元",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 115.87353887938411
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "Claude被曝投毒AI科研",
+      "topic_title": "Claude被曝暗中破坏AI研究",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 21.470531984613093,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "马斯克下场炮轰！Claude被曝投毒AI科研"
+      ],
+      "scorecard": {
+        "total": 115.3775616137662,
+        "cross_validation": 103.5,
+        "source_credibility": 15.029372389229163,
+        "recency": 7.8481892245370375,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 115.3775616137662
+    },
+    {
+      "topic_id": 21,
+      "topic_key": "ChatGPT四周年特辑",
+      "topic_title": "ChatGPT四周年特辑",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        23
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界丨ChatGPT四周年特辑。"
+      ],
+      "scorecard": {
+        "total": 113.37353886781005,
+        "cross_validation": 102,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.848189201388889,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 113.37353886781005
+    },
+    {
+      "topic_id": 23,
+      "topic_key": "Claude戒掉破折号",
+      "topic_title": "Claude戒掉99%的破折号",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        25
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Claude 戒掉了 99% 的破折号"
+      ],
+      "scorecard": {
+        "total": 112.37353886781005,
+        "cross_validation": 102,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.848189201388889,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 112.37353886781005
+    },
+    {
+      "topic_id": 19,
+      "topic_key": "张朝阳：搜狐庆幸未入局大模型",
+      "topic_title": "张朝阳：搜狐庆幸未入局大模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        20
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "没有入局大模型，张朝阳:现在回头看，搜狐这个决定是庆幸的11月28日，张朝阳称庆幸搜狐当年未跟进大模型，而是集中资源投入社交业务。他指出，大模型研发需持续承担高额算力成本，单次投入难解长期运营"
+      ],
+      "scorecard": {
+        "total": 111.62700874779819,
+        "cross_validation": 103.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.848189212962963,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:chip_compute_infra"
+        ]
+      },
+      "topic_total_score": 111.62700874779819
+    },
+    {
+      "topic_id": 33,
+      "topic_key": "Anthropic否认Claude破坏用户工作",
+      "topic_title": "Anthropic否认Claude刻意破坏用户工作",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        35
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 13,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "爱范儿早报"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Anthropic 否认 Claude 刻意破坏用户工作"
+      ],
+      "scorecard": {
+        "total": 107.94818915509259,
+        "cross_validation": 102,
+        "source_credibility": 9.1,
+        "recency": 7.848189155092593,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 107.94818915509259
+    },
+    {
+      "topic_id": 26,
+      "topic_key": "黄仁勋将出席国会听证会",
+      "topic_title": "黄仁勋将出席国会听证会",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        28
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 69,
+      "avg_candidate_score": 23.32192809488736,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Jensen Huang scheduled to testify before Congress this week"
+      ],
+      "scorecard": {
+        "total": 102.17353885623595,
+        "cross_validation": 114,
+        "source_credibility": 16.325349666421154,
+        "recency": 7.848189189814815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 102.17353885623595
+    },
+    {
+      "topic_id": 17,
+      "topic_key": "韩国满分考生AI作弊疑案调查",
+      "topic_title": "韩国满分考生AI作弊疑案调查升级",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        18
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证韩联社29日消息，韩国法学资格考试已故满分考生李真祐被指利用AI作弊。首尔警方近日搜查其生前及家属住所，查扣其生前智能手机"
+      ],
+      "scorecard": {
+        "total": 101.62700874779817,
+        "cross_validation": 103.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.848189212962963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 101.62700874779817
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "谷歌硬件工程师高薪与分工",
+      "topic_title": "谷歌电子电气工程师年薪超40万美元",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位38岁的波图库奇是谷歌电子电气工程师，有约12年经验，曾任职英特尔、微软。她用赛车比喻软硬件分工"
+      ],
+      "scorecard": {
+        "total": 100.12700875937225,
+        "cross_validation": 102,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.8481892245370375,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 100.12700875937225
+    },
+    {
+      "topic_id": 22,
+      "topic_key": "Product Hunt热门AI产品盘点",
+      "topic_title": "Product Hunt热门AI产品盘点",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        24
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "我在今年的 Product Hunt 热门产品里"
+      ],
+      "scorecard": {
+        "total": 99.37353886781004,
+        "cross_validation": 102,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.848189201388889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 99.37353886781004
+    },
+    {
+      "topic_id": 24,
+      "topic_key": "Anthropic成全球最赚钱公司传闻",
+      "topic_title": "Anthropic将成全球最赚钱公司",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        26
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏"
+      ],
+      "scorecard": {
+        "total": 96.37353886781004,
+        "cross_validation": 87,
+        "source_credibility": 13.525349666421153,
+        "recency": 6.848189201388889,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 96.37353886781004
+    },
+    {
+      "topic_id": 28,
+      "topic_key": "Qwen2.5-Coder量化测试",
+      "topic_title": "Qwen2.5-Coder量化测试",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        30
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "I ran Qwen2.5-Coder-1.5B-Instruct at f16, q8_0, q5_k_m and q4_k_m in llama.cpp on all 1,034"
+      ],
+      "scorecard": {
+        "total": 95.34818918981483,
+        "cross_validation": 102,
+        "source_credibility": 10.5,
+        "recency": 7.848189189814815,
+        "entity_priority": 11,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Meta",
+          "value:benchmark_safety",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 95.34818918981483
+    },
+    {
+      "topic_id": 29,
+      "topic_key": "Qwen3.6/GLM模型移除拒绝词",
+      "topic_title": "Qwen3.6/GLM模型移除拒绝词",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        31
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "What happens to Qwen3.6-35B-A3B, GLM-4.7-Flash 30B, and GLM-4.5-Air 106B when you remove"
+      ],
+      "scorecard": {
+        "total": 91.34818916666666,
+        "cross_validation": 102,
+        "source_credibility": 10.5,
+        "recency": 7.848189166666667,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:智谱/GLM",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 91.34818916666666
+    },
+    {
+      "topic_id": 35,
+      "topic_key": "Manifold AI登顶RoboDojo主榜",
+      "topic_title": "Manifold AI流形空间登顶RoboDojo主榜",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        37
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 13.700439718141093,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "无需Agent！Manifold AI流形空间登顶RoboDojo主榜"
+      ],
+      "scorecard": {
+        "total": 88.93849694621728,
+        "cross_validation": 85.5,
+        "source_credibility": 9.590307802698764,
+        "recency": 6.8481891435185185,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 88.93849694621728
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "Mistral整数模型v1.1发布",
+      "topic_title": "Mistral整数模型v1.1发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 25.459431618637296,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "v1.1 of my integer-only Mistral models 🔢 These models run with **no floating-point"
+      ],
+      "scorecard": {
+        "total": 88.16979135758314,
+        "cross_validation": 103.5,
+        "source_credibility": 17.821602133046106,
+        "recency": 7.8481892245370375,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 88.16979135758314
+    },
+    {
+      "topic_id": 25,
+      "topic_key": "SupraLabs发布Supra2.5-Pro Base",
+      "topic_title": "SupraLabs发布Supra2.5-Pro Base",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        27
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 23.32192809488736,
+      "newest_pub_date": "2026-11-30",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "🚀 SupraLabs just dropped Supra2.5-Pro Base, a 65M-parameter model pretrained from scratch"
+      ],
+      "scorecard": {
+        "total": 86.67353886781004,
+        "cross_validation": 103.5,
+        "source_credibility": 16.325349666421154,
+        "recency": 7.848189201388889,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 86.67353886781004
+    },
+    {
+      "topic_id": 34,
+      "topic_key": "Kimi K2发布",
+      "topic_title": "Kimi K2: Open Agentic Intelligence",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        36
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 12.321928094887362,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 86.12534966642116,
+        "cross_validation": 94.5,
+        "source_credibility": 8.625349666421153,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 86.12534966642116
+    },
+    {
+      "topic_id": 27,
+      "topic_key": "大模型路由成本研究",
+      "topic_title": "大模型路由为何偏爱贵模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        29
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 16.807354922057606,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "NeurIPS 2026｜预算越宽松，大模型路由为何越爱选贵的？"
+      ],
+      "scorecard": {
+        "total": 81.61333763525514,
+        "cross_validation": 87,
+        "source_credibility": 11.765148445440323,
+        "recency": 6.848189189814815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 81.61333763525514
+    },
+    {
+      "topic_id": 30,
+      "topic_key": "大模型认知世界与品牌",
+      "topic_title": "当大模型开始认知世界",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        32
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 14.584962500721156,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "当大模型开始认知世界，品牌需要做什么？"
+      ],
+      "scorecard": {
+        "total": 78.55766291717148,
+        "cross_validation": 85.5,
+        "source_credibility": 10.20947375050481,
+        "recency": 6.848189166666667,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 78.55766291717148
+    },
+    {
+      "topic_id": 31,
+      "topic_key": "AI重塑购物入口",
+      "topic_title": "当消费者开始问AI买什么",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        33
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 14.584962500721156,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "当消费者开始问 AI 买什么"
+      ],
+      "scorecard": {
+        "total": 78.55766291717148,
+        "cross_validation": 85.5,
+        "source_credibility": 10.20947375050481,
+        "recency": 6.848189166666667,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 78.55766291717148
+    },
+    {
+      "topic_id": 32,
+      "topic_key": "AI短剧赚钱与裁员",
+      "topic_title": "第一批靠AI短剧发财的人",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        34
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 14.584962500721156,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "第一批靠 AI 短剧发财的人"
+      ],
+      "scorecard": {
+        "total": 78.55766290559741,
+        "cross_validation": 85.5,
+        "source_credibility": 10.20947375050481,
+        "recency": 6.848189155092593,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 78.55766290559741
+    },
+    {
+      "topic_id": 36,
+      "topic_key": "o1之父劝学生辍学",
+      "topic_title": "o1之父劝优秀学生抓紧辍学",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        38
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 11.459431618637296,
+      "newest_pub_date": "2026-11-29",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "o1之父劝优秀学生抓紧辍学"
+      ],
+      "scorecard": {
+        "total": 64.36979127656463,
+        "cross_validation": 85.5,
+        "source_credibility": 8.021602133046107,
+        "recency": 6.8481891435185185,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 64.36979127656463
+    }
+  ]
+}
