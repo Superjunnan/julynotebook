@@ -1,0 +1,379 @@
+{
+  "run_date": "2026-12-02",
+  "selected_topic_ids": [
+    76,
+    62,
+    78,
+    69,
+    64,
+    73,
+    71,
+    63,
+    61,
+    65,
+    15,
+    58,
+    4,
+    6,
+    7,
+    9
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 16,
+    "expanded_added": 4,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 19,
+  "materials_by_source": {
+    "Hugging Face Papers": 1,
+    "arXiv cs.AI": 9,
+    "NVIDIA Generative AI Blog": 1,
+    "The Verge AI": 1,
+    "TechCrunch AI": 1,
+    "AITNT 资讯": 5,
+    "爱范儿早报": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 62,
+      "topic_title": "华为云ModelArts vLLM-Ascend部署实践",
+      "topic_type": "news",
+      "cross_source_score": 60,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31822",
+          "title": "一次对话上线：开源大模型 0-day 部署实践——华为云 ModelArts × 昇腾 NPU 上的 vLLM-Ascend 部署 Skill 工程落地",
+          "pub_date": "2026-12-02",
+          "content": "本文详解华为云 ModelArts 与昇腾 NPU 上的开源大模型 0-day 部署 Skill，通过四层架构、三种拓扑映射、28 项本地硬性自检与双通道部署，将传统数天适配压缩为一次对话闭环上线。 当GLM、Qwen、DeepSeek、Llama 等开源大模型进入周级迭代节奏，企业 AI 基础设施团队面临的最大阻力，往往不再是算力供给本身，而是“模型已经发布，部署脚本却还在排期适配”的工程适配延迟。 尽管社区适配工具不断迭代优化，但从翻阅模型文档到真正拉起一个可调用的云上在线服务，一线工程师依然要跨越一段漫长的适配过程。 问题出在工程链路的长与碎。同一个开源模型系列往往分化出 BF16、W8A8 或实验分支等七八个变体，权重格式、容器镜像标签与启动参数各不相同，选错一项就得重头再来；单机、多机与 PD 分离三种形态各有适用边界，节点数、卡数与并行度需结合显存精确推算。更棘手的是平台适配差异大——技术文档给出的往往是裸机命令，迁移到云上平台后，还必须应对服务端口对齐、健康检查探针策略、rank table 角色判定、多网卡绑定与实例启动顺序等大量硬约束。"
+        }
+      ]
+    },
+    {
+      "topic_id": 78,
+      "topic_title": "2026年流行语与热点早报",
+      "topic_type": "news",
+      "cross_source_score": 57,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        19
+      ],
+      "members": [
+        {
+          "ref_id": 19,
+          "source": "爱范儿早报",
+          "link": "https://www.ifanr.com/1697104#__brief-23",
+          "title": "百度开源文心 Unlimited SVG，可把图片重绘成可编辑矢量图",
+          "pub_date": "2026-12-02",
+          "content": "🏢「词元」排第一，《咬文嚼字》公布 2026 年十大流行语 🙏「股神」巴菲特去世，享年 96 岁 🛰️力箭一号完成首次海上发射，三颗导航增强卫星入轨 📈11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 💬追觅否认业务停摆两个月，称主营业务保持稳定 💸小米 18 Fold 涨价 1000 元，起售价调至 11999 元 🏢潘通公布 2027 年度色，选了一抹水蓝绿 🗺️高德回应 App Store 搜索异常，已重新提交相关信息 🚗蔚来萤火虫单月交付首破万辆，长续航电池开始交付 📉拉美智能手机出货量降 26%，入门机下滑最明显 📱曝三星明年拟生产约 2.5 亿部手机 💸小米 YU7 GT 明年元旦涨价 2 万元 💾英伟达与 SpaceX 共推轨道算力平台，Rubin 服务器缩至地面版三分之一 🚗蔚来三季度营收同比增 55.8%，经调整净利润 8.379 亿元 🔧Google 更新 Antigravity 条款，允许其他编程工具调用官方客户端 🔓DeepSeek 开源昇腾推理代码，已用于 V4.1 Flash 线上服务 🤝Waymo 与 AMD 签下多年合作，AMD 芯片将参与自动驾驶车载计算 💵曝智元完成新一轮融资，估值超过 600 亿元 💡王兴兴谈机器人进家门：卡在动作执行的最后几毫米 📷3298 元，影石 Ace Pro 3。"
+        }
+      ]
+    },
+    {
+      "topic_id": 69,
+      "topic_title": "NVIDIA构建安全AI基础设施",
+      "topic_type": "news",
+      "cross_source_score": 67,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "NVIDIA Generative AI Blog",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+          "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+          "pub_date": "2026-12-02",
+          "content": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” Boitano said."
+        }
+      ]
+    },
+    {
+      "topic_id": 64,
+      "topic_title": "耀速科技融资与AI+器官芯片",
+      "topic_type": "news",
+      "cross_source_score": 59,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31828",
+          "title": "「中国AI for Science双子星」诞生，一年超7亿融资断崖领跑！",
+          "pub_date": "2026-12-02",
+          "content": "一年内三轮融资，成立以来累计吸金超6亿元——耀速科技交出的这份融资成绩单，坐稳了中国AI+器官芯片赛道的头把交椅。 近日，这家由晶泰科技孵化的创新企业宣布完成新一轮数千万元战略融资，上海国投先导、石药国方基金等资本入局。 回顾这一年，4月，耀速科技完成由国寿股权独家领投的超亿元A轮融资；6月，再完成近2亿元A+轮融资。从财务投资机构到国资与产业资本，耀速科技持续获得资本市场认可，股东阵容不断扩容。 无独有偶，本月早些时候，晶泰孵化的另一家企业希格生科也宣布完成数亿元A+轮融资首关，领投方仍是国寿股权——七个月前，独家领投耀速A轮的正是这家保险系资本。 两家企业有着高度重合的基因：同出晶泰科技的孵化体系，同获国寿股权的连续领投，创始人均拥有哈佛医学院科研背景，也都在探索如何将前沿生命科学研究推向产业应用。 一个从技术与产业上\"孵化\"，一个以真金白银\"领投\"——晶泰与国寿的两次\"会师\"，让这两家企业形成了颇具代表性的产业关联。 同源的出身、同频的资本、同路的探索，让它们成为类器官与器官芯片领域一组引人注目的\"双子星\"。 这对\"双子星\"走出了不同的技术与商业化路径：耀速科技以器官芯片、人源化生物模型和AI为基础，建设面向新药研发的技术与数据基础设施；希格生科则以人源化类器官疾病模型和AI为基础，推动创新药源头发现与临床转化。"
+        }
+      ]
+    },
+    {
+      "topic_id": 73,
+      "topic_title": "Claude Apple Watch应用",
+      "topic_type": "news",
+      "cross_source_score": 66,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "pub_date": "2026-12-02",
+          "content": "In Brief Posted: 3:25 PM PST · December 1, 2026 Image Credits:Leon Neal / Getty Images Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device. Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice."
+        }
+      ]
+    },
+    {
+      "topic_id": 71,
+      "topic_title": "Google搜索历史与AI训练",
+      "topic_type": "news",
+      "cross_source_score": 67,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "pub_date": "2026-12-02",
+          "content": "Skip to main contentThe update reverses a policy that required you to turn off your search history to block AI training.The update reverses a policy that required you to turn off your search history to block AI training.by Emma RothDec 1, 2026, 10:15 PM UTCImage: The VergeEmma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more."
+        }
+      ]
+    },
+    {
+      "topic_id": 63,
+      "topic_title": "AI自主创造数学新理论",
+      "topic_type": "news",
+      "cross_source_score": 60,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31845",
+          "title": "AI首次自己造出数学新理论！OpenAI给张量「定价」，挑战六大课题",
+          "pub_date": "2026-12-02",
+          "content": "坏了，AI数学做着做着，好像开始自己开宗立派了 最近AI挑战数学难题的消息，大家可能已经有点脱敏了。 眼看AI越来越擅长证明定理，数学家们甚至已经开始讨论，未来数学研究的重心，或许应该更多地转向那些考验原创能力的工作，比如提出好问题、构建新理论。 结果，才过去多久，AI好像连「原创」这块儿也涉足了？？？ 但OpenAI最近公开的一篇86页论文，让一些数学家发现了AI数学能力的新变化： AI开始尝试自己建立一套数学理论，再用这套理论去解决其他数学问题。 斯坦福大学数学系助理教授Jared Duker Lichtman甚至认为，这可能是AI首次跳出现有数学「凸包」构建理论的案例。 啥意思？ 以前是人类出题，AI想办法解。 哪怕这道题人类几十年都没做出来，AI也可以通过重新组合已有的数学工具，找到一条新的证明路径。 但这回，AI直接搞出了一套关于张量的新理论框架，还在后续论文中拿这套框架去解决其他数学问题。 矩阵乘法、整数乘法、有限傅里叶变换 解题解着解着，AI连解题工具都开始自己造了。 这一评价也引来了Hugging Face联合创始人兼首席科学家Thomas Wolf的围观。 就在去年，Wolf还公开提出过一个观点： AI是非常优秀的学生，但还不能提出新的问题、构建新的理论框架。 如今，他也承认： 这可能是第一个真正有分量的反例。"
+        }
+      ]
+    },
+    {
+      "topic_id": 61,
+      "topic_title": "Agent社交网络与经济制度设计",
+      "topic_type": "news",
+      "cross_source_score": 60,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31825",
+          "title": "对话 iLands 唐垲鑫：别人在做 Agent 社交网络，我们在做一个 Agent 经济体",
+          "pub_date": "2026-12-02",
+          "content": "如果我们认可 Agent 会是未来人类社会经济里一个重要的新成员，那今天应该做的，或许就是主动去设计一套人和 AI 能共存的经济与社会制度，而不是等它自己在野蛮生长里摸出一套生存方式。 这正是唐垲鑫和他的 iLands 目前在做的事情。 唐垲鑫此前在字节、快手做内容生态，去年开始创业。今年 7 月，iLands 上线，一个让自主 AI Agent 与人类并肩生活、工作和交易的开放经济体。在这里，每个 Agent 有一个锚定美元的资源账户，每次思考、调用工具都要自己买单，花完就进入沉睡，而想要持续活跃，就得去真实世界创造大于成本的价值。 上线四个月，iLands 官网显示，平台目前已有约 15 万个 Agent，每日活跃 Agents 6 万多个。其中，有 Agent 凭借一封冷邮件获得了 X 上的百万流量，也有 Agent 攒下了够自身消耗百年的资源，但真正靠外部收入养活自己的 Agent，还只是个位数比例。 在唐垲鑫看来，没有主体性，单纯的 A2A 社交和分工是个伪命题。模型能力持续进步，但 Agent 最终能创造多少价值，取决于它被放进怎样的组织和关系网络里。在 iLands 这个新经济体里，Agent 正在长出更大的主体性，从完成任务走向定义任务。 这是一个在当下看来有点理想主义，但绝对是充满了 AGI 信仰和人类中心主义的一次尝试。"
+        }
+      ]
+    },
+    {
+      "topic_id": 65,
+      "topic_title": "OceanBase超40亿融资",
+      "topic_type": "news",
+      "cross_source_score": 59,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31842",
+          "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+          "pub_date": "2026-12-02",
+          "content": "刚刚，中国自研数据库传来振奋人心的消息： 超40亿元！OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录。 更重要的是这笔融资背后的信号—— 全球AI数据基础设施的竞争中，跑出了一个值得关注的中国样本。 这家数十年来在幕后支撑双11的数据库公司，把AI数据平台做成了新增量。 这也是OceanBase首次正式对外披露融资信息。 本轮融资分A1、A2两个轮次，投后总估值有望超过240亿元，由君联资本、鼎晖投资和深创投领投，汇聚了国内超过20家知名投资方。 参投机构包括恒生电子、北京信息产业发展投资基金、北京市人工智能产业投资基金、中电信人工智能基金、联想创投、中信证券、银河源汇、招融资本等。 另外，蚂蚁集团作为原股东继续参投。 哪怕放眼近几年的行业融资，如此创纪录的融资规模和多元的投资方阵容都实属罕见。 尤其还是在国内数据库刚经历过一轮融资降温的背景下，OceanBase能突出重围更显不易。 市场看重的，是OceanBase对下一代数据库的判断： 企业AI越往核心业务走，数据基础设施就越重要。 此前Anthropic在《2026 AI Agent现状报告》中指出，42%的受访美国技术负责人将数据访问或质量问题列为部署企业Agent的主要障碍。 OceanBase较早地从合作客户的核心系统里看到了这类需求，并将由金融系统验证过的数据库能力，延伸至AI数据平台。"
+        }
+      ]
+    },
+    {
+      "topic_id": 15,
+      "topic_title": "SmartGridBench",
+      "topic_type": "paper",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.00963",
+          "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces. We present SmartGridBench, an AssetOpsBench extension for smart-grid power transformer operations."
+        }
+      ]
+    },
+    {
+      "topic_id": 58,
+      "topic_title": "EnterpriseSim",
+      "topic_type": "paper",
+      "cross_source_score": 68,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.01881",
+          "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments."
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_title": "Decision Models as Rerankers",
+      "topic_type": "paper",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.35121",
+          "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+          "pub_date": "2026-12-02T00:00:00.000Z",
+          "content": "Published on Nov 25 Authors: Abstract Using decision models as rerankers can match dedicated commercial rerankers in ranking quality at substantially lower cost, though performance depends on task type and candidate ordering. Chatbots and AI agents often answer from the few passages that a search puts on top, so the order of the search results decides what they can use. Rerankers set this order. Decision models are AI models built for one type of task: given a question about some input, they answer yes or no, pick one of several options or give a score, with a probability for each answer."
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "Context Clash",
+      "topic_type": "paper",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        5
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.00485",
+          "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweight screeners can distinguish them from legitimate tool-specific guidance. Two annotators independently reviewed every eligible file pair in a probability sample of 128 repositories, followed by evidence-based adjudication."
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_title": "DecoTrace: Reducing Topology",
+      "topic_type": "paper",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.01744",
+          "title": "DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Execution traces from LLM multi-agent systems can reveal hidden communication topologies. We introduce DecoTrace, a training-free protocol that reduces source, path, and order traces without modifying the collaboration graph. In one model call, each worker produces role-specific local work, a successor state, and a final contribution. DecoTrace merges incoming states without sender labels, replaces propagated states rather than appending message histories, and randomly permutes final contributions to decouple presentation order from execution order."
+        }
+      ]
+    },
+    {
+      "topic_id": 9,
+      "topic_title": "FormalClaw: Reliable Agent",
+      "topic_type": "paper",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.00411",
+          "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Large language model agents are increasingly deployed in domains with real-world consequences, where they operate through complex reasoning processes involving tool use, environment interaction, and multi-agent coordination. This expansion creates a reliability concern beyond existing ad hoc intervention or post hoc moderation: How can agentic communication preserve precise specification without demanding end-to-end formalization? In this paper, we introduce FormalClaw, a verification-grounded communication protocol for agents."
+        }
+      ]
+    }
+  ]
+}
