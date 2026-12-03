@@ -1,0 +1,3899 @@
+{
+  "run_date": "2026-12-04",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 25,
+      "representative_assignments": 25,
+      "assignments": 25,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 43869
+    },
+    {
+      "chunk_index": 2,
+      "chunk_size": 12,
+      "representative_assignments": 12,
+      "assignments": 12,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 3719146
+    },
+    {
+      "chunk_index": 3,
+      "chunk_size": 60,
+      "assignments": 60,
+      "fallback_assignments": 0,
+      "strategy": "deterministic_paper"
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 37,
+    "news_after_precluster": 37,
+    "paper_input": 60,
+    "paper_deterministic": 60,
+    "llm_chunk_count": 2
+  },
+  "assignments_count": 97,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 10,
+    "merged": 0,
+    "kept": 0,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [],
+    "note": "llm_retryable_error_fallback_keep"
+  },
+  "topic_cards": [
+    {
+      "topic_id": 76,
+      "topic_key": "NVIDIA黄仁勋回应芯片走私指控",
+      "topic_title": "NVIDIA黄仁勋回应芯片走私指控",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        76
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+      ],
+      "scorecard": {
+        "total": 150.1248554251118,
+        "cross_validation": 117,
+        "source_credibility": 17.074622195945132,
+        "recency": 8.050233229166667,
+        "entity_priority": 12,
+        "industry_value": 10,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:NVIDIA",
+          "value:chip_compute_infra"
+        ]
+      },
+      "topic_total_score": 150.1248554251118
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "paper:2612.03065",
+      "topic_title": "AscendInfraBench",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure"
+      ],
+      "scorecard": {
+        "total": 146.95023331018518,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 18,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:chip_compute_infra",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 146.95023331018518
+    },
+    {
+      "topic_id": 24,
+      "topic_key": "paper:2612.02930",
+      "topic_title": "What Does the Success Rate Hide?",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        24
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment"
+      ],
+      "scorecard": {
+        "total": 145.95023327546298,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 17,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:policy_regulation_legal",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 145.95023327546298
+    },
+    {
+      "topic_id": 73,
+      "topic_key": "Gemini API引入对话中指令",
+      "topic_title": "Gemini API引入对话中指令",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        73
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 25.459431618637296,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "Google AI Blog"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Introducing mid-conversation instructions in the Gemini API"
+      ],
+      "scorecard": {
+        "total": 142.87183536221278,
+        "cross_validation": 117,
+        "source_credibility": 17.821602133046106,
+        "recency": 8.050233229166667,
+        "entity_priority": 13,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Google/DeepMind",
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 142.87183536221278
+    },
+    {
+      "topic_id": 8,
+      "topic_key": "paper:2612.04309",
+      "topic_title": "Multi Surface Attack",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface"
+      ],
+      "scorecard": {
+        "total": 141.3502333101852,
+        "cross_validation": 105,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 141.3502333101852
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "paper:2611.37703",
+      "topic_title": "CoT-Factory: Synthesizing the",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories"
+      ],
+      "scorecard": {
+        "total": 139.95023329861112,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233298611111,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 139.95023329861112
+    },
+    {
+      "topic_id": 17,
+      "topic_key": "paper:2612.04234",
+      "topic_title": "Locally Correct",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System"
+      ],
+      "scorecard": {
+        "total": 139.95023329861112,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233298611111,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 139.95023329861112
+    },
+    {
+      "topic_id": 28,
+      "topic_key": "paper:2611.19122",
+      "topic_title": "Agent-Guided Process Verification",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        28
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Agent-Guided Process Verification for Mathematical Self-Correction"
+      ],
+      "scorecard": {
+        "total": 138.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 138.55023327546297
+    },
+    {
+      "topic_id": 54,
+      "topic_key": "paper:2611.08615",
+      "topic_title": "s$^3$: Simple Scaling of Swarms",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        54
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "s$^3$: Simple Scaling of Swarms via Cooperative Multi-agent RL"
+      ],
+      "scorecard": {
+        "total": 138.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 138.55023325231483
+    },
+    {
+      "topic_id": 55,
+      "topic_key": "paper:2611.39546",
+      "topic_title": "ScientistCrew: A Multi-Agent Crew",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        55
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks"
+      ],
+      "scorecard": {
+        "total": 138.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 138.55023325231483
+    },
+    {
+      "topic_id": 60,
+      "topic_key": "paper:2612.04274",
+      "topic_title": "What Survives Preregistered",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        60
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "What Survives Preregistered Testing in Multi-Agent Handoffs?"
+      ],
+      "scorecard": {
+        "total": 138.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 138.55023325231483
+    },
+    {
+      "topic_id": 65,
+      "topic_key": "Google推出AI游戏制作工具Pillowfort",
+      "topic_title": "Google推出AI游戏制作工具Pillowfort",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        65
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23.584962500721154,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Google has a new game-making tool for ‘co-creation’ with AI"
+      ],
+      "scorecard": {
+        "total": 137.55970699124555,
+        "cross_validation": 117,
+        "source_credibility": 16.509473750504807,
+        "recency": 8.050233240740742,
+        "entity_priority": 13,
+        "industry_value": 7,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Google/DeepMind",
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 137.55970699124555
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "paper:2612.02758",
+      "topic_title": "Beyond Binary Benchmarks",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        12
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents"
+      ],
+      "scorecard": {
+        "total": 136.95023331018518,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 136.95023331018518
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "paper:2612.03266",
+      "topic_title": "DoctorGym: Beyond Complete-Chart",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous"
+      ],
+      "scorecard": {
+        "total": 136.95023329861112,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233298611111,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 136.95023329861112
+    },
+    {
+      "topic_id": 19,
+      "topic_key": "paper:2612.02482",
+      "topic_title": "RBioBench: an execution-based",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        19
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "RBioBench: an execution-based benchmark for biomedical R code generation"
+      ],
+      "scorecard": {
+        "total": 136.95023328703704,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233287037037,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 136.95023328703704
+    },
+    {
+      "topic_id": 23,
+      "topic_key": "paper:2612.03215",
+      "topic_title": "Visa Agentic Commerce Benchmark",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        23
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Visa Agentic Commerce Benchmark"
+      ],
+      "scorecard": {
+        "total": 136.95023327546298,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 136.95023327546298
+    },
+    {
+      "topic_id": 25,
+      "topic_key": "paper:2612.03696",
+      "topic_title": "Who's Asking? A Role-Conditioned",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        25
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents"
+      ],
+      "scorecard": {
+        "total": 136.95023327546298,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 136.95023327546298
+    },
+    {
+      "topic_id": 44,
+      "topic_key": "paper:2612.04357",
+      "topic_title": "Grounded Policy Learning for",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        44
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Grounded Policy Learning for Computer Use Agents"
+      ],
+      "scorecard": {
+        "total": 136.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 9,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:policy_regulation_legal"
+        ]
+      },
+      "topic_total_score": 136.55023326388888
+    },
+    {
+      "topic_id": 27,
+      "topic_key": "paper:2612.01413",
+      "topic_title": "3AGameFactory-GameBench",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        27
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development"
+      ],
+      "scorecard": {
+        "total": 135.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 135.55023327546297
+    },
+    {
+      "topic_id": 32,
+      "topic_key": "paper:2612.03202",
+      "topic_title": "Beyond Visual Hallucinations",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        32
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts"
+      ],
+      "scorecard": {
+        "total": 135.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 135.55023327546297
+    },
+    {
+      "topic_id": 46,
+      "topic_key": "paper:2612.04019",
+      "topic_title": "ImpliCue: A Benchmark for",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        46
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues"
+      ],
+      "scorecard": {
+        "total": 135.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 135.55023326388888
+    },
+    {
+      "topic_id": 57,
+      "topic_key": "paper:2612.04217",
+      "topic_title": "Shell or Screen? Benchmarking",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        57
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use"
+      ],
+      "scorecard": {
+        "total": 135.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 135.55023325231483
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "paper:2612.02919",
+      "topic_title": "Actions Without Reasons",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 33,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real"
+      ],
+      "scorecard": {
+        "total": 134.6502333449074,
+        "cross_validation": 106.5,
+        "source_credibility": 23.099999999999998,
+        "recency": 7.050233344907407,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 134.6502333449074
+    },
+    {
+      "topic_id": 2,
+      "topic_key": "paper:2612.03088",
+      "topic_title": "PQCImplement-Bench",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 31,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in"
+      ],
+      "scorecard": {
+        "total": 133.2502333333333,
+        "cross_validation": 106.5,
+        "source_credibility": 21.7,
+        "recency": 7.050233333333333,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 133.2502333333333
+    },
+    {
+      "topic_id": 3,
+      "topic_key": "paper:2612.03381",
+      "topic_title": "ReproBoundary",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 31,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?"
+      ],
+      "scorecard": {
+        "total": 133.25023332175925,
+        "cross_validation": 106.5,
+        "source_credibility": 21.7,
+        "recency": 7.05023332175926,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 133.25023332175925
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "paper:2611.41874",
+      "topic_title": "Millie 2: Streaming a 177-Billion",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 31,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context"
+      ],
+      "scorecard": {
+        "total": 133.25023332175925,
+        "cross_validation": 106.5,
+        "source_credibility": 21.7,
+        "recency": 7.05023332175926,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 133.25023332175925
+    },
+    {
+      "topic_id": 71,
+      "topic_key": "OpenAI因气候污染面临人权投诉",
+      "topic_title": "OpenAI因气候污染面临人权投诉",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        71
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 25.459431618637296,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "OpenAI slapped with a human rights complaint over its climate pollution"
+      ],
+      "scorecard": {
+        "total": 132.87183536221278,
+        "cross_validation": 117,
+        "source_credibility": 17.821602133046106,
+        "recency": 8.050233229166667,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 132.87183536221278
+    },
+    {
+      "topic_id": 78,
+      "topic_key": "Warren参议员质询NVIDIA中国芯片销售",
+      "topic_title": "Warren参议员质询NVIDIA中国芯片销售",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        79
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 22.39231742277876,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+      ],
+      "scorecard": {
+        "total": 132.72485541353774,
+        "cross_validation": 102,
+        "source_credibility": 15.674622195945132,
+        "recency": 7.050233217592592,
+        "entity_priority": 12,
+        "industry_value": 10,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:NVIDIA",
+          "value:chip_compute_infra"
+        ]
+      },
+      "topic_total_score": 132.72485541353774
+    },
+    {
+      "topic_id": 69,
+      "topic_key": "NVIDIA高管谈医疗保健中的AI",
+      "topic_title": "NVIDIA高管谈医疗保健中的AI",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        69
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 26.523561956057012,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "NVIDIA Generative AI Blog"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "NVIDIA’s Rory Kelleher: In Healthcare"
+      ],
+      "scorecard": {
+        "total": 131.61672660998065,
+        "cross_validation": 117,
+        "source_credibility": 18.566493369239907,
+        "recency": 8.050233240740742,
+        "entity_priority": 12,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:NVIDIA"
+        ]
+      },
+      "topic_total_score": 131.61672660998065
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "paper:2612.03206",
+      "topic_title": "DoG: Sniffing Out Overconfidence",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring"
+      ],
+      "scorecard": {
+        "total": 130.35023332175925,
+        "cross_validation": 105,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.05023332175926,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 130.35023332175925
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "paper:2612.03156",
+      "topic_title": "EventBridgeVLM",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        6
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "EventBridgeVLM: Always-On Events, On-Demand RGB for Efficient Video-Language Understanding"
+      ],
+      "scorecard": {
+        "total": 130.35023332175925,
+        "cross_validation": 105,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.05023332175926,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 130.35023332175925
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "paper:2612.02506",
+      "topic_title": "MergeReady-Bench",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing"
+      ],
+      "scorecard": {
+        "total": 130.3502333101852,
+        "cross_validation": 105,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 130.3502333101852
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "paper:2612.04338",
+      "topic_title": "SpatialDarwin: Harness Evolution",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "SpatialDarwin: Harness Evolution for Spatial Reasoning"
+      ],
+      "scorecard": {
+        "total": 130.3502333101852,
+        "cross_validation": 105,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 130.3502333101852
+    },
+    {
+      "topic_id": 86,
+      "topic_key": "AI系统治理与人在回路",
+      "topic_title": "AI系统治理与人在回路",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        87,
+        88
+      ],
+      "mention_count": 2,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 20.16096404744368,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "MIT Technology Review AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Building for two complementary modes of AI work",
+        "Rethinking governance for AI at scale"
+      ],
+      "scorecard": {
+        "total": 130.16290805080317,
+        "cross_validation": 115,
+        "source_credibility": 14.112674833210576,
+        "recency": 7.050233217592592,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -8,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 130.16290805080317
+    },
+    {
+      "topic_id": 77,
+      "topic_key": "NVIDIA禁止Megaspeed供应",
+      "topic_title": "NVIDIA禁止Megaspeed供应",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        78
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Huang explains why Nvidia banned Megaspeed in June 2025"
+      ],
+      "scorecard": {
+        "total": 130.1248554251118,
+        "cross_validation": 117,
+        "source_credibility": 17.074622195945132,
+        "recency": 8.050233229166667,
+        "entity_priority": 12,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:NVIDIA"
+        ]
+      },
+      "topic_total_score": 130.1248554251118
+    },
+    {
+      "topic_id": 66,
+      "topic_key": "AI购物助手在黑色星期五表现不佳",
+      "topic_title": "AI购物助手在黑色星期五表现不佳",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        66
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 25.584962500721154,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "My AI shopping agent failed me on Black Friday"
+      ],
+      "scorecard": {
+        "total": 129.95970699124555,
+        "cross_validation": 117,
+        "source_credibility": 17.909473750504805,
+        "recency": 8.050233240740742,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 129.95970699124555
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "paper:2611.11368",
+      "topic_title": "BiVerify: Closing the Loop",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        13
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "BiVerify: Closing the Loop Between Backward and Forward Verification for Mathematical Self"
+      ],
+      "scorecard": {
+        "total": 128.95023331018518,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023331018518
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "paper:2612.03822",
+      "topic_title": "Inverse VFX",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Inverse VFX: Recovering Executable Effect Trees from Text and Video"
+      ],
+      "scorecard": {
+        "total": 128.95023329861112,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233298611111,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023329861112
+    },
+    {
+      "topic_id": 18,
+      "topic_key": "paper:2612.03366",
+      "topic_title": "RACE: Rule-evolving Agentic",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        18
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "RACE: Rule-evolving Agentic Context Engineering"
+      ],
+      "scorecard": {
+        "total": 128.95023329861112,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233298611111,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023329861112
+    },
+    {
+      "topic_id": 20,
+      "topic_key": "paper:2611.31117",
+      "topic_title": "Self-Upgrading Embodied Agents",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        20
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Self-Upgrading Embodied Agents"
+      ],
+      "scorecard": {
+        "total": 128.95023328703704,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233287037037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023328703704
+    },
+    {
+      "topic_id": 21,
+      "topic_key": "paper:2612.02762",
+      "topic_title": "SparseGUI: Accelerating Long",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        21
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention"
+      ],
+      "scorecard": {
+        "total": 128.95023328703704,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233287037037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023328703704
+    },
+    {
+      "topic_id": 22,
+      "topic_key": "paper:2612.03803",
+      "topic_title": "STEM: Active Abductive Reasoning",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        22
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio"
+      ],
+      "scorecard": {
+        "total": 128.95023328703704,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233287037037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023328703704
+    },
+    {
+      "topic_id": 26,
+      "topic_key": "paper:2611.39516",
+      "topic_title": "GameSWE: Evaluating Coding Agents",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        26
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "GameSWE: Evaluating Coding Agents in Live Game Runtimes"
+      ],
+      "scorecard": {
+        "total": 128.95023327546298,
+        "cross_validation": 105,
+        "source_credibility": 18.9,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 128.95023327546298
+    },
+    {
+      "topic_id": 75,
+      "topic_key": "AI行业GPU泡沫担忧",
+      "topic_title": "AI行业GPU泡沫担忧",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        75
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "The most important indicator in AI hasn’t turned red yet"
+      ],
+      "scorecard": {
+        "total": 128.1248554251118,
+        "cross_validation": 117,
+        "source_credibility": 17.074622195945132,
+        "recency": 8.050233229166667,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:chip_compute_infra"
+        ]
+      },
+      "topic_total_score": 128.1248554251118
+    },
+    {
+      "topic_id": 29,
+      "topic_key": "paper:2612.03968",
+      "topic_title": "Agentic program search for",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        29
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Agentic program search for primordial black hole models in single-field inflation"
+      ],
+      "scorecard": {
+        "total": 127.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023327546297
+    },
+    {
+      "topic_id": 30,
+      "topic_key": "paper:2612.02543",
+      "topic_title": "Answer-Only Accuracy Measures the",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        30
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap"
+      ],
+      "scorecard": {
+        "total": 127.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023327546297
+    },
+    {
+      "topic_id": 31,
+      "topic_key": "paper:2612.03651",
+      "topic_title": "AutoCache: Agentic Search for LLM",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        31
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "AutoCache: Agentic Search for LLM Prefix Cache Compression"
+      ],
+      "scorecard": {
+        "total": 127.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023327546297
+    },
+    {
+      "topic_id": 33,
+      "topic_key": "paper:2612.03899",
+      "topic_title": "BRepFacetGen: Reverse Engineering",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        33
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "BRepFacetGen: Reverse Engineering B-Reps By Generative Face Segmentation"
+      ],
+      "scorecard": {
+        "total": 127.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023327546297
+    },
+    {
+      "topic_id": 34,
+      "topic_key": "paper:2612.03330",
+      "topic_title": "CareHarness: A Biopsychosocial",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        34
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents"
+      ],
+      "scorecard": {
+        "total": 127.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023327546297
+    },
+    {
+      "topic_id": 35,
+      "topic_key": "paper:2612.02741",
+      "topic_title": "CogArch: An Empirical Study of",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        35
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team"
+      ],
+      "scorecard": {
+        "total": 127.55023327546297,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233275462963,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023327546297
+    },
+    {
+      "topic_id": 36,
+      "topic_key": "paper:2611.40348",
+      "topic_title": "Eq.Bot: Model-Agnostic",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        36
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 37,
+      "topic_key": "paper:2612.03862",
+      "topic_title": "Evidence and Trends in AI",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        37
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Evidence and Trends in AI Monitorability"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 38,
+      "topic_key": "paper:2612.02770",
+      "topic_title": "EvidenceTree",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        38
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 39,
+      "topic_key": "paper:2612.03587",
+      "topic_title": "Exploratory Decoding",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        39
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 40,
+      "topic_key": "paper:2612.03576",
+      "topic_title": "Far, Not Just Long",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        40
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Far, Not Just Long: What Limits Long-Context Speculative Decoding"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 41,
+      "topic_key": "paper:2612.03069",
+      "topic_title": "From Self-Correction to Self",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        41
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 42,
+      "topic_key": "paper:2612.02980",
+      "topic_title": "From Vendor-Neutral Request to",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        42
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 43,
+      "topic_key": "paper:2612.04222",
+      "topic_title": "Generalist Terminal-Use Agents",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        43
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 45,
+      "topic_key": "paper:2612.03445",
+      "topic_title": "How Selection Shapes Diversity in",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        45
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "How Selection Shapes Diversity in LLM Ecosystems"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 47,
+      "topic_key": "paper:2611.01342",
+      "topic_title": "J-Anchor: Defending Against",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        47
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 48,
+      "topic_key": "paper:2612.04177",
+      "topic_title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        48
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "JeVLM: System 1.5 Made Easy for VLMs"
+      ],
+      "scorecard": {
+        "total": 127.55023326388888,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233263888889,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023326388888
+    },
+    {
+      "topic_id": 49,
+      "topic_key": "paper:2612.02850",
+      "topic_title": "Nemotron 3.5 Embed and Rerank",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        49
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 50,
+      "topic_key": "paper:2612.02779",
+      "topic_title": "Performance Analysis of Tesseract",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        50
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 51,
+      "topic_key": "paper:2612.02795",
+      "topic_title": "ReAgent: Closed-Loop Self-Healing",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        51
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 52,
+      "topic_key": "paper:2612.04113",
+      "topic_title": "Reward Optimization Favors",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        52
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Reward Optimization Favors Undetected Violations and Motivated Reasoning"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 53,
+      "topic_key": "paper:2612.03586",
+      "topic_title": "Right Intent, Malicious Action",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        53
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 56,
+      "topic_key": "paper:2612.02376",
+      "topic_title": "Self-Evolve Safely",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        56
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 58,
+      "topic_key": "paper:2612.03603",
+      "topic_title": "Specification-Driven AI",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        58
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 59,
+      "topic_key": "paper:2612.02517",
+      "topic_title": "Towards Autonomous Mobile Testing",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        59
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Towards Autonomous Mobile Testing with LLM-Guided Non-Invasive Interaction"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 61,
+      "topic_key": "paper:2611.39847",
+      "topic_title": "Where Self-Evolving Memory",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        61
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "arXiv cs.AI"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Where Self-Evolving Memory Systems Lose Their Gains"
+      ],
+      "scorecard": {
+        "total": 127.55023325231483,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 127.55023325231483
+    },
+    {
+      "topic_id": 80,
+      "topic_key": "OpenAI如何衡量对齐",
+      "topic_title": "OpenAI如何衡量对齐",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        81
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 20,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "OpenAI News"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "How we measure alignment"
+      ],
+      "scorecard": {
+        "total": 121.05023321759259,
+        "cross_validation": 102,
+        "source_credibility": 14,
+        "recency": 7.050233217592592,
+        "entity_priority": 14,
+        "industry_value": 8,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 121.05023321759259
+    },
+    {
+      "topic_id": 63,
+      "topic_key": "Intuit与OpenAI合作构建NightFalcon",
+      "topic_title": "Intuit与OpenAI合作构建NightFalcon",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        63
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 26.643856189774723,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "OpenAI News"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      ],
+      "scorecard": {
+        "total": 119.20093257358306,
+        "cross_validation": 103.5,
+        "source_credibility": 18.650699332842304,
+        "recency": 7.050233240740741,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 119.20093257358306
+    },
+    {
+      "topic_id": 74,
+      "topic_key": "Gemini假日趋势与提示词",
+      "topic_title": "Gemini假日趋势与提示词",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        74
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 23.459431618637296,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "Google AI Blog"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "3 Gemini holiday trends — and prompts to try"
+      ],
+      "scorecard": {
+        "total": 115.97183536221277,
+        "cross_validation": 103.5,
+        "source_credibility": 16.421602133046107,
+        "recency": 7.0502332291666665,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Google/DeepMind"
+        ]
+      },
+      "topic_total_score": 115.97183536221277
+    },
+    {
+      "topic_id": 62,
+      "topic_key": "Arc浏览器关闭与Dew浏览器",
+      "topic_title": "Arc浏览器关闭与Dew浏览器",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        62
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 26.643856189774723,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Dew’s new web browser is an Arc alternative with AI agents"
+      ],
+      "scorecard": {
+        "total": 115.20093258515712,
+        "cross_validation": 103.5,
+        "source_credibility": 18.650699332842304,
+        "recency": 7.050233252314815,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 115.20093258515712
+    },
+    {
+      "topic_id": 85,
+      "topic_key": "字节AI自主研究Agent获Kaggle金牌",
+      "topic_title": "字节AI自主研究Agent获Kaggle金牌",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        86
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌"
+      ],
+      "scorecard": {
+        "total": 114.85023321759257,
+        "cross_validation": 91.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.050233217592592,
+        "entity_priority": 12,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:字节/豆包/Seed",
+          "value:api_platform_update",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 114.85023321759257
+    },
+    {
+      "topic_id": 81,
+      "topic_key": "LinkedIn上AI生成内容比例上升",
+      "topic_title": "LinkedIn上AI生成内容比例上升",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        82
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "LinkedIn still has a ton of AI posts"
+      ],
+      "scorecard": {
+        "total": 114.3502332175926,
+        "cross_validation": 117,
+        "source_credibility": 13.299999999999999,
+        "recency": 8.050233217592593,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 114.3502332175926
+    },
+    {
+      "topic_id": 82,
+      "topic_key": "亚马逊下架不当AI玩具",
+      "topic_title": "亚马逊下架不当AI玩具",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        83
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Amazon bans AI toys that taught kids about bondage and finding knives"
+      ],
+      "scorecard": {
+        "total": 114.3502332175926,
+        "cross_validation": 117,
+        "source_credibility": 13.299999999999999,
+        "recency": 8.050233217592593,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 114.3502332175926
+    },
+    {
+      "topic_id": 67,
+      "topic_key": "AI加密货币风险警告导致比特币暴跌",
+      "topic_title": "AI加密货币风险警告导致比特币暴跌",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        67
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 21.584962500721154,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Bitcoin prices plunge after warnings of AI cryptography risks"
+      ],
+      "scorecard": {
+        "total": 109.65970699124554,
+        "cross_validation": 103.5,
+        "source_credibility": 15.109473750504806,
+        "recency": 7.050233240740741,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 109.65970699124554
+    },
+    {
+      "topic_id": 68,
+      "topic_key": "AI编程代理等待需求回复",
+      "topic_title": "AI编程代理等待需求回复",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        68
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 27.584962500721154,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "A coding agent asks its requester about a missing requirement. The reply takes an hour."
+      ],
+      "scorecard": {
+        "total": 108.85970699124556,
+        "cross_validation": 106.5,
+        "source_credibility": 19.309473750504807,
+        "recency": 8.050233240740742,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 108.85970699124556
+    },
+    {
+      "topic_id": 83,
+      "topic_key": "OceanBase获超40亿融资",
+      "topic_title": "OceanBase获超40亿融资",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        84
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？"
+      ],
+      "scorecard": {
+        "total": 108.85023321759257,
+        "cross_validation": 91.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.050233217592592,
+        "entity_priority": 0,
+        "industry_value": 21,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update",
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 108.85023321759257
+    },
+    {
+      "topic_id": 84,
+      "topic_key": "豆包工作伙伴智能体入职体验",
+      "topic_title": "豆包工作伙伴智能体入职体验",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        85
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "入职要老板审批，上班是个「e 人」"
+      ],
+      "scorecard": {
+        "total": 103.85023321759257,
+        "cross_validation": 91.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.050233217592592,
+        "entity_priority": 12,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:字节/豆包/Seed",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 103.85023321759257
+    },
+    {
+      "topic_id": 79,
+      "topic_key": "Automattic收购AI设计工具",
+      "topic_title": "Automattic收购AI设计工具",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        80
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 22.39231742277876,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Amid reorganization, Automattic buys an AI design tool for WordPress"
+      ],
+      "scorecard": {
+        "total": 100.72485541353772,
+        "cross_validation": 102,
+        "source_credibility": 15.674622195945132,
+        "recency": 7.050233217592592,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 100.72485541353772
+    },
+    {
+      "topic_id": 70,
+      "topic_key": "中国团队MopMonk AI终结美系AI漏洞榜单垄断",
+      "topic_title": "中国团队MopMonk AI终结美系AI漏洞榜单垄断",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        70
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 21.470531984613093,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断"
+      ],
+      "scorecard": {
+        "total": 97.5796056299699,
+        "cross_validation": 91.5,
+        "source_credibility": 15.029372389229163,
+        "recency": 7.050233240740741,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 97.5796056299699
+    },
+    {
+      "topic_id": 94,
+      "topic_key": "Kimi K2发布",
+      "topic_title": "Kimi K2发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        96
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 12.321928094887362,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 93.12534966642116,
+        "cross_validation": 94.5,
+        "source_credibility": 8.625349666421153,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "value:product_launch",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 93.12534966642116
+    },
+    {
+      "topic_id": 64,
+      "topic_key": "中国网友集结AI军团挑战哥德巴赫猜想",
+      "topic_title": "中国网友集结AI军团挑战哥德巴赫猜想",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        64
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 55,
+      "avg_candidate_score": 23.60418569631167,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半"
+      ],
+      "scorecard": {
+        "total": 92.5731632281589,
+        "cross_validation": 93,
+        "source_credibility": 16.52292998741817,
+        "recency": 7.050233240740741,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 92.5731632281589
+    },
+    {
+      "topic_id": 96,
+      "topic_key": "Claude解决数学难题",
+      "topic_title": "Claude解决数学难题",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        98
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 11,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "爱范儿早报"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Claude 宣称解决百年数学难题"
+      ],
+      "scorecard": {
+        "total": 92.25023320601852,
+        "cross_validation": 88.5,
+        "source_credibility": 7.699999999999999,
+        "recency": 7.050233206018518,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 92.25023320601852
+    },
+    {
+      "topic_id": 10,
+      "topic_key": "Zocdoc CEO谈去网站化",
+      "topic_title": "Zocdoc CEO谈去网站化",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 21.807354922057606,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "The head of Zocdoc is preparing for a world without websites"
+      ],
+      "scorecard": {
+        "total": 91.31538175562551,
+        "cross_validation": 105,
+        "source_credibility": 15.265148445440323,
+        "recency": 7.0502333101851855,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 91.31538175562551
+    },
+    {
+      "topic_id": 92,
+      "topic_key": "Hugging Face年度回顾",
+      "topic_title": "Hugging Face年度回顾",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        94
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-12-04",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "HF Wrapped 2026 🎁 Your year on Hugging Face in 9 moments: repos shipped, likes, streaks"
+      ],
+      "scorecard": {
+        "total": 86.05023320601852,
+        "cross_validation": 103.5,
+        "source_credibility": 10.5,
+        "recency": 8.050233206018518,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 86.05023320601852
+    },
+    {
+      "topic_id": 89,
+      "topic_key": "大模型工厂劳动权益",
+      "topic_title": "大模型工厂劳动权益",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        91
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 16.807354922057606,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "被困在大模型工厂里的电子女工们"
+      ],
+      "scorecard": {
+        "total": 84.81538166303291,
+        "cross_validation": 90,
+        "source_credibility": 11.765148445440323,
+        "recency": 7.050233217592592,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 84.81538166303291
+    },
+    {
+      "topic_id": 90,
+      "topic_key": "腾讯Arscal AI工作台内测",
+      "topic_title": "腾讯Arscal AI工作台内测",
+      "topic_type": "news",
+      "is_pr": true,
+      "member_candidate_ids": [
+        92
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 16.807354922057606,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "独家 | 腾讯内测全新AI产品“Arscal”"
+      ],
+      "scorecard": {
+        "total": 84.81538165145884,
+        "cross_validation": 90,
+        "source_credibility": 11.765148445440323,
+        "recency": 7.050233206018518,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -41,
+        "pr_penalty": -15,
+        "signals": [
+          "entity:腾讯/混元",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 84.81538165145884
+    },
+    {
+      "topic_id": 87,
+      "topic_key": "AI分手服务营销炒作",
+      "topic_title": "AI分手服务营销炒作",
+      "topic_type": "news",
+      "is_pr": true,
+      "member_candidate_ids": [
+        89
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 18,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "WIRED AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "That Dystopian AI Breakup Service Is Actually a Marketing Stunt"
+      ],
+      "scorecard": {
+        "total": 82.65023321759259,
+        "cross_validation": 102,
+        "source_credibility": 12.6,
+        "recency": 7.050233217592592,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -41,
+        "pr_penalty": -15,
+        "signals": []
+      },
+      "topic_total_score": 82.65023321759259
+    },
+    {
+      "topic_id": 95,
+      "topic_key": "AI超越人类顶尖黑客",
+      "topic_title": "AI超越人类顶尖黑客",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        97
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 13.700439718141093,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "顶级黑客认输：AI现在比我更聪明"
+      ],
+      "scorecard": {
+        "total": 81.14054100871728,
+        "cross_validation": 88.5,
+        "source_credibility": 9.590307802698764,
+        "recency": 7.050233206018518,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 81.14054100871728
+    },
+    {
+      "topic_id": 93,
+      "topic_key": "Hugging Face官方课程发布",
+      "topic_title": "Hugging Face官方课程发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        95
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "we've been working on a new official course and it's dropping really soon❗️ any guesses? if"
+      ],
+      "scorecard": {
+        "total": 78.55023320601852,
+        "cross_validation": 90,
+        "source_credibility": 10.5,
+        "recency": 7.050233206018518,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 78.55023320601852
+    },
+    {
+      "topic_id": 91,
+      "topic_key": "MongoDB官网故障",
+      "topic_title": "MongoDB官网故障",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        93
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 16.807354922057606,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "红杉押注的Ora融了7500万美元"
+      ],
+      "scorecard": {
+        "total": 72.81538165145884,
+        "cross_validation": 90,
+        "source_credibility": 11.765148445440323,
+        "recency": 7.050233206018518,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 72.81538165145884
+    },
+    {
+      "topic_id": 88,
+      "topic_key": "Qwen3.5小模型集合发布",
+      "topic_title": "Qwen3.5小模型集合发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        90
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 17,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "four small models, one job each, now in one collection: each is qwen3.5-0.8b trained with"
+      ],
+      "scorecard": {
+        "total": 70.4502332175926,
+        "cross_validation": 88.5,
+        "source_credibility": 11.899999999999999,
+        "recency": 7.050233217592592,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 70.4502332175926
+    },
+    {
+      "topic_id": 72,
+      "topic_key": "Pokémon游戏文档与奖项",
+      "topic_title": "Pokémon游戏文档与奖项",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        72
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 23.459431618637296,
+      "newest_pub_date": "2026-12-03",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "🎮 Pokémon is one of the most documented games on the internet (and Pokémon Champions was"
+      ],
+      "scorecard": {
+        "total": 66.97183536221277,
+        "cross_validation": 91.5,
+        "source_credibility": 16.421602133046107,
+        "recency": 7.0502332291666665,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.97183536221277
+    }
+  ]
+}
