@@ -1,0 +1,397 @@
+{
+  "run_date": "2026-12-05",
+  "selected_topic_ids": [
+    37,
+    45,
+    1,
+    11,
+    35,
+    43,
+    22,
+    23,
+    24,
+    25,
+    6,
+    5,
+    34,
+    2,
+    3,
+    4
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 18,
+    "expanded_added": 2,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 19,
+  "materials_by_source": {
+    "Anthropic News": 2,
+    "Latent Space": 1,
+    "TechCrunch AI": 2,
+    "量子位": 2,
+    "AITNT 资讯": 4,
+    "Hugging Face Papers": 7,
+    "SiliconValley.com": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 37,
+      "topic_title": "DeepSeek提出循环Transformer架构",
+      "topic_type": "news",
+      "cross_source_score": 57,
+      "mention_count": 2,
+      "source_count": 1,
+      "member_count": 2,
+      "refs": [
+        6,
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "量子位",
+          "link": "https://www.qbitai.com/2026/12/515552.html",
+          "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+          "pub_date": "2026-12-05",
+          "content": "< img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"> 2026-12-05 17:22:59 来源：量子位 循环放进编码器，真的更有用吗？ henry 发自 凹非寺 量子位 | 公众号 QbitAI 把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？ 答案是：同样循环8轮，每个token的全局KV占用，只有此前的1/36.8！ 这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究： 研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。 这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。 在4张GB200的实测上，传统的逐层逐轮缓存方案，连1个128K请求都放不下，直接爆显存；换用论文新方法后，却一口气装下了38个！ 在另一组8K输入、1K输出的并发测试中，新方案的峰值吞吐也达到了传统基线的3.6倍。 这是怎么做到的？ 同一组层能跑8次，KV 为什么要存8份？"
+        },
+        {
+          "ref_id": 7,
+          "source": "量子位",
+          "link": "https://www.qbitai.com/2026/12/515519.html",
+          "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+          "pub_date": "2026-12-05",
+          "content": "< img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"> 2026-12-05 17:13:19 来源：量子位 1999年，Agent就得有记忆了 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI AI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文。 自主行动、任务拆解、学习与记忆、多Agent协作 现在AI圈天天挂在嘴边的课题，当年就已经研究上了？？？ 这篇论文名叫《基于多Agent技术的CAPP系统体系结构的研究》，作者是盛步云、杨明忠。 论文发表在2001年的《中国机械工程》上，收稿日期为1999年11月10日—— 当时甚至还没有武汉理工大学这个校名。 （2000年5月，武汉理工大学才由武汉工业大学、武汉交通科技大学和武汉汽车工业大学合并组建。） 仔细看看论文讨论的几个方向，确实有种奇妙的既视感。 Agent得有自己的行动计划，能跟人交流，能跟其他Agent商量着办事，还得具备学习和记忆能力。 至于一群Agent怎么组织起来干活，两位研究人员当年还讨论了三种不同的体系结构，并针对工业制造场景设计了五类Agent。"
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_title": "Anthropic与OpenAI发现密码学弱点",
+      "topic_type": "news",
+      "cross_source_score": 67,
+      "mention_count": 2,
+      "source_count": 1,
+      "member_count": 2,
+      "refs": [
+        1,
+        2
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Anthropic News",
+          "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "pub_date": "2026-12-05",
+          "content": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly."
+        },
+        {
+          "ref_id": 2,
+          "source": "Anthropic News",
+          "link": "https://www.anthropic.com/news/announcements",
+          "title": "Announcements",
+          "pub_date": "2026-12-05",
+          "content": "Our missionAnthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.Log inClaude.aiClaude console。"
+        }
+      ]
+    },
+    {
+      "topic_id": 11,
+      "topic_title": "OpenAI年收入约500亿美元",
+      "topic_type": "news",
+      "cross_source_score": 64,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "pub_date": "2026-12-05",
+          "content": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. (OpenAI did not immediately respond to our request for comment.) Interestingly, OpenAI also introduced new versions of its flagship models on November 17. The lack of an immediate bump in revenue could suggest the new models haven’t taken off as quickly as the AI lab hoped they would."
+        }
+      ]
+    },
+    {
+      "topic_id": 35,
+      "topic_title": "英伟达推迟提交10-Q财报",
+      "topic_type": "news",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        5
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "pub_date": "2026-12-05",
+          "content": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time. The delay should shock no one in the financial community, but what the notice said might. It pulled no punches and didn’t settle for a vague corporate reference to the company’s scandals."
+        }
+      ]
+    },
+    {
+      "topic_id": 43,
+      "topic_title": "加州AI政策与利润博弈",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "SiliconValley.com",
+          "link": "https://www.siliconvalley.com/2026/12/05/walters-artificial-intelligence-fears-and-profits-play-yin-and-yang-roles-in-california-politics/",
+          "title": "Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics",
+          "pub_date": "2026-12-05",
+          "content": "Politics, like other facets of contemporary life, are influenced by ever-evolving societal attitudes. This year’s midterm elections offered a potent example in the explosive — and ironic — emergence of artificial intelligence as both an issue to sway voters and a tool to create persuasive television and internet ads. An NBC poll found that 56% of voters said AI and data centers were a “crucial or major factor” in their vote for Congress."
+        }
+      ]
+    },
+    {
+      "topic_id": 22,
+      "topic_title": "谷歌与Unity合作打造AI游戏平台",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31930",
+          "title": "谷歌加码AI游戏，联手打造3D创作平台Unity Spark",
+          "pub_date": "2026-12-05",
+          "content": "AI原生游戏创作平台。 一个颇有GTA风格的海滨小镇，可以逛街、开跑车、进咖啡馆，还可以和路过的NPC聊聊天。 在这个3D探索游戏中，玩家将扮演一名旅行摄影师，在小镇里自由活动，完成杂志社安排的拍摄任务。 整个工程搭建出了一座约200米长、140米宽的海滨小镇。期间还调用了其他模型，制作了几十个3D资产，为人物配置骨骼和动作，并完成了游戏机制的设计与测试。 这次用到的工具就是Unity Spark，今年10月份谷歌与Unity宣布战略合作时亮相的AI游戏创作平台。 最近谷歌在AI游戏方向持续推出多项新进展。 就在昨天，Google Labs又推出了一款名为Pillowfort的创作工具，基于 Gemini 4系列模型，用户可以在画布里制作2D和3D游戏。 遇到不满意的画面，还可以暂停游戏，直接圈出需要调整的位置，和AI商量着改。 而这次与谷歌合作的Unity，大家应该也比较熟悉。即便平时没有接触过游戏制作，多半也玩过使用Unity引擎的游戏，比如原神。 Unity还经营着一个规模庞大的素材商店Asset Store，积累了大量由专业创作者制作的游戏角色、建筑及动画素材。 Unity Spark延续了Unity的游戏引擎和素材生态，并将Agent带进了浏览器端的游戏编辑器，创作完成的作品还可以发布至谷歌的Playground。"
+        }
+      ]
+    },
+    {
+      "topic_id": 23,
+      "topic_title": "抖音开放CLI工具",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31932",
+          "title": "快讯丨抖音刚刚开放 CLI，AI 助手可以帮你发视频、配分身了！",
+          "pub_date": "2026-12-05",
+          "content": "12 月 4 日观猹社区用户爆料，抖音开放平台现已提供抖音 CLI（命令行工具）及配套 Skill。 接入后，用户的 AI 助手可直接连接抖音账号，解锁内容创作、视频发布、评论互动、制作 AI 互动作品及创建专属 AI 分身等功能。 小编注：飞书 CLI、抖音 CLI 都有了。那么，聪明的你可以开发一个「小豆」出来吗？ 核心功能一览： 1. 深度连接抖音，辅助账号全流程运营。 作品复盘与发布：AI 可拉取账号历史作品，分析内容风格与表现并给出创作建议；还支持直接撰写标题、简介、话题标签并配好封面，经用户确认后一键发布视频。 选题调研与搜索：无需在 App 内反复翻找，AI 可直接搜索抖音站内内容，汇总头部作品、对标账号及热点调研结论。 评论区智能互动：自动拉取视频最新评论与回复，理解留言意图并以账号专属风格起草回复，经确认后发出。 2. 生成「兴趣卡」。 通过几句对话即可生成专属 AI 互动作品，接入抖音内容分发机制，帮助账号获取流量与涨粉。 3. 打造「AI 分身」。 为账号创建专属 AI 分身，在抖音各类互动场景中替代创作者陪伴粉丝，提升账号经营效率。 如何接入： 1."
+        }
+      ]
+    },
+    {
+      "topic_id": 24,
+      "topic_title": "AI生成歌曲《Rubberz》登顶Billboard",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        10
+      ],
+      "members": [
+        {
+          "ref_id": 10,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31933",
+          "title": "杀入Billboard，单曲播放量3500万次，4人团队小众App正凭“免费无限”改写AI音乐？",
+          "pub_date": "2026-12-05",
+          "content": "2026年6月5日，美国说唱歌手Fenix Flexin发行单曲《Rubberz》，一首80年代味道的Synth-Pop（合成器流行）。 两个月后，《Rubberz》登上Billboard Hot 100第58名，成为第一支被确认由AI生成的入榜歌曲。 歌曲发布时，Fenix矢口否认使用AI。直到7月30日制作人Medasin放出技术拆解，证据之一时Fenix自己发过的一段未完成小样，文件名为“Sonauto.mp3”。 目前油管已收获1.5万评论（图源：YouTube） Sunauto是一个免费AI音乐生成平台，于2026年6月3日（《Rubberz》发布的两天前）正式改名为Treblo；8月，Treblo联合创始人Ryan Tremblay确认平台被用于生成该曲。随后，Tremblay对媒体表示：“有人似乎是用我们的模型，找到了让数百万听众共鸣的声音。” 这对于Treblo来说是一次意外好用的广告。到8月，这首歌在Spotify的播放量已经超过3500万次，一个原本只有很少人知道的AI音乐工具，就这样一夜破圈。 “任何人都可以用这首歌，有人建议过GTA这么干，RockStar甚至根本不用付费”（图源：YouTube） 第三方监测显示，改名后两周，Treblo在双平台拿到约18万次下载。"
+        }
+      ]
+    },
+    {
+      "topic_id": 25,
+      "topic_title": "AI攻破比特币密码技术引发市场恐慌",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31927",
+          "title": "AI 已经能「开盒」所有人",
+          "pub_date": "2026-12-05",
+          "content": "最近几天，关于 AI 安全的消息确实是有点过多了。 昨天，一则关于 AI 可能已经攻破比特币底层密码技术的传言，引发了加密货币市场的恐慌。比特币一度暴跌近 14%，整个加密货币市场在 24 小时内蒸发了约 2000 亿美元。 虽然目前还没有公开证据表明 AI 已经攻破了比特币的密码算法，一项最新的研究发现， AI 即便不破解任何密码，也已经能够把普通人的隐私翻个底朝天。 12 月 1 日，来自苏黎世联邦理工学院（ETH Zurich）、Cedar Research 和 METR 的研究人员发布了一篇名为《AI Agents Enable Mass Profiling》（AI 智能体使大规模个人画像成为可能）的论文。 图｜https://arxiv.org/abs/2612.02638 在研究人员设计的测试中，AI 只花了 16 美元，就达到了专业私家侦探花费近 300 美元才能取得的调查成绩。它甚至能够发现一些当事人从未主动公开、以为自己隐藏得很好的个人秘密。 考虑到潜在的滥用风险，研究人员并没有公开这个 AI Agent 的具体实现。但这项研究的结果，值得我们每一个使用互联网的人了解。 AI 的调查能力，已经到了什么程度 在经过伦理审查并获得志愿者知情同意后，研究团队让 AI 对约 140 人展开了调查，并为他们分别生成了一份详细的个人档案。"
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "Lumine 2: An Open Generalist",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.02332",
+          "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 1 Authors: , , , , , , , , , , , , , , , Abstract We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history."
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_title": "Copanion: Towards a Trustworthy",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.04936",
+          "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 3 Authors: , , , , , Abstract Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively."
+        }
+      ]
+    },
+    {
+      "topic_id": 34,
+      "topic_title": "Seeing Through the Glare",
+      "topic_type": "paper",
+      "cross_source_score": 53,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        19
+      ],
+      "members": [
+        {
+          "ref_id": 19,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2610.10703",
+          "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Nov 21 Authors: , , , , , , , , Abstract Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation."
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_title": "ZoomLynx: Learning to Zoom In on",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.40816",
+          "title": "ZoomLynx: Learning to Zoom In on What Matters",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Nov 30 Authors: , , , , , , , , , , , , Abstract Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop. Existing approaches compensate for localization errors through multi-round search, region refinement, and feedback verification, increasing inference cost."
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_title": "Signals, Not Verdicts",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.06137",
+          "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 3 Authors: , , , , , , , , , , Abstract Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts."
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_title": "SkillVec: Extracting Composable",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.02295",
+          "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Nov 30 Authors: , Abstract General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA offer a practical way to internalize individual skills as lightweight parameter updates, these adapters are not necessarily composable---directly combining them often suffers from negative interference."
+        }
+      ]
+    }
+  ]
+}
