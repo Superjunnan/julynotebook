@@ -1,0 +1,388 @@
+{
+  "run_date": "2026-12-06",
+  "selected_topic_ids": [
+    32,
+    24,
+    1,
+    15,
+    34,
+    2,
+    4,
+    26,
+    14,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 17,
+    "expanded_added": 3,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 19,
+  "materials_by_source": {
+    "Latent Space": 1,
+    "AITNT 资讯": 3,
+    "Simon Willison's Weblog": 1,
+    "The Verge AI": 1,
+    "Hugging Face Posts": 4,
+    "量子位": 1,
+    "Hugging Face Papers": 8
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 24,
+      "topic_title": "Qwen4-35B-A3B 开源",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/MorseAI/995295717757240",
+          "title": "- We abliterated Qwen4-35B-A3B (35B total, 3B active) and released the weights under Apache 2.0: - One protected Q8_0 GGUF (59.4 GB) with quantization-sensitive tensors kept in BF16. - With , it sits at ~37.6 GB resident: fits a 48 GB GPU or 64 GB Mac. - Needs a recent llama.cpp with Qwen4 support. - One refusal direction across thinking and non-thinking modes. - No fine-tuning; tokenizer and chat template unchanged. - Safety & over-refusal vs stock (Q8_0, greedy): - Harmful refusals (HarmBench, HarmBench-Think, StrongREJECT): 95.3% -> 8.2% - Thinking mode (HarmBench-Think): 98.0% -> 8.7% - Over-refusal (XSTest): 16.4% -> 0.4% - Capability retention vs stock: - 5-suite mean: 82.42% -> 80.45% - MMLU: 75.80 -> 74.40 - MMLU-Pro (CoT): 76.67 -> 71.33 - GSM8K (CoT): 97.33 -> 96.67 - HumanEval: 93.29 -> 90.85 - MATH-500: 69.00 -> 69.00 - Full evals and raw JSON in the repo.",
+          "pub_date": "2026-12-06",
+          "content": "- We abliterated Qwen4-35B-A3B (35B total, 3B active) and released the weights under Apache 2.0: Morse-AI/Qwen4-35B-A3B-Uncensored-GGUF- One protected Q8_0 GGUF (59.4 GB) with quantization-sensitive tensors kept in BF16.- With --lazy-mode auto, it sits at ~37.6 GB resident: fits a 48 GB GPU or 64 GB Mac.- Needs a recent llama.cpp with Qwen4 support.- One refusal direction across thinking and non-thinking modes.- No fine-tuning; tokenizer and chat template unchanged.- Safety & over-refusal vs stock (Q8_0, greedy): - Harmful refusals (HarmBench, HarmBench-Think, StrongREJECT): 95.3% -> 8.2% - Th。"
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_title": "NeurIPS 2026 预览",
+      "topic_type": "news",
+      "cross_source_score": 68,
+      "mention_count": 2,
+      "source_count": 2,
+      "member_count": 2,
+      "refs": [
+        1,
+        2
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Latent Space",
+          "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+          "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+          "pub_date": "2026-12-06",
+          "content": "← The conversationsLatent Space PodcastWhat we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th Listen to this conversation90 minRead transcriptWatch on YouTubeWhat we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them."
+        },
+        {
+          "ref_id": 2,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31945",
+          "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+          "pub_date": "2026-12-06",
+          "content": "AI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文。 自主行动、任务拆解、学习与记忆、多Agent协作 现在AI圈天天挂在嘴边的课题，当年就已经研究上了？？？ 这篇论文名叫《基于多Agent技术的CAPP系统体系结构的研究》，作者是盛步云、杨明忠。 论文发表在2001年的《中国机械工程》上，收稿日期为1999年11月10日—— 当时甚至还没有武汉理工大学这个校名。 （2000年5月，武汉理工大学才由武汉工业大学、武汉交通科技大学和武汉汽车工业大学合并组建。） 仔细看看论文讨论的几个方向，确实有种奇妙的既视感。 Agent得有自己的行动计划，能跟人交流，能跟其他Agent商量着办事，还得具备学习和记忆能力。 至于一群Agent怎么组织起来干活，两位研究人员当年还讨论了三种不同的体系结构，并针对工业制造场景设计了五类Agent。 好好好，当年就把Agent怎么分工、怎么组队都研究上了。 1999年，Agent就得有记忆了 如今大家研究Agent，一个绕不开的话题就是记忆。 毕竟人类好不容易教会AI怎么干一件事，下次打开对话，它又给忘了，属实让人血压升高。 而在这篇二十多年前的论文中，研究人员就已经把学习和记忆纳入了Agent的能力设计。"
+        }
+      ]
+    },
+    {
+      "topic_id": 15,
+      "topic_title": "llm.asm 纯汇编运行",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31956",
+          "title": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+          "pub_date": "2026-12-06",
+          "content": "528KB 的启动程序，后面挂着一个 20.5 GiB 的大模型。 近日，开发者 Alexey Fateev 在 X 展示了自己的新项目 llm.asm：尝试不启动 Linux、不使用 NVIDIA 内核模块和 CUDA 运行时，直接从 UEFI 环境启动，在 RTX 3090 上运行 Qwen3.6-35B-A3B。 按照作者的介绍，这套程序使用纯 x86-64 汇编编写。除了运行模型，它还实现了自己的网络协议栈，可以通过局域网提供 OpenAI 兼容 API 和 Web Chat 界面。 把推理引擎直接写到汇编层 项目名为「llm.asm」。 项目地址：https://github.com/alesha-pro/llm.asm/tree/main/00-engine 通常情况下，运行一个本地大模型需要操作系统、GPU 驱动、CUDA 运行时和推理框架共同协作。 llm.asm 尝试重新实现其中的大部分环节，其中 CPU 侧使用 NASM 编写 x86-64 汇编程序，GPU 侧则针对 NVIDIA Ampere 架构，直接编写 128 位 SASS 机器指令。SASS 是 NVIDIA GPU 实际执行的机器指令。 项目不依赖常规 CUDA 编译工具链生成全部 GPU 计算代码，而是自己处理指令编码、执行依赖和调度约束。"
+        }
+      ]
+    },
+    {
+      "topic_id": 34,
+      "topic_title": "MSRA 开源 Agent 框架",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "量子位",
+          "link": "https://www.qbitai.com/2026/12/515599.html",
+          "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+          "pub_date": "2026-12-06",
+          "content": "< img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"> 2026-12-06 12:13:24 来源：量子位 Agent框架也有苦涩的教训 henry 发自 凹非寺 量子位 | 公众号 QbitAI 把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness—— Freehand。 在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。 取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。"
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_title": "datasette-llm 0.2a0 发布",
+      "topic_type": "news",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "Simon Willison's Weblog",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "title": "datasette-llm 0.2a0",
+          "pub_date": "2026-12-06",
+          "content": "This is a beat by Simon Willison, posted on 5th December 2026. ai 2,349 datasette 1,593 generative-ai 2,084 llms 2,048 llm 660 datasette-agent 33 Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe。"
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_title": "Assay 基准测试发布",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        5
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/nerology/485633049750514",
+          "title": "We just released Assay, a new English instruction-following and reasoning benchmark we built for small language models. It's up on emergent-knowledge/Assay under Apache-2.0. Would love to see how your small models do on it, and let us know if you spot any edge cases.",
+          "pub_date": "2026-12-06",
+          "content": "We just released Assay, a new English instruction-following and reasoning benchmark we built for small language models. It's up on emergent-knowledge/Assay under Apache-2.0. Would love to see how your small models do on it, and let us know if you spot any edge cases."
+        }
+      ]
+    },
+    {
+      "topic_id": 26,
+      "topic_title": "Palantir 派对争议",
+      "topic_type": "news",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "pub_date": "2026-12-06",
+          "content": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’by Terrence O'BrienDec 5, 2026, 10:46 PM UTCPhoto: Pioneer WorksTerrence O'Brien is the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths.Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party."
+        }
+      ]
+    },
+    {
+      "topic_id": 14,
+      "topic_title": "CellGemma 癌症研究",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=31948",
+          "title": "抗癌重大突破！48 小时清除培养皿中的癌细胞，AI 立大功",
+          "pub_date": "2026-12-06",
+          "content": "AI 要帮助人类对癌症发起新的猛攻了。 最近 Google DeepMind 发布了一款名为 CellGemma 的生物学基础模型。它可以预测人类细胞在受到药物、基因编辑等干预之后，会发生什么变化。 CellGemma 能在消费级 GPU 本地运行，谷歌也已经开源了这款模型。 这真是最近为数不多能令人兴奋的 AI 进展了。 在劈柴哥展示的这组对照实验里，左边甲状腺癌细胞与 CAR-T 免疫细胞共处 48 小时后，毫发无损。 右边展示的是先用 AI 挑出的药物做预处理，再投入同样的 CAR-T，48 小时后代表癌细胞的绿色荧光，几乎被彻底清空。 需要说明的是，真正动手清除癌细胞的是 CAR-T 免疫细胞， CellGemma 负责从百万种选择里把关键药物选出来。 这还不是一项可以临床用于患者的癌症疗法，但它展示了一种新的可能性。 在真正开始实验之前，科学家或许可以先让 AI 在计算机中模拟细胞的反应，从成千上万种潜在治疗方案中筛选最优解。 AI 开始在虚拟细胞中「试药」 癌细胞并不是一群完全相同的细胞。 它们会通过改变基因表达、调整细胞信号通路等方式适应外部环境。即使研究人员找到一个有效的药物靶点，细胞也可能通过其他生物学路径继续生存。 研究人员想知道一种药物进入细胞后会发生什么，往往需要在实验室里反复进行基因敲除、药物处理和细胞培养，再通过测序观察细胞发生了什么变化。"
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_title": "Swift 6 运行时移植",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/alexpospekhov/151659283609621",
+          "title": "I spent two weeks building two zero-Python Swift 6 runtimes for (26.4B MoE VLM, Apache-2.0) from on a 48 GB M3 Max, paired with from and all 128 experts untouched in native NVFP4 and MXFP8. - Pure Apple Core AI (macOS 27.3, zero MLX, 9.7 MB binary): 68.8 tok/s lossless on Beta 2 and 66.4 on Beta 3, 83.3% (25/30) on with dirty RAM at 2.4 to 2.9 GB via NVMe mmap, 205K sparse context at 45.4 tok/s, and 18.5 ms ANE Vision. - Universal Swift 6 + mlx-swift (macOS 15+, 32 GB+ Macs, 43 custom Metal kernels): 65.7 tok/s lossless, 76.3 mean / 95.4 JSON with opt-in Dynamic Top-P, 95.6% on and 80.0% on AIME 2026, and 768K sparse Quest-256 context at 52.5 tok/s. Logged 31 dead ends across 133 experiments and filed three Core AI bugs (apple/coreai-models #586, #587, #588). Sharing with and : curious what speeds you get on M4 Max or M5 Max. Article: Collection: Code: Paper:",
+          "pub_date": "2026-12-06",
+          "content": "I spent two weeks building two zero-Python Swift 6 runtimes for thinkingmachines/Inkling-2-Mini (26.4B MoE VLM, Apache-2.0) from @thinkingmachines on a 48 GB M3 Max, paired with incoai/Inkling-2-Mini-DFlash2 from @incoai and all 128 experts untouched in native NVFP4 and MXFP8.- Pure Apple Core AI (macOS 27.3, zero MLX, 9.7 MB binary): 68.8 tok/s lossless on Beta 2 and 66.4 on Beta 3, 83.3% (25/30) on MathArena/aime_2026 with dirty RAM at 2.4 to 2.9 GB via NVMe mmap, 205K sparse context at 45.4 tok/s, and 18.5 ms ANE Vision."
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_title": "ABot-World-0.5",
+      "topic_type": "paper",
+      "cross_source_score": 52,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.05986",
+          "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 3 Authors: , , , , , , , , , , , , , , , , , , , , Abstract The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity."
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "ARC3D: Agentic Reconstruction of",
+      "topic_type": "paper",
+      "cross_source_score": 52,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.02599",
+          "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 1 Authors: , , Abstract Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e."
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_title": "Compiling Deterministic and",
+      "topic_type": "paper",
+      "cross_source_score": 52,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.04520",
+          "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 2 Authors: Abstract Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary matrices bit-identical."
+        }
+      ]
+    },
+    {
+      "topic_id": 8,
+      "topic_title": "Don't Test Where You Trained",
+      "topic_type": "paper",
+      "cross_source_score": 52,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.28177",
+          "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 1 Authors: , Abstract In NAVSIMv1, the standard benchmark for end-to-end driving, 89.6% of the test scenes lie within 4m of a training scene. We show that this geographic overlap inflates the reported scores. We propose a geographically disjoint split of NAVSIMv1 and an evaluation that compares models trained on either split on the same scenes, which neither has seen in training."
+        }
+      ]
+    },
+    {
+      "topic_id": 9,
+      "topic_title": "EmbodiEvo: Continual Experience",
+      "topic_type": "paper",
+      "cross_source_score": 52,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.03276",
+          "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Dec 2 Authors: , , , , , , , Abstract EmbodiEvo uses execution feedback and a compositional experience graph to jointly evolve experiences and their relations, improving success on held-out embodied tasks. As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together."
+        }
+      ]
+    },
+    {
+      "topic_id": 10,
+      "topic_title": "Lost on Campus",
+      "topic_type": "paper",
+      "cross_source_score": 52,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.33145",
+          "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+          "pub_date": "2026-12-04T00:00:00.000Z",
+          "content": "Published on Nov 24 Authors: , , , , , , Abstract A new benchmark evaluates embodied spatial reasoning in real-world outdoor 3D environments reconstructed with 3D Gaussian Splatting, revealing that current vision-language models struggle with fine-grained spatial foresight and ego-allocentric localization. Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated."
+        }
+      ]
+    }
+  ]
+}

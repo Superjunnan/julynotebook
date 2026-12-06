@@ -33524,6 +33524,217 @@
         "selectedTopicTotal": 16
       },
       "at": "2026-12-06"
+    },
+    "evening:2026-12-06": {
+      "fingerprint": "dd7c05f8098a17f448bca13db0db7ec0349416f4298675912df138ffd6863dd0",
+      "daily": {
+        "overview": "今日AI领域呈现开源模型与前沿技术并进的态势。开源方面，Qwen4-35B-A3B模型完成去敏并发布，MSRA推出极简Agent框架Freehand，CellGemma在癌症药物筛选上取得突破。技术前沿方面，NeurIPS 2026预览聚焦多Agent与自蒸馏，llm.asm项目实现纯汇编运行大模型，Swift 6移植Inkling-2-Mini模型，同时多篇论文探讨了具身智能与自动驾驶评估的新方法。",
+        "hotNews": [
+          {
+            "title": "MSRA开源的Freehand框架以极简设计在多基准测试中超越官方Harness。",
+            "insight": "MSRA开源的Freehand框架以极简设计在多基准测试中超越官方Harness。",
+            "briefing": "微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队推出了开源Agent Harness——Freehand。该框架摒弃了动辄数千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩，仅保留约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行实时显示开销的资源仪表盘。在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus",
+            "evaluation": "极简设计反而提升了Agent框架的效率与性能，证明了复杂工程并非必要。",
+            "narrative": "微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队推出了开源Agent Harness——Freehand。该框架摒弃了动辄数千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩，仅保留约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行实时显示开销的资源仪表盘。在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus。极简设计反而提升了Agent框架的效率与性能，证明了复杂工程并非必要。",
+            "summary": "微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队推出了开源Agent Harness——Freehand。该框架摒弃了动辄数千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩，仅保留约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行实时显示开销的资源仪表盘。",
+            "refs": [
+              11
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 82,
+            "topicId": 34
+          },
+          {
+            "title": "llm.asm项目通过纯汇编实现RTX 3090裸机运行35B大模型。",
+            "insight": "llm.asm项目通过纯汇编实现RTX 3090裸机运行35B大模型。",
+            "briefing": "开发者Alexey Fateev在X上展示了新项目llm.asm，该项目尝试不启动Linux、不使用NVIDIA内核模块和CUDA运行时，直接从UEFI环境启动，在RTX 3090上运行Qwen3.6-35B-A3B。这套程序使用纯x86-64汇编编写，启动程序仅528KB，后面挂着一个20.5GB的大模型。除了运行模型，它还实现了自己的网络协议栈，可以通过局域网提供OpenAI兼容API和Web Chat界面。",
+            "evaluation": "纯汇编运行大模型展示了底层系统优化的极限，但开发难度极高。",
+            "narrative": "开发者Alexey Fateev在X上展示了新项目llm.asm，该项目尝试不启动Linux、不使用NVIDIA内核模块和CUDA运行时，直接从UEFI环境启动，在RTX 3090上运行Qwen3.6-35B-A3B。这套程序使用纯x86-64汇编编写，启动程序仅528KB，后面挂着一个20.5GB的大模型。除了运行模型，它还实现了自己的网络协议栈，可以通过局域网提供OpenAI兼容API和Web Chat界面。纯汇编运行大模型展示了底层系统优化的极限，但开发难度极高。",
+            "summary": "开发者Alexey Fateev在X上展示了新项目llm.asm，该项目尝试不启动Linux、不使用NVIDIA内核模块和CUDA运行时，直接从UEFI环境启动，在RTX 3090上运行Qwen3.6-35B-A3B。这套程序使用纯x86-64汇编编写，启动程序仅528KB，后面挂着一个20.5GB的大模型。除了运行模型，它还实现了自己的网络协议栈",
+            "refs": [
+              7
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 82,
+            "topicId": 15
+          },
+          {
+            "title": "Google DeepMind开源的CellGemma模型能从百万种药物中筛选出高效组合。",
+            "insight": "Google DeepMind开源的CellGemma模型能从百万种药物中筛等进展",
+            "briefing": "Google DeepMind发布了名为CellGemma的生物学基础模型，该模型可以预测人类细胞在受到药物、基因编辑等干预之后会发生什么变化。谷歌已开源了这款模型，它能在消费级GPU上本地运行。在劈柴哥展示的对照实验中，甲状腺癌细胞与CAR-T免疫细胞共处48小时后毫发无损；而先用CellGemma筛选出的药物做预处理，再投入同样的CAR-T，48小时后代表癌细胞的绿色荧光几乎被彻底清空。",
+            "evaluation": "CellGemma为癌症药物筛选提供了新的高效工具，尽管尚未临床应用。",
+            "narrative": "Google DeepMind发布了名为CellGemma的生物学基础模型，该模型可以预测人类细胞在受到药物、基因编辑等干预之后会发生什么变化。谷歌已开源了这款模型，它能在消费级GPU上本地运行。在劈柴哥展示的对照实验中，甲状腺癌细胞与CAR-T免疫细胞共处48小时后毫发无损；而先用CellGemma筛选出的药物做预处理，再投入同样的CAR-T，48小时后代表癌细胞的绿色荧光几乎被彻底清空。CellGemma为癌症药物筛选提供了新的高效工具，尽管尚未临床应用。",
+            "summary": "Google DeepMind发布了名为CellGemma的生物学基础模型，该模型可以预测人类细胞在受到药物、基因编辑等干预之后会发生什么变化。谷歌已开源了这款模型，它能在消费级GPU上本地运行。在劈柴哥展示的对照实验中，甲状腺癌细胞与CAR-T免疫细胞共处48小时后毫发无损；而先用CellGemma筛选出的药物做预处理，再投入同样的CAR-T",
+            "refs": [
+              8
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 82,
+            "topicId": 14
+          }
+        ],
+        "otherNews": [
+          {
+            "title": "NeurIPS 2026预览聚焦多Agent与自蒸馏等前沿方向。",
+            "insight": "NeurIPS 2026预览聚焦多Agent与自蒸馏等前沿方向。",
+            "briefing": "Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。",
+            "summary": "Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。当前信号具备参考价值",
+            "refs": [
+              1
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 66,
+            "topicId": 1
+          },
+          {
+            "title": "datasette-llm 0.2a0版本发布。",
+            "insight": "datasette-llm 0.2a0版本发布。",
+            "briefing": "Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。",
+            "summary": "Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。当前信号具备参考价值，但仍需更多来源持续验证。",
+            "refs": [
+              3
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 66,
+            "topicId": 2
+          },
+          {
+            "title": "布鲁克林艺术空间因举办Palantir派对遭强烈反对。",
+            "insight": "布鲁克林艺术空间因举办Palantir派对遭强烈反对。",
+            "briefing": "The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。",
+            "summary": "The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。当前信号具备参考价值",
+            "refs": [
+              4
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 66,
+            "topicId": 26
+          },
+          {
+            "title": "Assay基准测试发布，专为小语言模型设计。",
+            "insight": "Assay基准测试发布，专为小语言模型设计。",
+            "briefing": "Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。",
+            "summary": "Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。当前信号具备参考价值，但仍需更多来源持续验证。",
+            "refs": [
+              5
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 66,
+            "topicId": 4
+          },
+          {
+            "title": "25年前武汉理工的Agent论文包含当今AI热词。",
+            "insight": "25年前武汉理工的Agent论文包含当今AI热词。",
+            "briefing": "AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向，甚至涉及Agent的记忆能力设计。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向，甚至涉及Agent的记忆能力设计。",
+            "summary": "AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向",
+            "refs": [
+              2
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 66,
+            "topicId": 1
+          },
+          {
+            "title": "Swift 6运行时成功移植Inkling-2-Mini模型。",
+            "insight": "Swift 6运行时成功移植Inkling-2-Mini模型。",
+            "briefing": "Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。纯Apple Core AI版本在Beta 2上达到68.8 tok/s，Universal Swift 6 + mlx-swift版本达到65.7 tok/s。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。",
+            "summary": "Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。纯Apple Core",
+            "refs": [
+              6
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 66,
+            "topicId": 3
+          }
+        ],
+        "coreTech": [
+          {
+            "title": "通过扩展实现可靠物理智能",
+            "summary": "该论文提出ABot-World-0.5，通过结合Iris-5B和Halo-30B模型，探索物理智能如何随交互数据和模型容量扩展，强调因果链的完整性。",
+            "refs": [
+              13
+            ],
+            "topicId": 5
+          },
+          {
+            "title": "完整且可分解环境的智能体重建",
+            "summary": "论文提出ARC3D，利用LLM智能体从多视图视频和LiDAR重建完整的、可分解的3D环境，解决了户外驾驶场景重建的难题。",
+            "refs": [
+              14
+            ],
+            "topicId": 6
+          },
+          {
+            "title": "将确定性连续程序编译进预训练权重",
+            "summary": "该论文介绍Dominant-Beacon Orthogonal Preemption方法，将确定性连续程序嵌入到稀疏MoE模型的冷专家中，实现零梯度编译。",
+            "refs": [
+              15
+            ],
+            "topicId": 7
+          },
+          {
+            "title": "不要在你训练的地方测试",
+            "summary": "论文指出NAVSIMv1基准测试中89.6%的测试场景与训练场景地理重叠，这会夸大端到端驾驶模型的得分，并提出地理分离的评估方法。",
+            "refs": [
+              16
+            ],
+            "topicId": 8
+          },
+          {
+            "title": "具身智能体持续经验进化的自改进",
+            "summary": "论文提出EmbodiEvo框架，利用执行反馈和组合经验图联合演化经验和关系，提升具身智能体在未见任务上的成功率。",
+            "refs": [
+              17
+            ],
+            "topicId": 9
+          },
+          {
+            "title": "迷路在校园：评估野外视觉语言",
+            "summary": "论文提出了一个新的基准，用于评估视觉语言模型在真实世界户外3D环境中的具身空间推理能力，揭示了当前模型在精细空间预判和自我定位上的困难。",
+            "refs": [
+              18
+            ],
+            "topicId": 10
+          }
+        ],
+        "aiRumor": [],
+        "refTranslations": {
+          "1": "Neur IPS 2026 预览：alpha Xiv 的 2026 年 Top 100 论文",
+          "2": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+          "4": "布鲁克林艺术空间举办 Palantir 派对后遭批评",
+          "5": "我们发布了 Assay：专为小语言模型构建的新英语指令遵循与推理基准",
+          "6": "在 48 GB M3 Max 上构建两个零 Python Swift 6 运行时",
+          "7": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35 B大模型",
+          "8": "抗癌重大突破！48 小时清除培养皿中的癌细胞，AI 立大功",
+          "9": "Qwen4-35 B-A3 B 模型去保护化并发布 Apache 2.0 权重",
+          "10": "Qwen4-35 B-A3 B (Apache-2.0) 在 llama.cpp GGUF 和 Apple Silicon MLX 上的量化版本",
+          "11": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+          "12": "Punctum Omni：面向时序 grounded Omni-MLLM 的以证据为中心的视听问答数据集",
+          "13": "ABot-World-0.5：通过扩展实现可靠物理智能",
+          "14": "ARC3D：完整且可分解3D环境的智能体重建",
+          "15": "将确定性连续程序编译进预训练Transformer权重",
+          "16": "不要在你训练的地方测试：地理重叠夸大了端到端驾驶得分",
+          "17": "EmbodiEvo：具身智能体持续经验进化的自改进",
+          "18": "迷路在校园：评估野外视觉语言模型的具身空间推理",
+          "19": "相同答案，不同证据：用于测试时强化学习的视觉依赖奖励"
+        },
+        "candidateTotal": 40,
+        "topicTotal": 37,
+        "selectedTopicTotal": 16
+      },
+      "at": "2026-12-06"
     }
   },
   "llm": {
@@ -36544,6 +36755,36 @@
       "model": "glm-4.7-flash",
       "content": "{\"day_overview\":\"OpenAI与Anthropic联合声明指出互联网加密算法存在底层数学弱点，呼吁加速向抗量子密码迁移。YouTube宣布将剔除“完全AI生成”的音乐以保护人类音乐人收益。Nvidia CEO黄仁勋在国会闭门听证中多次表示“不记得”或“不知道”，引发对其“故意无视”的批评。此外，Axiomic Labs发布GPT-X3-150M模型，在150M参数下达到33.05的智能指数，刷新开源小模型纪录。\",\"hot_news\":[{\"topic_id\":2,\"insight\":\"OpenAI与Anthropic发现互联网加密弱点，呼吁加速向抗量子密码迁移。\",\"narrative\":\"OpenAI与Anthropic联合发布声明，称研究人员在测试未发布模型时，分别发现保护互联网安全的某些加密算法存在底层数学弱点。这些弱点一直存在，并不影响NIST的抗量子标准，也未对公众构成即时威胁。两家公司强烈支持美国政府加速采用抗量子密码的呼吁，因为新标准基于不同的数学原理，不存在相同的弱点。\",\"evaluation\":\"该声明旨在缓解公众对加密安全的恐慌，同时推动行业技术升级。\",\"refs\":[1,2,3],\"mention_count\":3,\"cross_verify_score\":82},{\"topic_id\":20,\"insight\":\"YouTube将剔除“完全AI生成”的音乐以保护人类音乐人收益。\",\"narrative\":\"YouTube周五宣布采取多项措施保护人类音乐人免受AI影响，但未移除平台上的AI生成音乐。具体措施是，在向艺术家支付订阅收入时，将排除任何被认定为“完全AI”生成的音乐。此举旨在确保人类创作者能从平台订阅收入中获得公平回报。\",\"evaluation\":\"YouTube在AI内容监管上采取了平衡策略，既未一刀切禁止AI音乐，又通过收益分配机制保护人类创作者。\",\"refs\":[4],\"mention_count\":1,\"cross_verify_score\":69},{\"topic_id\":21,\"insight\":\"Nvidia CEO黄仁勋在听证中138次表示“不记得”，引发对其“故意无视”的批评。\",\"narrative\":\"根据众议院外交事务委员会的新声明，Nvidia CEO黄仁勋在闭门作证中回答了260次问题，其中138次回答“不记得”，122次回答“不知道”。委员会主席批评这位备受争议的高管存在“故意无视”行为，称其在被问及基本问题时反复声称无知。目前，完整听证会记录已向公众开放。\",\"evaluation\":\"黄仁勋的高频“不记得”回应可能加剧公众对其透明度的质疑，影响其企业声誉。\",\"refs\":[5],\"mention_count\":1,\"cross_verify_score\":69}],\"other_news\":[{\"topic_id\":22,\"insight\":\"Axiomic Labs发布GPT-X3-150M，以极低训练数据量刷新开源小模型排行榜。\",\"narrative\":\"Axiomic Labs发布了GPT-X3-150M基础模型，宣称在Open SLM排行榜上排名第一。这是首个在150M参数以下达到33.05智能指数的模型，远超其前代GPT-X2.5-135M（25.17）。该模型在数据效率上表现突出，仅使用75B训练tokens，就击败了使用2T tokens的SmolLM2-135M。\",\"refs\":[6],\"mention_count\":1,\"cross_verify_score\":61},{\"topic_id\":23,\"insight\":\"OpenBMB的MiniCPM MoE模型在Hugging Face上线，提供免费API测试。\",\"narrative\":\"开发者Tonic在Hugging Face上发布了OpenBMB的MiniCPM MoE模型，强调其小巧、快速且智能。用户可以通过网页界面直接试用，或使用Gradio API免费测试其代理和MCP（模型上下文协议）能力。\",\"refs\":[7],\"mention_count\":1,\"cross_verify_score\":61},{\"topic_id\":24,\"insight\":\"研究提出在工具调用边界进行确定性检查，以预测提示注入攻击的失败情况。\",\"narrative\":\"研究团队在工具调用边界构建了确定性检查机制，仅允许写入操作符（如收件人、IBAN、URL）来自用户请求或读取请求时计划名称。该方法能在运行前预测哪些提示注入攻击无法成功。实验显示，在376对案例中，攻击成功率从4.26%降至0.53%。\",\"refs\":[19],\"mention_count\":1,\"cross_verify_score\":51}],\"core_tech\":[{\"topic_id\":3,\"title\":\"从干预到技能：小大语言模型协作的演进\",\"summary\":\"论文提出干预到技能（I2S）框架，将大模型的支持性干预转化为可复用的程序技能，用于小大语言模型协作。该方法在多个任务基准上提升了任务质量，并显著减少了大模型的参与度。\",\"refs\":[11]},{\"topic_id\":4,\"title\":\"程序化多模态记忆：用代码学习阅读长视频\",\"summary\":\"论文提出程序化多模态记忆（PMM）方法，通过在写入时保留多尺度时间记忆，而非在读取前压缩，从而在回答长视频问题时保留细节信息。\",\"refs\":[12]},{\"topic_id\":5,\"title\":\"SleepVLM：用于可审计睡眠分期的规则基础视觉语言模型\",\"summary\":\"SleepVLM是一个用于睡眠分期（基于多导睡眠图图像）的视觉语言模型，在达到专家级准确率的同时，提供了符合AASM标准的可解释规则基础解释。\",\"refs\":[13]},{\"topic_id\":6,\"title\":\"TMin：高效后训练终端代理以研究奖励黑客\",\"summary\":\"论文提出TMin框架，旨在以学术计算资源研究强化学习中的奖励黑客问题，解决了现有方法需要大量GPU资源的问题。\",\"refs\":[14]},{\"topic_id\":7,\"title\":\"原子命题的变尺寸发现与表示\",\"summary\":\"论文提出原子命题嵌入方法，通过槽机制动态将句子编码为可变大小的原子命题向量，改进了命题级检索性能。\",\"refs\":[15]},{\"topic_id\":9,\"title\":\"用于提升零样本分布外检测的传递式框架\",\"summary\":\"论文提出TACO框架，利用传递式推理改进零样本传递式图像分类中的分布外检测，适用于测试集中包含未知类别的开放集条件。\",\"refs\":[16]}],\"ref_translations\":[{\"id\":1,\"zh_title\":\"引用OpenAI和Anthropic的联合声明\"},{\"id\":2,\"zh_title\":\"OpenAI和Anthropic发现互联网加密中的‘弱点’\"},{\"id\":3,\"zh_title\":\"OpenAI和Anthropic称新发现的密码学漏洞‘不构成即时威胁’\"},{\"id\":4,\"zh_title\":\"YouTube称将切断‘完全AI’曲目在订阅分成中的收益\"},{\"id\":5,\"zh_title\":\"黄仁勋不记得\"},{\"id\":6,\"zh_title\":\"BananaMind SLM Digest 🚀 最大的发布是Axiomic Labs的GPT-X3-150M...\"},{\"id\":7,\"zh_title\":\"👋嘿伙计们，我在Hugging Face上发布了MiniCPM MoE...\"},{\"id\":8,\"zh_title\":\"如何训练你的机器人，与Odyssey CEO Oliver Cameron\"},{\"id\":9,\"zh_title\":\"公告\"},{\"id\":10,\"zh_title\":\"模糊发布正在助长与AI相关的加密恐慌\"},{\"id\":11,\"zh_title\":\"从干预到技能：演化小大语言模型协作\"},{\"id\":12,\"zh_title\":\"程序化多模态记忆：用代码学习阅读长视频\"},{\"id\":13,\"zh_title\":\"SleepVLM：用于可审计睡眠分期的规则基础视觉语言模型\"},{\"id\":14,\"zh_title\":\"TMin：高效后训练终端代理以研究奖励黑客\"},{\"id\":15,\"zh_title\":\"原子命题的变尺寸发现与表示\"},{\"id\":16,\"zh_title\":\"用于提升零样本分布外检测的传递式框架\"},{\"id\":19,\"zh_title\":\"🛡️ 预测哪些提示注入无法命中，在代理行动之前\"}]}",
       "at": "2026-12-06"
+    },
+    "648e53575e588e66671b1119b6ed94ac18bd04d00554ff3500626adde5bdc983": {
+      "operation": "cluster_assignments_chunk",
+      "model": "glm-4.7-flash",
+      "content": "{\"assignments\":[{\"candidate_id\":1,\"topic_key\":\"NeurIPS 2026 预览\",\"topic_title\":\"NeurIPS 2026 预览\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":2,\"topic_key\":\"NeurIPS 2026 预览\",\"topic_title\":\"NeurIPS 2026 预览\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":3,\"topic_key\":\"datasette-llm 0.2a0 发布\",\"topic_title\":\"datasette-llm 0.2a0 发布\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":4,\"topic_key\":\"Swift 6 运行时移植\",\"topic_title\":\"Swift 6 运行时移植\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":5,\"topic_key\":\"Assay 基准测试发布\",\"topic_title\":\"Assay 基准测试发布\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":15,\"topic_key\":\"CellGemma 癌症研究\",\"topic_title\":\"CellGemma 癌症研究\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":16,\"topic_key\":\"llm.asm 纯汇编运行\",\"topic_title\":\"llm.asm 纯汇编运行\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":26,\"topic_key\":\"Qwen4-35B-A3B 开源\",\"topic_title\":\"Qwen4-35B-A3B 开源\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":27,\"topic_key\":\"Figure-R1 图表模型\",\"topic_title\":\"Figure-R1 图表模型\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":28,\"topic_key\":\"Palantir 派对争议\",\"topic_title\":\"Palantir 派对争议\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":34,\"topic_key\":\"Kimi K2 发布\",\"topic_title\":\"Kimi K2 发布\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":35,\"topic_key\":\"扩散模型数值稳定性\",\"topic_title\":\"扩散模型数值稳定性\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":37,\"topic_key\":\"MSRA 开源 Agent 框架\",\"topic_title\":\"MSRA 开源 Agent 框架\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":40,\"topic_key\":\"Sulphur-3 模型更新\",\"topic_title\":\"Sulphur-3 模型更新\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false}]}",
+      "at": "2026-12-07"
+    },
+    "42267ca52ff9ea251fd14d46461416f1a0857c3eaa41874af1415f410cad5b2e": {
+      "operation": "merge_topic_rows",
+      "model": "glm-4.7-flash",
+      "content": "{\"mapping\":[{\"from_key\":\"NeurIPS 2026 预览\",\"merged_key\":\"NeurIPS 2026 预览\",\"merged_title\":\"NeurIPS 2026 预览\",\"merged_type\":\"news\"},{\"from_key\":\"扩散模型数值稳定性\",\"merged_key\":\"扩散模型数值稳定性\",\"merged_title\":\"扩散模型数值稳定性\",\"merged_type\":\"news\"},{\"from_key\":\"Assay 基准测试发布\",\"merged_key\":\"Assay 基准测试发布\",\"merged_title\":\"Assay 基准测试发布\",\"merged_type\":\"news\"},{\"from_key\":\"CellGemma 癌症研究\",\"merged_key\":\"CellGemma 癌症研究\",\"merged_title\":\"CellGemma 癌症研究\",\"merged_type\":\"news\"},{\"from_key\":\"datasette-llm 0.2a0 发布\",\"merged_key\":\"datasette-llm 0.2a0 发布\",\"merged_title\":\"datasette-llm 0.2a0 发布\",\"merged_type\":\"news\"},{\"from_key\":\"Figure-R1 图表模型\",\"merged_key\":\"Figure-R1 图表模型\",\"merged_title\":\"Figure-R1 图表模型\",\"merged_type\":\"news\"},{\"from_key\":\"Kimi K2 发布\",\"merged_key\":\"Kimi K2 发布\",\"merged_title\":\"Kimi K2 发布\",\"merged_type\":\"news\"},{\"from_key\":\"llm.asm 纯汇编运行\",\"merged_key\":\"llm.asm 纯汇编运行\",\"merged_title\":\"llm.asm 纯汇编运行\",\"merged_type\":\"news\"},{\"from_key\":\"MSRA 开源 Agent 框架\",\"merged_key\":\"MSRA 开源 Agent 框架\",\"merged_title\":\"MSRA 开源 Agent 框架\",\"merged_type\":\"news\"},{\"from_key\":\"Palantir 派对争议\",\"merged_key\":\"Palantir 派对争议\",\"merged_title\":\"Palantir 派对争议\",\"merged_type\":\"news\"},{\"from_key\":\"Qwen4-35B-A3B 开源\",\"merged_key\":\"Qwen4-35B-A3B 开源\",\"merged_title\":\"Qwen4-35B-A3B 开源\",\"merged_type\":\"news\"},{\"from_key\":\"Sulphur-3 模型更新\",\"merged_key\":\"Sulphur-3 模型更新\",\"merged_title\":\"Sulphur-3 模型更新\",\"merged_type\":\"news\"},{\"from_key\":\"Swift 6 运行时移植\",\"merged_key\":\"Swift 6 运行时移植\",\"merged_title\":\"Swift 6 运行时移植\",\"merged_type\":\"news\"}]}",
+      "at": "2026-12-07"
+    },
+    "baf0e977245f9cf736499757ec4c2dc29a4913a278b5e57782571fb0c00b587f": {
+      "operation": "shortlist_topics",
+      "model": "glm-4.7-flash",
+      "content": "{\"selected_topic_ids\":[1,32,24,15,34,2,4,3,25,37],\"reasons\":[{\"topic_id\":1,\"reason\":\"NeurIPS 2026 预览，顶级学术会议风向标，行业关注度高。\"},{\"topic_id\":32,\"reason\":\"Kimi K2 发布，直接关联月之暗面，代表国产大模型最新进展。\"},{\"topic_id\":24,\"reason\":\"Qwen4-35B-A3B 开源，阿里通义千问最新开源模型，技术影响力大。\"},{\"topic_id\":15,\"reason\":\"llm.asm 纯汇编运行，底层技术突破，体现国产技术硬实力。\"},{\"topic_id\":34,\"reason\":\"MSRA 开源 Agent 框架，微软亚洲研究院前沿成果，产学研结合。\"},{\"topic_id\":2,\"reason\":\"datasette-llm 0.2a0 发布，LLM 数据库工具更新，开发者社区关注。\"},{\"topic_id\":4,\"reason\":\"Assay 基准测试发布，Hugging Face 推出，评估标准具有行业参考价值。\"},{\"topic_id\":3,\"reason\":\"Swift 6 运行时移植，AI 编译与系统优化结合，技术深度高。\"},{\"topic_id\":25,\"reason\":\"Figure-R1 图表模型，多模态与视觉理解结合，应用场景广泛。\"},{\"topic_id\":37,\"reason\":\"Sulphur-3 模型更新，社区活跃度高，模型迭代快。\"}]}",
+      "at": "2026-12-07"
+    },
+    "ed6567254f564835029a6f2f002d5e4cab0c8a5c04f23ba9435246f6510cf14f": {
+      "operation": "daily_summary",
+      "model": "glm-4.7-flash",
+      "content": "{\"day_overview\":\"今日AI领域呈现开源模型与前沿技术并进的态势。开源方面，Qwen4-35B-A3B模型完成去敏并发布，MSRA推出极简Agent框架Freehand，CellGemma在癌症药物筛选上取得突破。技术前沿方面，NeurIPS 2026预览聚焦多Agent与自蒸馏，llm.asm项目实现纯汇编运行大模型，Swift 6移植Inkling-2-Mini模型，同时多篇论文探讨了具身智能与自动驾驶评估的新方法。\",\"hot_news\":[{\"topic_id\":24,\"insight\":\"Qwen4-35B-A3B模型完成去敏并开源，安全性与能力保持平衡。\",\"narrative\":\"Morse-AI团队发布了Qwen4-35B-A3B模型的去敏版本，该模型总参数35B，激活参数3B，权重以Apache 2.0协议开源。发布内容包括一个59.4GB的Q8_0 GGUF文件，量化敏感张量保持BF16精度，在启用lazy-mode后，模型驻留显存约37.6GB，适合48GB显卡或64GB Mac运行。该版本去除了拒绝回答方向，未对分词器和聊天模板进行微调。在安全性评估中，有害拒绝率从95.3%降至8.2%，过度拒绝率从16.4%降至0.4%。在能力保留方面，5-suite平均分从82.42%降至80.45%，MMLU从75.80降至74.40，MMLU-Pro从76.67降至71.33，GSM8K从97.33降至96.67，HumanEval从93.29降至90.85，MATH-500保持69.00。完整评估结果与原始JSON数据已发布在仓库中。\",\"evaluation\":\"该去敏版本在显著降低安全拒绝率的同时，保持了模型的核心推理能力。\",\"refs\":[9],\"mention_count\":1,\"cross_verify_score\":82},{\"topic_id\":34,\"insight\":\"MSRA开源的Freehand框架以极简设计在多基准测试中超越官方Harness。\",\"narrative\":\"微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队推出了开源Agent Harness——Freehand。该框架摒弃了动辄数千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩，仅保留约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行实时显示开销的资源仪表盘。在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，并在同机同步复测中跑出了最快的平均速度。该项目已在GitHub开源（MIT协议）并上线PyPI。\",\"evaluation\":\"极简设计反而提升了Agent框架的效率与性能，证明了复杂工程并非必要。\",\"refs\":[11],\"mention_count\":1,\"cross_verify_score\":82},{\"topic_id\":14,\"insight\":\"Google DeepMind开源的CellGemma模型能从百万种药物中筛选出高效组合。\",\"narrative\":\"Google DeepMind发布了名为CellGemma的生物学基础模型，该模型可以预测人类细胞在受到药物、基因编辑等干预之后会发生什么变化。谷歌已开源了这款模型，它能在消费级GPU上本地运行。在劈柴哥展示的对照实验中，甲状腺癌细胞与CAR-T免疫细胞共处48小时后毫发无损；而先用CellGemma筛选出的药物做预处理，再投入同样的CAR-T，48小时后代表癌细胞的绿色荧光几乎被彻底清空。CellGemma负责从百万种选择里把关键药物选出来，真正动手清除癌细胞的是CAR-T免疫细胞。这展示了AI在虚拟细胞中“试药”的可能性，科学家或许可以先让AI在计算机中模拟细胞的反应，从成千上万种潜在治疗方案中筛选最优解。\",\"evaluation\":\"CellGemma为癌症药物筛选提供了新的高效工具，尽管尚未临床应用。\",\"refs\":[8],\"mention_count\":1,\"cross_verify_score\":82},{\"topic_id\":15,\"insight\":\"llm.asm项目通过纯汇编实现RTX 3090裸机运行35B大模型。\",\"narrative\":\"开发者Alexey Fateev在X上展示了新项目llm.asm，该项目尝试不启动Linux、不使用NVIDIA内核模块和CUDA运行时，直接从UEFI环境启动，在RTX 3090上运行Qwen3.6-35B-A3B。这套程序使用纯x86-64汇编编写，启动程序仅528KB，后面挂着一个20.5GB的大模型。除了运行模型，它还实现了自己的网络协议栈，可以通过局域网提供OpenAI兼容API和Web Chat界面。项目不依赖常规CUDA编译工具链，而是自己处理指令编码、执行依赖和调度约束。目前公开的实现覆盖矩阵运算、Tensor Core计算、量化点积、MoE路由以及Gated DeltaNet等推理环节。\",\"evaluation\":\"纯汇编运行大模型展示了底层系统优化的极限，但开发难度极高。\",\"refs\":[7],\"mention_count\":1,\"cross_verify_score\":82}],\"other_news\":[{\"topic_id\":1,\"insight\":\"NeurIPS 2026预览聚焦多Agent与自蒸馏等前沿方向。\",\"narrative\":\"Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。\",\"refs\":[1],\"mention_count\":1,\"cross_verify_score\":66},{\"topic_id\":1,\"insight\":\"25年前武汉理工的Agent论文包含当今AI热词。\",\"narrative\":\"AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向，甚至涉及Agent的记忆能力设计。\",\"refs\":[2],\"mention_count\":1,\"cross_verify_score\":66},{\"topic_id\":2,\"insight\":\"datasette-llm 0.2a0版本发布。\",\"narrative\":\"Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。\",\"refs\":[3],\"mention_count\":1,\"cross_verify_score\":66},{\"topic_id\":3,\"insight\":\"Swift 6运行时成功移植Inkling-2-Mini模型。\",\"narrative\":\"Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。纯Apple Core AI版本在Beta 2上达到68.8 tok/s，Universal Swift 6 + mlx-swift版本达到65.7 tok/s。\",\"refs\":[6],\"mention_count\":1,\"cross_verify_score\":66},{\"topic_id\":4,\"insight\":\"Assay基准测试发布，专为小语言模型设计。\",\"narrative\":\"Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。\",\"refs\":[5],\"mention_count\":1,\"cross_verify_score\":66},{\"topic_id\":26,\"insight\":\"布鲁克林艺术空间因举办Palantir派对遭强烈反对。\",\"narrative\":\"The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。\",\"refs\":[4],\"mention_count\":1,\"cross_verify_score\":66}],\"core_tech\":[{\"topic_id\":5,\"title\":\"ABot-World-0.5: Reliable Physical Intelligence via Scaling\",\"summary\":\"该论文提出ABot-World-0.5，通过结合Iris-5B和Halo-30B模型，探索物理智能如何随交互数据和模型容量扩展，强调因果链的完整性。\",\"refs\":[13]},{\"topic_id\":6,\"title\":\"ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments\",\"summary\":\"论文提出ARC3D，利用LLM智能体从多视图视频和LiDAR重建完整的、可分解的3D环境，解决了户外驾驶场景重建的难题。\",\"refs\":[14]},{\"topic_id\":7,\"title\":\"Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights\",\"summary\":\"该论文介绍Dominant-Beacon Orthogonal Preemption方法，将确定性连续程序嵌入到稀疏MoE模型的冷专家中，实现零梯度编译。\",\"refs\":[15]},{\"topic_id\":8,\"title\":\"Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores\",\"summary\":\"论文指出NAVSIMv1基准测试中89.6%的测试场景与训练场景地理重叠，这会夸大端到端驾驶模型的得分，并提出地理分离的评估方法。\",\"refs\":[16]},{\"topic_id\":9,\"title\":\"EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents\",\"summary\":\"论文提出EmbodiEvo框架，利用执行反馈和组合经验图联合演化经验和关系，提升具身智能体在未见任务上的成功率。\",\"refs\":[17]},{\"topic_id\":10,\"title\":\"Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild\",\"summary\":\"论文提出了一个新的基准，用于评估视觉语言模型在真实世界户外3D环境中的具身空间推理能力，揭示了当前模型在精细空间预判和自我定位上的困难。\",\"refs\":[18]}],\"ref_translations\":[{\"id\":13,\"zh_title\":\"ABot-World-0.5：通过扩展实现可靠物理智能\"},{\"id\":14,\"zh_title\":\"ARC3D：完整且可分解3D环境的智能体重建\"},{\"id\":15,\"zh_title\":\"将确定性连续程序编译进预训练Transformer权重\"},{\"id\":16,\"zh_title\":\"不要在你训练的地方测试：地理重叠夸大了端到端驾驶得分\"},{\"id\":17,\"zh_title\":\"EmbodiEvo：具身智能体持续经验进化的自改进\"},{\"id\":18,\"zh_title\":\"迷路在校园：评估野外视觉语言模型的具身空间推理\"}]}",
+      "at": "2026-12-07"
+    },
+    "3a435d3bb96d74748d0971074d8c94f72bdb08653c52d94fb4a8cc316129401d": {
+      "operation": "translate_missing_reference_titles",
+      "model": "glm-4.7-flash",
+      "content": "{\"items\":[{\"id\":1,\"zh_title\":\"NeurIPS 2026 预览：alpha Xiv 的 2026 年 Top 100 论文\"},{\"id\":3,\"zh_title\":\"datasette-llm 0.2a0\"},{\"id\":4,\"zh_title\":\"布鲁克林艺术空间举办 Palantir 派对后遭批评\"},{\"id\":5,\"zh_title\":\"我们发布了 Assay：专为小语言模型构建的新英语指令遵循与推理基准\"},{\"id\":6,\"zh_title\":\"在 48GB M3 Max 上构建两个零 Python Swift 6 运行时\"},{\"id\":9,\"zh_title\":\"Qwen4-35B-A3B 模型去保护化并发布 Apache 2.0 权重\"},{\"id\":10,\"zh_title\":\"Qwen4-35B-A3B (Apache-2.0) 在 llama.cpp GGUF 和 Apple Silicon MLX 上的量化版本\"},{\"id\":12,\"zh_title\":\"Punctum Omni：面向时序 grounded Omni-MLLM 的以证据为中心的视听问答数据集\"},{\"id\":19,\"zh_title\":\"相同答案，不同证据：用于测试时强化学习的视觉依赖奖励\"}]}",
+      "at": "2026-12-07"
     }
   },
   "published": {
@@ -70118,6 +70359,81 @@
         "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
         "at": "2026-12-05",
         "edition": "evening"
+      },
+      "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/": {
+        "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://aitntnews.com/newDetail.html?newId=31945": {
+        "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://simonwillison.net/2026/Dec/5/datasette-llm/": {
+        "title": "datasette-llm 0.2a0",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/posts/nerology/485633049750514": {
+        "title": "We just released Assay, a new English instruction-following and reasoning benchmark we built for small language models. It's up on emergent-knowledge/Assay under Apache-2.0. Would love to see how your small models do on it, and let us know if you spot any edge cases.",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/posts/alexpospekhov/151659283609621": {
+        "title": "I spent two weeks building two zero-Python Swift 6 runtimes for (26.4B MoE VLM, Apache-2.0) from on a 48 GB M3 Max, paired with from and all 128 experts untouched in native NVFP4 and MXFP8. - Pure Apple Core AI (macOS 27.3, zero MLX, 9.7 MB binary): 68.8 tok/s lossless on Beta 2 and 66.4 on Beta 3, 83.3% (25/30) on with dirty RAM at 2.4 to 2.9 GB via NVMe mmap, 205K sparse context at 45.4 tok/s, and 18.5 ms ANE Vision. - Universal Swift 6 + mlx-swift (macOS 15+, 32 GB+ Macs, 43 custom Metal kernels): 65.7 tok/s lossless, 76.3 mean / 95.4 JSON with opt-in Dynamic Top-P, 95.6% on and 80.0% on AIME 2026, and 768K sparse Quest-256 context at 52.5 tok/s. Logged 31 dead ends across 133 experiments and filed three Core AI bugs (apple/coreai-models #586, #587, #588). Sharing with and : curious what speeds you get on M4 Max or M5 Max. Article: Collection: Code: Paper:",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://aitntnews.com/newDetail.html?newId=31956": {
+        "title": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://aitntnews.com/newDetail.html?newId=31948": {
+        "title": "抗癌重大突破！48 小时清除培养皿中的癌细胞，AI 立大功",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://www.qbitai.com/2026/12/515599.html": {
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/papers/2612.05986": {
+        "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/papers/2612.02599": {
+        "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/papers/2612.04520": {
+        "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/papers/2611.28177": {
+        "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/papers/2612.03276": {
+        "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "https://huggingface.co/papers/2611.33145": {
+        "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+        "at": "2026-12-06",
+        "edition": "evening"
       }
     }
   },
@@ -85604,6 +85920,81 @@
         "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
         "at": "2026-12-05",
         "edition": "evening"
+      },
+      "7f7e264c02d00bf6": {
+        "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "de60e85d30847ab4": {
+        "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "65a4effe50b4a561": {
+        "title": "datasette-llm 0.2a0",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "d554b1dbe0169ab5": {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "392295642dc19bf5": {
+        "title": "We just released Assay, a new English instruction-following and reasoning benchmark we built for small language models. It's up on emergent-knowledge/Assay under Apache-2.0. Would love to see how your small models do on it, and let us know if you spot any edge cases.",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "0d58f0d3d8a4ac21": {
+        "title": "I spent two weeks building two zero-Python Swift 6 runtimes for (26.4B MoE VLM, Apache-2.0) from on a 48 GB M3 Max, paired with from and all 128 experts untouched in native NVFP4 and MXFP8. - Pure Apple Core AI (macOS 27.3, zero MLX, 9.7 MB binary): 68.8 tok/s lossless on Beta 2 and 66.4 on Beta 3, 83.3% (25/30) on with dirty RAM at 2.4 to 2.9 GB via NVMe mmap, 205K sparse context at 45.4 tok/s, and 18.5 ms ANE Vision. - Universal Swift 6 + mlx-swift (macOS 15+, 32 GB+ Macs, 43 custom Metal kernels): 65.7 tok/s lossless, 76.3 mean / 95.4 JSON with opt-in Dynamic Top-P, 95.6% on and 80.0% on AIME 2026, and 768K sparse Quest-256 context at 52.5 tok/s. Logged 31 dead ends across 133 experiments and filed three Core AI bugs (apple/coreai-models #586, #587, #588). Sharing with and : curious what speeds you get on M4 Max or M5 Max. Article: Collection: Code: Paper:",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "701b20664ad5f7b5": {
+        "title": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "0f2a86bfd5766152": {
+        "title": "抗癌重大突破！48 小时清除培养皿中的癌细胞，AI 立大功",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "955035e68f967fab": {
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "f4d6e5e26b8941d8": {
+        "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "b96b488b62e61777": {
+        "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "e132b4292917d899": {
+        "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "93d76c9d57887578": {
+        "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "de750d3fcfb3d46e": {
+        "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "7aea8f66442727e8": {
+        "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+        "at": "2026-12-06",
+        "edition": "evening"
       }
     }
   },
@@ -95155,6 +95546,60 @@
         "title": "56%的选民认为AI和数据中心是国会选举的关键因素。",
         "text": "56%的选民认为AI和数据中心是国会选举的关键因素。 56%的选民认为AI和数据中心是国会选举的关键因素。 NBC民调显示，56%的选民认为AI和数据中心是影响其国会投票的关键或重要因素。民主党投入超过1亿美元广告，将共和党描绘为对AI公司过于迁就，以回应公众对AI就业影响及数据中心能源需求的担忧。 NBC民调显示，56%的选民认为AI和数据中心是影响其国会投票的关键或重要因素。民主党投入超过1亿美元广告，将共和党描绘为对AI公司过于迁就，以回应公众对AI就业影响及数据中心能源需求的担忧。 NBC民调显示，56%的选民认为AI和数据中心是影响其国会投票的关键或重要因素。民主党投入超过1亿美元广告，将共和党描绘为对AI公司过于迁就，以回应公众对AI就业影响及数据中心能源需求的担忧。当前信号具备参考价值，但仍需更多来源持续验证。 当前信号具备参考价值，但仍需更多来源持续验证。",
         "at": "2026-12-05",
+        "edition": "evening"
+      },
+      "0f08a00d057ebd832d91": {
+        "title": "MSRA开源的Freehand框架以极简设计在多基准测试中超越官方Harness。",
+        "text": "MSRA开源的Freehand框架以极简设计在多基准测试中超越官方Harness。 MSRA开源的Freehand框架以极简设计在多基准测试中超越官方Harness。 微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队推出了开源Agent Harness——Freehand。该框架摒弃了动辄数千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩，仅保留约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行实时显示开销的资源仪表盘。在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队推出了开源Agent Harness——Freehand。该框架摒弃了动辄数千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩，仅保留约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行实时显示开销的资源仪表盘。",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "6bb7c1ddb28a2a28b22e": {
+        "title": "llm.asm项目通过纯汇编实现RTX 3090裸机运行35B大模型。",
+        "text": "llm.asm项目通过纯汇编实现RTX 3090裸机运行35B大模型。 llm.asm项目通过纯汇编实现RTX 3090裸机运行35B大模型。 开发者Alexey Fateev在X上展示了新项目llm.asm，该项目尝试不启动Linux、不使用NVIDIA内核模块和CUDA运行时，直接从UEFI环境启动，在RTX 3090上运行Qwen3.6-35B-A3B。这套程序使用纯x86-64汇编编写，启动程序仅528KB，后面挂着一个20.5GB的大模型。除了运行模型，它还实现了自己的网络协议栈，可以通过局域网提供OpenAI兼容API和Web Chat界面。 开发者Alexey Fateev在X上展示了新项目llm.asm，该项目尝试不启动Linux、不使用NVIDIA内核模块和CUDA运行时，直接从UEFI环境启动，在RTX 3090上运行Qwen3.6-35B-A3B。这套程序使用纯x86-64汇编编写，启动程序仅528KB，后面挂着一个20.5GB的大模型。除了运行模型，它还实现了自己的网络协议栈",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "cb7440b49f633af0abb9": {
+        "title": "Google DeepMind开源的CellGemma模型能从百万种药物中筛等进展",
+        "text": "Google DeepMind开源的CellGemma模型能从百万种药物中筛选出高效组合。 Google DeepMind开源的CellGemma模型能从百万种药物中筛等进展 Google DeepMind发布了名为CellGemma的生物学基础模型，该模型可以预测人类细胞在受到药物、基因编辑等干预之后会发生什么变化。谷歌已开源了这款模型，它能在消费级GPU上本地运行。在劈柴哥展示的对照实验中，甲状腺癌细胞与CAR-T免疫细胞共处48小时后毫发无损；而先用CellGemma筛选出的药物做预处理，再投入同样的CAR-T，48小时后代表癌细胞的绿色荧光几乎被彻底清空。 Google DeepMind发布了名为CellGemma的生物学基础模型，该模型可以预测人类细胞在受到药物、基因编辑等干预之后会发生什么变化。谷歌已开源了这款模型，它能在消费级GPU上本地运行。在劈柴哥展示的对照实验中，甲状腺癌细胞与CAR-T免疫细胞共处48小时后毫发无损；而先用CellGemma筛选出的药物做预处理，再投入同样的CAR-T",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "782679cac41b4a468fb2": {
+        "title": "NeurIPS 2026预览聚焦多Agent与自蒸馏等前沿方向。",
+        "text": "NeurIPS 2026预览聚焦多Agent与自蒸馏等前沿方向。 NeurIPS 2026预览聚焦多Agent与自蒸馏等前沿方向。 Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。 Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。 Latent Space对NeurIPS 2026进行了预览，重点阅读了关于递归智能体、自蒸馏和更快推理的内容。文章提到，去年的NeurIPS会议上与alphaXiv团队讨论了如何寻找好论文并简化尝试工作。当前信号具备参考价值 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "9c533d33a48ad42e6571": {
+        "title": "datasette-llm 0.2a0版本发布。",
+        "text": "datasette-llm 0.2a0版本发布。 datasette-llm 0.2a0版本发布。 Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。 Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。 Simon Willison发布了datasette-llm 0.2a0版本，该工具用于将LLM能力集成到Datasette中。当前信号具备参考价值，但仍需更多来源持续验证。 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "7f5a81fd383fc20a541b": {
+        "title": "布鲁克林艺术空间因举办Palantir派对遭强烈反对。",
+        "text": "布鲁克林艺术空间因举办Palantir派对遭强烈反对。 布鲁克林艺术空间因举办Palantir派对遭强烈反对。 The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。 The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。 The Verge AI报道，布鲁克林Red Hook的非营利艺术场所Pioneer Works因举办Palantir的假日派对而面临强烈反对，被迫道歉。数十名艺术家包括居民DJ Haram都对此表示反对。当前信号具备参考价值 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "62ed4a065c70b9944099": {
+        "title": "Assay基准测试发布，专为小语言模型设计。",
+        "text": "Assay基准测试发布，专为小语言模型设计。 Assay基准测试发布，专为小语言模型设计。 Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。 Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。 Hugging Face Posts发布了Assay基准测试，这是一个新的英语指令遵循和推理基准，专为小语言模型构建，采用Apache-2.0协议。当前信号具备参考价值，但仍需更多来源持续验证。 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "27cbb881405d832dcb60": {
+        "title": "25年前武汉理工的Agent论文包含当今AI热词。",
+        "text": "25年前武汉理工的Agent论文包含当今AI热词。 25年前武汉理工的Agent论文包含当今AI热词。 AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向，甚至涉及Agent的记忆能力设计。 AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向，甚至涉及Agent的记忆能力设计。 AITNT资讯报道，网友挖掘出中国研究人员25年前的论文《基于多Agent技术的CAPP系统体系结构的研究》，该论文发表于2001年的《中国机械工程》。论文讨论了自主行动、任务拆解、学习与记忆、多Agent协作等方向 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-06",
+        "edition": "evening"
+      },
+      "a81d2749fd7471e69700": {
+        "title": "Swift 6运行时成功移植Inkling-2-Mini模型。",
+        "text": "Swift 6运行时成功移植Inkling-2-Mini模型。 Swift 6运行时成功移植Inkling-2-Mini模型。 Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。纯Apple Core AI版本在Beta 2上达到68.8 tok/s，Universal Swift 6 + mlx-swift版本达到65.7 tok/s。 Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。 Hugging Face Posts报道，开发者花费两周时间在48GB M3 Max上构建了两个零Python的Swift 6运行时，用于运行26.4B MoE VLM模型Inkling-2-Mini。纯Apple Core 当前信号具备参考价值",
+        "at": "2026-12-06",
         "edition": "evening"
       }
     }
