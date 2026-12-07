@@ -1,0 +1,1087 @@
+{
+  "run_date": "2026-12-07",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 18,
+      "representative_assignments": 18,
+      "assignments": 18,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 16455
+    },
+    {
+      "chunk_index": 2,
+      "chunk_size": 8,
+      "assignments": 8,
+      "fallback_assignments": 0,
+      "strategy": "deterministic_paper"
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 18,
+    "news_after_precluster": 18,
+    "paper_input": 8,
+    "paper_deterministic": 8,
+    "llm_chunk_count": 1
+  },
+  "assignments_count": 26,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 5,
+    "merged": 0,
+    "kept": 5,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [
+      {
+        "candidate_id": 9,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.5,
+        "reason": "虽然涉及AI应用构建，但Anything公司倒闭是具体商业事件，与苹果考虑推出App Store是不同主体和不同事件，无。",
+        "applied": false
+      },
+      {
+        "candidate_id": 13,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.5,
+        "reason": "关于Nvidia犯罪指控的司法观点，与苹果App Store话题无关。",
+        "applied": false
+      },
+      {
+        "candidate_id": 14,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.5,
+        "reason": "关于AI检测工具准确性的观点，与苹果App Store话题无关。",
+        "applied": false
+      },
+      {
+        "candidate_id": 15,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.5,
+        "reason": "YouTube的AI音乐变现政策与苹果App Store话题无关。",
+        "applied": false
+      },
+      {
+        "candidate_id": 20,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.5,
+        "reason": "关于AI系统工程的通用技术文章，与苹果App Store话题无关。",
+        "applied": false
+      }
+    ]
+  },
+  "topic_cards": [
+    {
+      "topic_id": 3,
+      "topic_key": "苹果考虑推出AI智能体版App Store",
+      "topic_title": "苹果考虑推出AI智能体版App Store",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3,
+        25
+      ],
+      "mention_count": 2,
+      "source_diversity": 2,
+      "cross_source_score": 74,
+      "avg_candidate_score": 24.253897320099348,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "The Verge AI",
+        "爱范儿早报"
+      ],
+      "top_source_groups": [
+        "foreign_media",
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Apple could build an App Store for AI agents",
+        "曝苹果考虑推出 AI 智能体版 App Store"
+      ],
+      "scorecard": {
+        "total": 179.8379790384214,
+        "cross_validation": 142,
+        "source_credibility": 16.977728124069543,
+        "recency": 7.860250914351852,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 6,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": 0,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 179.8379790384214
+    },
+    {
+      "topic_id": 8,
+      "topic_key": "paper:2612.07395",
+      "topic_title": "MiniMax Sparse Attention 2",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale"
+      ],
+      "scorecard": {
+        "total": 157.96025089120369,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.8602508912037035,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:MiniMax",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 157.96025089120369
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "paper:2612.03822",
+      "topic_title": "Inverse VFX",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Inverse VFX: Recovering Executable Effect Trees from Text and Video"
+      ],
+      "scorecard": {
+        "total": 143.16025094907408,
+        "cross_validation": 117,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.860250949074074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 143.16025094907408
+    },
+    {
+      "topic_id": 2,
+      "topic_key": "paper:2611.34292",
+      "topic_title": "WebVibe: Multimodal Interactive",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self"
+      ],
+      "scorecard": {
+        "total": 141.76025092592593,
+        "cross_validation": 117,
+        "source_credibility": 18.9,
+        "recency": 7.860250925925926,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 141.76025092592593
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "paper:2611.38651",
+      "topic_title": "ExecHMR: Transition-Aware",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment"
+      ],
+      "scorecard": {
+        "total": 140.36025090277778,
+        "cross_validation": 117,
+        "source_credibility": 17.5,
+        "recency": 7.860250902777778,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 140.36025090277778
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "paper:2611.31397",
+      "topic_title": "CoRe: Jointly Learning Contextual",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "CoRe: Jointly Learning Contextual Representations for Understanding and Generation"
+      ],
+      "scorecard": {
+        "total": 138.96025090277777,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.860250902777778,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 138.96025090277777
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "paper:2611.38624",
+      "topic_title": "GC-Motion: Streaming Text-to",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        6
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided"
+      ],
+      "scorecard": {
+        "total": 138.96025090277777,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.860250902777778,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 138.96025090277777
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "paper:2611.38824",
+      "topic_title": "InterMo: Streaming Interactive Co",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 71,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving"
+      ],
+      "scorecard": {
+        "total": 138.96025089120369,
+        "cross_validation": 117,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.8602508912037035,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 138.96025089120369
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "美国司法部调查英伟达",
+      "topic_title": "美国司法部调查英伟达",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        13
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+      ],
+      "scorecard": {
+        "total": 137.43487307557476,
+        "cross_validation": 115.5,
+        "source_credibility": 17.074622195945132,
+        "recency": 7.860250879629629,
+        "entity_priority": 12,
+        "industry_value": 9,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:NVIDIA",
+          "value:policy_regulation_legal"
+        ]
+      },
+      "topic_total_score": 137.43487307557476
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "paper:2612.00794",
+      "topic_title": "ProxyCam: Extreme-View Video",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        12
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "ProxyCam: Extreme-View Video Reshooting with Proxy Representation"
+      ],
+      "scorecard": {
+        "total": 136.06025087962962,
+        "cross_validation": 115.5,
+        "source_credibility": 14.7,
+        "recency": 7.860250879629629,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 136.06025087962962
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "YouTube停止AI音乐变现",
+      "topic_title": "YouTube停止AI音乐变现",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 69,
+      "avg_candidate_score": 23.32192809488736,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "The Verge AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "YouTube is demonetizing AI music"
+      ],
+      "scorecard": {
+        "total": 124.18560053447669,
+        "cross_validation": 114,
+        "source_credibility": 16.325349666421154,
+        "recency": 7.860250868055555,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 124.18560053447669
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "初创公司Anything关闭AI应用构建器",
+      "topic_title": "初创公司Anything关闭AI应用构建器",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 26.523561956057012,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+      ],
+      "scorecard": {
+        "total": 117.9267442604436,
+        "cross_validation": 115.5,
+        "source_credibility": 18.566493369239907,
+        "recency": 7.8602508912037035,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 117.9267442604436
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "Pangram CEO称AI检测器非绝对准确",
+      "topic_title": "Pangram CEO称AI检测器非绝对准确",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+      ],
+      "scorecard": {
+        "total": 116.43487306400067,
+        "cross_validation": 115.5,
+        "source_credibility": 17.074622195945132,
+        "recency": 7.860250868055555,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 116.43487306400067
+    },
+    {
+      "topic_id": 20,
+      "topic_key": "AI系统工程思考",
+      "topic_title": "AI系统工程思考",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        20
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 69,
+      "avg_candidate_score": 22.247927513443585,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Latent Space"
+      ],
+      "top_source_groups": [
+        "newsletter"
+      ],
+      "sample_titles": [
+        "The Case for AI Systems Engineering"
+      ],
+      "scorecard": {
+        "total": 113.43380011589198,
+        "cross_validation": 114,
+        "source_credibility": 15.573549259410509,
+        "recency": 7.860250856481482,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 113.43380011589198
+    },
+    {
+      "topic_id": 22,
+      "topic_key": "Tidal平台抵制AI音乐",
+      "topic_title": "Tidal平台抵制AI音乐",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        22
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 59,
+      "avg_candidate_score": 18.08746284125034,
+      "newest_pub_date": "2026-12-06",
+      "top_sources": [
+        "WIRED AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Tidal Is Building a Safe Haven From AI Music Slop"
+      ],
+      "scorecard": {
+        "total": 105.52147484535672,
+        "cross_validation": 99,
+        "source_credibility": 12.661223988875237,
+        "recency": 6.860250856481482,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 105.52147484535672
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "孟京辉将AI引入剧场",
+      "topic_title": "孟京辉将AI引入剧场",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "孟京辉把AI请进剧场"
+      ],
+      "scorecard": {
+        "total": 100.88560053447671,
+        "cross_validation": 103.5,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.860250868055555,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 100.88560053447671
+    },
+    {
+      "topic_id": 17,
+      "topic_key": "数学家拥抱AI",
+      "topic_title": "数学家拥抱AI",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "拥抱 AI 后，他是世界上最快乐的数学家"
+      ],
+      "scorecard": {
+        "total": 100.88560053447671,
+        "cross_validation": 103.5,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.860250868055555,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 100.88560053447671
+    },
+    {
+      "topic_id": 19,
+      "topic_key": "AI技术助力中国小厂转型",
+      "topic_title": "AI技术助力中国小厂转型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        19
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "AI跨过山海关：上海“老牌电商”闯进东北小厂做小包装生意"
+      ],
+      "scorecard": {
+        "total": 100.88560052290264,
+        "cross_validation": 103.5,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.860250856481482,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 100.88560052290264
+    },
+    {
+      "topic_id": 21,
+      "topic_key": "中国大模型RL训练突破",
+      "topic_title": "中国大模型RL训练突破",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        21
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 18.240840213799036,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "雷锋网 AI"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "中国模型的大规模 RL 终于跑通了"
+      ],
+      "scorecard": {
+        "total": 100.12883900614081,
+        "cross_validation": 103.5,
+        "source_credibility": 12.768588149659324,
+        "recency": 7.860250856481482,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 100.12883900614081
+    },
+    {
+      "topic_id": 18,
+      "topic_key": "Pangram获a16z领投5000万美元A轮融资",
+      "topic_title": "Pangram获a16z领投5000万美元A轮融资",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        18
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19.32192809488736,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "a16z领投Pangram五千万美元A轮融资"
+      ],
+      "scorecard": {
+        "total": 98.88560052290262,
+        "cross_validation": 103.5,
+        "source_credibility": 13.525349666421153,
+        "recency": 7.860250856481482,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 98.88560052290262
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "Hugging Face发布乳腺癌检测器v2",
+      "topic_title": "Hugging Face发布乳腺癌检测器v2",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 25.459431618637296,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Just released Parveshiiii/Breast-Cancer-Detector-v2! 🩺🚀 Earlier this year, an independent"
+      ],
+      "scorecard": {
+        "total": 98.68185301267573,
+        "cross_validation": 102,
+        "source_credibility": 17.821602133046106,
+        "recency": 7.860250879629629,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 98.68185301267573
+    },
+    {
+      "topic_id": 23,
+      "topic_key": "Hugging Face测试发布",
+      "topic_title": "Hugging Face测试发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        23
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 57,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Test"
+      ],
+      "scorecard": {
+        "total": 97.56025084490742,
+        "cross_validation": 96,
+        "source_credibility": 14.7,
+        "recency": 7.860250844907408,
+        "entity_priority": 0,
+        "industry_value": 15,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety",
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 97.56025084490742
+    },
+    {
+      "topic_id": 25,
+      "topic_key": "Kimi K2发布",
+      "topic_title": "Kimi K2发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        26
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 12.321928094887362,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 93.12534966642116,
+        "cross_validation": 94.5,
+        "source_credibility": 8.625349666421153,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "value:product_launch",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 93.12534966642116
+    },
+    {
+      "topic_id": 10,
+      "topic_key": "BananaMind SLM Digest",
+      "topic_title": "BananaMind SLM Digest",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 25.459431618637296,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "BananaMind SLM Digest It was a quiet day in the small language model scene. 🌙 No new model"
+      ],
+      "scorecard": {
+        "total": 79.68185301267573,
+        "cross_validation": 102,
+        "source_credibility": 17.821602133046106,
+        "recency": 7.860250879629629,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 79.68185301267573
+    },
+    {
+      "topic_id": 24,
+      "topic_key": "ASCII艺术相似性搜索",
+      "topic_title": "ASCII艺术相似性搜索",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        24
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 57,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-07",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "# ASCII Art Emporium vector similarity search [ASCII Art Similarity Search]( ) Search"
+      ],
+      "scorecard": {
+        "total": 69.16025084490741,
+        "cross_validation": 96,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.860250844907408,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 69.16025084490741
+    }
+  ]
+}
