@@ -1,0 +1,264 @@
+{
+  "run_date": "2026-12-08",
+  "selected_topic_ids": [
+    64,
+    63,
+    61,
+    62,
+    65,
+    66,
+    46,
+    6,
+    12,
+    14,
+    16,
+    33
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 12,
+    "base_members_added": 12,
+    "expanded_added": 8,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 19,
+  "materials_usable": 18,
+  "materials_by_source": {
+    "arXiv cs.AI": 12,
+    "TechCrunch AI": 1,
+    "Interconnects": 1,
+    "Hugging Face Papers": 2,
+    "Hugging Face Posts": 1,
+    "爱范儿早报": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 63,
+      "topic_title": "Qwen4-35B-A3B模型优化",
+      "topic_type": "news",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/Ternii/373827840514915",
+          "title": "🚀 Qwen4-35B-A3B now runs on a 16 GB Mac, and decodes faster than Q4_K_M on an M5 Max. We translated Qwen4-35B-A3B into trits (2–3 digits of −1/0/+1 per weight, no retraining). It ships as one 30.9 GB GGUF (TR2.53-G) for our patched llama.cpp. 💻 One line in Terminal downloads everything and starts a local chat in your browser: curl -fsSL | bash 🧩 How it fits in 16 GB: - On a 16 GB Mac the experts stay on the SSD and an 8,400 MiB cache in memory holds the busy ones (experimental). With 32 GB or more the script loads the whole model into memory. - About 14 GB of the file is Qwen4's n-gram embedding table. It is read a few rows per token straight from the file and never loaded onto the GPU. ⚡ Measured: - MacBook Air M5, 16 GB: about 34.5 tokens/s, or 36.8 with the installer's n-gram drafting. A Q4_K_M does not fit on this Mac. - M5 Max: 110.7 tokens/s decode vs 90.6 for ggml-org's Q4_K_M (12-05 file) on upstream llama.cpp. Prompts are slower: 1,857 vs 2,519 tokens/s at 512. - DGX Spark: decode level with ggml-org's Q4_K_M (12-04 file), 64.6 vs 64.4. 📊 Accuracy (measured on CUDA): level with ggml-org's Q4_K_M (12-04 file) on GSM8K (91.89 vs 91.13), IFEval, HumanEval+, MBPP+ and MGSM; no pooled comparison is significant. It is further from the original on KLD (0.168 vs 0.071 for that Q4_K_M). ⚠️ Caveats: it decodes slower than our Qwen3.6-35B-A3B TR2.25-G on Macs and the Spark, because Qwen4 reads more bytes per token. The 16 GB mode is measured on one MacBook Air. It needs our patched llama.cpp; LM Studio, Ollama and stock llama.cpp can't load it. With 32 GB or more, a 4-bit GGUF is closer to the original and runs in stock tools. 🔗",
+          "pub_date": "2026-12-08",
+          "content": "🚀 Qwen4-35B-A3B now runs on a 16 GB Mac, and decodes faster than Q4_K_M on an M5 Max.We translated Qwen4-35B-A3B into trits (2–3 digits of −1/0/+1 per weight, no retraining). It ships as one 30.9 GB GGUF (TR2.53-G) for our patched llama.cpp.💻 One line in Terminal downloads everything and starts a local chat in your browser:curl -fsSL https://raw.githubusercontent.com/ternii-ai/tritq-vllm/main/mac/qwen4-35b.sh | bash🧩 How it fits in 16 GB:- On a 16 GB Mac the experts stay on the SSD and an 8,400 MiB cache in memory holds the busy ones (experimental)."
+        }
+      ]
+    },
+    {
+      "topic_id": 61,
+      "topic_title": "DoorDash与AI代理合作",
+      "topic_type": "news",
+      "cross_source_score": 71,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "pub_date": "2026-12-08",
+          "content": "DoorDash and Instinct, a buzzy startup that makes an AI agent, have teamed up to bring a new layer of automation to deliveries. Instinct CEO Noah Shinn announced the partnership online on Monday. “We’re partnering with @DoorDash, so your Instinct can order from restaurants, grocery stores, and retail shops, delivered to your door,” Shinn wrote. “Connect your DoorDash account once and text it what you need.” The apparent upside is that users won’t even have to open the DoorDash app — they can just text their agent, presumably saving them a few extra seconds of tapping and scrolling."
+        }
+      ]
+    },
+    {
+      "topic_id": 62,
+      "topic_title": "RSI人机交互与订阅服务",
+      "topic_type": "news",
+      "cross_source_score": 70,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "Interconnects",
+          "link": "https://www.interconnects.ai/p/rsis-human-factors",
+          "title": "RSI's human factors",
+          "pub_date": "2026-12-08",
+          "content": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page), or our new merch, which I worked on for a while to only create stuff that is high-quality and will last. I appreciate you all, and I’m back to writing more after a busy fall.The AI industry has a blindspot for how crucial humans are to building the leading models. There’s a much bigger blindspot for how hard it is to arrange large groups of humans into functional organizations building models."
+        }
+      ]
+    },
+    {
+      "topic_id": 66,
+      "topic_title": "科技行业早报",
+      "topic_type": "news",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "爱范儿早报",
+          "link": "https://www.ifanr.com/1699340#__brief-2",
+          "title": "《富爸爸穷爸爸》作者称已清仓加密货币",
+          "pub_date": "2026-12-08",
+          "content": "🚗特斯拉与 SpaceX 终止合并谈判 🔐《富爸爸穷爸爸》作者称已清仓加密货币 🤖DeepSeek 入股机器人研发公司温宇瓦力 💾英伟达、OpenAI 等四家公司联手推动 AI 智能体共享上下文 💵蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 🚗特斯拉上海超级工厂第 500 万辆整车下线 💰纽约时报公司拟以 3.3 亿美元收购电影社区 Letterboxd 🏢乘联分会负责人：建议设 C7 驾照，给低速代步车用户多一种选择 💡奥迪职工委员会称，管理层拟再削减 1.25 万个岗位 💾高通宣布收购眼动追踪公司见臻科技 💡卢伟冰：内存涨价远未结束，手机价格还会继续上涨 👓小米 18 标准版与小米 AI 眼镜 Pro 定档 12 月 10 日 🔓MiniMax 开源 MFlashKV，让加速卡直接读写放在 SSD 上的推理缓存 📱高德为 iPhone Duo 上线分屏导航，左边看车道、右边看路况 📹阿里发布新一代视频生成模型 HappyWan，支持 45 秒直出 🪄《火焰之纹章 万缕千丝》12 月 16 日更新，安娜免费加入 🔧剪映插件上线豆包工作一周，使用次数超 1000 万 🤖上海交大与蚂蚁集团发布智能体操作系统评测基准 ✅奥迪 E7X 获批在上海开展 L3 级公共道路测试 🏛️Meta 的个人 AI 助手 Muse。"
+        }
+      ]
+    },
+    {
+      "topic_id": 46,
+      "topic_title": "What Are We Actually Measuring? A",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.06911",
+          "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest on observed data and whether failed calls are retried. We propose the Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time (19 changes in seven categories) and reads the TSR alongside four behaviours: the tools the agent calls (route), whether its values come from data it saw (grounding), whether it re-checks failure。"
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "AgentMixerBench",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.06945",
+          "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation."
+        }
+      ]
+    },
+    {
+      "topic_id": 12,
+      "topic_title": "PaRe: Pareto Frontier Snapshot",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.07066",
+          "title": "PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "content": "View PDF Abstract:Agent reinforcement learning (RL) for long horizon, multi-turn tool-using agents incurs substantial inference and tool-execution costs. However, not all intermediate steps are equally consequential to the quality of the final trajectory. Uniformly allocating rollout computation across entire trajectories can therefore spend substantial resources on steps that provide limited opportunities for improving agent capabilities."
+        }
+      ]
+    },
+    {
+      "topic_id": 14,
+      "topic_title": "SWO: Structured Workflow",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.06334",
+          "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement."
+        }
+      ]
+    },
+    {
+      "topic_id": 16,
+      "topic_title": "BennuFork: Scaling Agent Forks at",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.07080",
+          "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+          "pub_date": "2026-12-07T00:00:00.000Z",
+          "content": "Published on Dec 4 Authors: , , , , , , , , , Abstract The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot controllers, and we scale per-task effort by forking parallel agent sessions. Under our protocol, Sprout-and-Graft, each task is owned by a long-running trunk session; when it stalls, fresh agents (sprouts) are forked from its frozen code with distinct briefs and told to treat the trunk's conclusions as testable hypotheses."
+        }
+      ]
+    },
+    {
+      "topic_id": 33,
+      "topic_title": "HARNESS-SHIFT",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.06385",
+          "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision."
+        }
+      ]
+    }
+  ]
+}
