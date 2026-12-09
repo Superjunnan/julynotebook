@@ -1,0 +1,167 @@
+{
+  "run_date": "2026-12-09",
+  "selected_topic_ids": [
+    62,
+    61,
+    2,
+    10,
+    17,
+    23,
+    40,
+    34
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 8,
+    "base_members_added": 8,
+    "expanded_added": 11,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 19,
+    "global_cap": 25
+  },
+  "deep_read_links": 19,
+  "materials_total": 19,
+  "materials_windowed": 18,
+  "materials_usable": 17,
+  "materials_by_source": {
+    "arXiv cs.AI": 17
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 2,
+      "topic_title": "QuantCrew",
+      "topic_type": "paper",
+      "cross_source_score": 64,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.08834",
+          "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Empirical claims in data-intensive science frequently weaken under replication, carrying asymmetric costs when false positives misdirect downstream decisions, yet large language model agents prioritize task completion over evidentiary reliability. On time-indexed data, underspecified methods, temporal leakage, omitted domain frictions, and mismatched dataset scopes let error-free scripts yield invalid verdicts. The challenge is particularly exemplified in quantitative finance."
+        }
+      ]
+    },
+    {
+      "topic_id": 10,
+      "topic_title": "RSInfer: Rethinking Inference",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.05815",
+          "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min restarts across 1-4 GPUs, while in-place patching and host dynamic updaters silently replay stale graphs, deadlock lockstep collectives, or mask bugs behind residual warm state."
+        }
+      ]
+    },
+    {
+      "topic_id": 17,
+      "topic_title": "ChemFlowAgent",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.08634",
+          "title": "ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Constructing reliable chemical-process simulations from natural-language requirements requires coordinated decisions about flowsheet topology, thermodynamic models, degrees of freedom, and numerical initialization. Prior text-to-simulation agents have introduced debugging loops, but systems built around proprietary process simulators primarily repair models through external execution feedback."
+        }
+      ]
+    },
+    {
+      "topic_id": 23,
+      "topic_title": "Do AI Agent Teams Earn Their",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.09314",
+          "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement."
+        }
+      ]
+    },
+    {
+      "topic_id": 40,
+      "topic_title": "Playground Platform",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.10165",
+          "title": "Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Building systems that can carry out scientific research is a central goal of AI. While frontier agents are approaching saturation on many benchmarks, scientific workflows often require open access to tools, data, compute, and human collaboration before expensive verification, making measured capability strongly conditional on benchmark constraints."
+        }
+      ]
+    },
+    {
+      "topic_id": 34,
+      "topic_title": "MFlashKV: LLM Model and Storage",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.09588",
+          "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "content": "Authors:Weiqi Xu, Weiwei Chen, Xunhao Lai, Linxuan Li, Jize Guo, Simin Xiong, Yusen Zhang, Jiaqi Zhuang, Jie Zhang, Shengwen Liang, Junbin Ruan, Yanxi Wu, Xiaolong Li, Vito Zhang, Haichao Zhu, Xinjie Zhang, Mengge Liu, Xingyu Huang, Junjie Yan View PDF HTML (experimental) Abstract:Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns."
+        }
+      ]
+    }
+  ]
+}
