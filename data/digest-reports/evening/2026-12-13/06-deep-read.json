@@ -1,0 +1,216 @@
+{
+  "run_date": "2026-12-13",
+  "selected_topic_ids": [
+    63,
+    61,
+    64,
+    62,
+    50,
+    51,
+    58,
+    6,
+    7,
+    15
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 10,
+    "base_members_added": 10,
+    "expanded_added": 10,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 19,
+  "materials_usable": 18,
+  "materials_by_source": {
+    "Simon Willison's Weblog": 1,
+    "Hugging Face Papers": 1,
+    "arXiv cs.AI": 15,
+    "Hugging Face Posts": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 61,
+      "topic_title": "datasette-auth-atproto 0.1 发布",
+      "topic_type": "news",
+      "cross_source_score": 70,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Simon Willison's Weblog",
+          "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "title": "datasette-auth-atproto 0.1",
+          "pub_date": "2026-12-13",
+          "content": "This is a beat by Simon Willison, posted on 12th December 2026. datasette 1,607 openai 488 bluesky 23 Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe。"
+        }
+      ]
+    },
+    {
+      "topic_id": 62,
+      "topic_title": "CellOS Brain Challenge 教学讨论",
+      "topic_type": "news",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/SeaWolf-AI/752869386418386",
+          "title": "🧠 Your student just got one wrong. You have one lesson left. Do you repeat the problem, or move on? That is the whole game in the CellOS Brain Challenge. You are the teacher. Your student is a circuit of 1,024 digital neurons (8 signals × 32 pathways × 4 roles) that learns to choose left or right. You don't submit a model. You submit a way to teach. The obvious rule doesn't hold. We tested \"allow one retry after a mistake\" on the same 256 seeds: • T1 Neuro Lab: +2.114 points on average • T4 Rule Reversal: −0.391 points, yet the retry still helped in 111 of 256 cases Same setting, opposite effect. Deciding which signals deserve another lesson is the real problem. The result that stuck with us: right after every answer was reversed, the trained circuit scored 1 of 24. On 23 of those 24, it chose the direction that had been correct under the old rule. Its memory was working against it. That memory is measurable. On 64 held-out conditions the circuit reached 95.4% after training. Clear the learned connections and it falls to 49.7%. Clear only the fading signal trace and it falls to 50.8%. Behind the challenge, the research runs used a RISC-V processor represented in the weights of our DARWIN model. DARWIN's weights stayed fixed. What learned were connections stored as data in the virtual computer's RAM. Live board at 08:18 KST, Dec 13: • 258 official entries, up from 114 at 22:42 KST on Dec 12 (2.3x overnight) • imja3 holds the only score above 800: 800.260 / 900 • 1Dmeds 798.164 · B2J 794.857 · Songhorii 790.065 Nine tracks, $500 each, plus $500 for the overall winner. $5,000 in total. Open through March 31, 2027 (KST). 📖 Full write-up: 🚀 Play and submit:",
+          "pub_date": "2026-12-13",
+          "content": "🧠 Your student just got one wrong. You have one lesson left. Do you repeat the problem, or move on?That is the whole game in the CellOS Brain Challenge. You are the teacher. Your student is a circuit of 1,024 digital neurons (8 signals × 32 pathways × 4 roles) that learns to choose left or right. You don't submit a model. You submit a way to teach.The obvious rule doesn't hold. We tested \"allow one retry after a mistake\" on the same 256 seeds:• T1 Neuro Lab: +2.114 points on average• T4 Rule Reversal: −0.391 points, yet the retry still helped in 111 of 256 casesSame setting, opposite effect."
+        }
+      ]
+    },
+    {
+      "topic_id": 50,
+      "topic_title": "CodeScaff: From Agent-Written",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.16912",
+          "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Coding agents can write programs for robotic manipulation, but these programs often rely on precise object poses and struggle to recover when a grasp slips or an object moves unexpectedly. We present CodeScaff, a framework that uses agent-written programs as temporary scaffolds for reinforcement learning. A teacher starts from intermediate states of successful program executions. It imitates a program action only when the critic predicts a higher return than for the teacher's own action."
+        }
+      ]
+    },
+    {
+      "topic_id": 51,
+      "topic_title": "Collusion Is a Game",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.16607",
+          "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive, benefits the agents at a third party's expense, and was never intended by the designer; existing evaluations measure outcomes and rarely score the oversight already present."
+        }
+      ]
+    },
+    {
+      "topic_id": 58,
+      "topic_title": "Forensic Localization in LLM",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.09438",
+          "title": "Forensic Localization in LLM Multi-Agent Systems",
+          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:LLM-based multi-agent systems extend single agents with role specialization and inter-agent communication, but they also expand the attack surface: an attacker can compromise an externally writable module of one agent, and the malicious payload may propagate across communication hops before some downstream agent invokes an attacker-chosen tool. Existing defenses against such attacks can often be circumvented by stronger or adaptive attacks, which motivates a complementary forensic capability that traces an incorrect tool invocation back to its root cause."
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "MI-MMSearch: Multi-Image Vision",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.17347",
+          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning."
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_title": "OmniPathBench",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.16976",
+          "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions."
+        }
+      ]
+    },
+    {
+      "topic_id": 15,
+      "topic_title": "CO-GRAFT: Attributing",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2611.31185",
+          "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
+          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Reinforcement learning (RL) improves large language model search agents by up to 32 exact-match (EM) points over their pre-RL initializations, yet overall accuracy gains do not identify which underlying functional capabilities improve or interact during training. We introduce CO-GRAFT, a reward-agnostic interventional attribution framework in which an RL-trained agent and its pre-RL initialization jointly generate a single trajectory under closed-loop execution with live retrieval."
+        }
+      ]
+    }
+  ]
+}
