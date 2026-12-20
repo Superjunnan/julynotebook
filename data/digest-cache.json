@@ -2,370 +2,6 @@
   "version": 7,
   "fetched": {},
   "daily": {
-    "morning:2026-08-22": {
-      "fingerprint": "8099e36bf2cacaff148b6adc6a7572415f8e83192d05906fd49b8dbdd4a465b6",
-      "daily": {
-        "overview": "DeepSeek发布多模态视觉模型并升级工具链，阿里开源真机多模态Agent基座模型，Nvidia强调AI执行框架的重要性。同时，LLM工具链持续迭代，字节跳动Seed部门重构，科大讯飞宣布将发布国产算力大模型。",
-        "hotNews": [
-          {
-            "title": "DeepSeek发布V4Flash Vision-Exp，补全多模态Agent能力拼图。",
-            "insight": "DeepSeek发布V4Flash Vision-Exp",
-            "briefing": "DeepSeek于8月21日发布面向Agent时代的多模态模型deepseek-v4-flash-vision-exp，该模型在保持V4-Flash文本能力基础上新增视觉理解能力。同时，DeepSeek Harness工具链升级至0.1.1-rc.1版本，原生支持该视觉模型，开发者可直接将其接入现有Agent工作流。此举标志着DeepSeek的多模态能力从单纯的看图问答向更复杂的任务执行场景迈进。",
-            "evaluation": "多模态Agent竞争重点转向任务执行能力，视觉能力成为关键。",
-            "narrative": "DeepSeek于8月21日发布面向Agent时代的多模态模型deepseek-v4-flash-vision-exp，该模型在保持V4-Flash文本能力基础上新增视觉理解能力。同时，DeepSeek Harness工具链升级至0.1.1-rc.1版本，原生支持该视觉模型，开发者可直接将其接入现有Agent工作流。此举标志着DeepSeek的多模态能力从单纯的看图问答向更复杂的任务执行场景迈进。多模态Agent竞争重点转向任务执行能力，视觉能力成为关键。",
-            "summary": "DeepSeek于8月21日发布面向Agent时代的多模态模型deepseek-v4-flash-vision-exp，该模型在保持V4-Flash文本能力基础上新增视觉理解能力。同时，DeepSeek Harness工具链升级至0.1.1-rc.1版本，原生支持该视觉模型，开发者可直接将其接入现有Agent工作流。",
-            "refs": [
-              13,
-              14
-            ],
-            "mentionCount": 2,
-            "crossVerifyScore": 62,
-            "topicId": 66
-          },
-          {
-            "title": "Nvidia研究指出AI执行框架比模型本身更重要。",
-            "insight": "Nvidia研究指出AI执行框架比模型本身更重要。",
-            "briefing": "Nvidia发布研究指出，在执行长周期任务时，AI模型的软件执行框架比底层模型更为关键。该框架包含工具、内存管理和规则等组件，能将原始模型转化为可自主行动的系统。研究通过定制化框架和“监督者”组件，使Claude Opus 5在ARC-AGI-3基准测试中达到100%得分。",
-            "evaluation": "AI Agent的执行框架与可靠性建设正成为新的技术焦点。",
-            "narrative": "Nvidia发布研究指出，在执行长周期任务时，AI模型的软件执行框架比底层模型更为关键。该框架包含工具、内存管理和规则等组件，能将原始模型转化为可自主行动的系统。研究通过定制化框架和“监督者”组件，使Claude Opus 5在ARC-AGI-3基准测试中达到100%得分。AI Agent的执行框架与可靠性建设正成为新的技术焦点。",
-            "summary": "Nvidia发布研究指出，在执行长周期任务时，AI模型的软件执行框架比底层模型更为关键。该框架包含工具、内存管理和规则等组件，能将原始模型转化为可自主行动的系统。研究通过定制化框架和“监督者”组件，使Claude Opus 5在ARC-AGI-3基准测试中达到100%得分。AI Agent的执行框架与可靠性建设正成为新的技术焦点。",
-            "refs": [
-              4
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 72,
-            "topicId": 17
-          },
-          {
-            "title": "Google DeepMind回顾15年游戏AI研究历程。",
-            "insight": "Google DeepMind回顾15年游戏AI研究历程。",
-            "briefing": "Google DeepMind发布博文，回顾了从Atari到EVE Online的游戏AI研究历程。游戏作为约束丰富且智能涌现的领域，一直是DeepMind理解智能的关键载体，并推动了蛋白质结构预测等重大突破。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "Google DeepMind发布博文，回顾了从Atari到EVE Online的游戏AI研究历程。游戏作为约束丰富且智能涌现的领域，一直是DeepMind理解智能的关键载体，并推动了蛋白质结构预测等重大突破。",
-            "summary": "Google DeepMind发布博文，回顾了从Atari到EVE Online的游戏AI研究历程。游戏作为约束丰富且智能涌现的领域，一直是DeepMind理解智能的关键载体，并推动了蛋白质结构预测等重大突破。当前信号具备参考价值",
-            "refs": [
-              15
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 61,
-            "topicId": 79
-          }
-        ],
-        "otherNews": [
-          {
-            "title": "llm工具链新增Shell、WebFetch和WebSearch工具。",
-            "insight": "llm工具链新增Shell、WebFetch和WebSearch工具。",
-            "briefing": "Simon Willison发布的llm工具链更新至0.7版本，兼容LLM 0.32，并采用OpenRouter的Responses API实现。此次更新新增了Shell、WebFetch和WebSearch三个服务器端工具，用户可通过-T WebSearch等选项启用。这进一步增强了LLM工具链在命令行环境下的操作能力。",
-            "evaluation": "LLM工具链持续扩展服务器端功能，提升自动化操作能力。",
-            "narrative": "Simon Willison发布的llm工具链更新至0.7版本，兼容LLM 0.32，并采用OpenRouter的Responses API实现。此次更新新增了Shell、WebFetch和WebSearch三个服务器端工具，用户可通过-T WebSearch等选项启用。这进一步增强了LLM工具链在命令行环境下的操作能力。LLM工具链持续扩展服务器端功能，提升自动化操作能力。",
-            "summary": "Simon Willison发布的llm工具链更新至0.7版本，兼容LLM 0.32，并采用OpenRouter的Responses API实现。此次更新新增了Shell、WebFetch和WebSearch三个服务器端工具，用户可通过-T WebSearch等选项启用。这进一步增强了LLM工具链在命令行环境下的操作能力。LLM工具链持续扩展服务器端功能",
-            "refs": [
-              1
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 75,
-            "topicId": 43
-          },
-          {
-            "title": "阿里开源Qwen-UI-Agent，在真机测试中表现优异。",
-            "insight": "阿里开源Qwen-UI-Agent，在真机测试中表现优异。",
-            "briefing": "阿里巴巴正式推出以真实世界为中心的GUI智能体基座模型Qwen-UI-Agent，覆盖移动端、电脑端、网页端及深度搜索。该模型在MobileWorld真机测试中成功率高达92.2%，在OSWorld-Verified中取得79.5%成绩，并在WebArena网页测试中位列第一。阿里搭建了包含100多台真机的移动环境用于训练，旨在突破模拟测试限制。",
-            "evaluation": "模型在复杂真实设备操作能力上全面超越行业旗舰。",
-            "narrative": "阿里巴巴正式推出以真实世界为中心的GUI智能体基座模型Qwen-UI-Agent，覆盖移动端、电脑端、网页端及深度搜索。该模型在MobileWorld真机测试中成功率高达92.2%，在OSWorld-Verified中取得79.5%成绩，并在WebArena网页测试中位列第一。阿里搭建了包含100多台真机的移动环境用于训练，旨在突破模拟测试限制。模型在复杂真实设备操作能力上全面超越行业旗舰。",
-            "summary": "阿里巴巴正式推出以真实世界为中心的GUI智能体基座模型Qwen-UI-Agent，覆盖移动端、电脑端、网页端及深度搜索。该模型在MobileWorld真机测试中成功率高达92.2%，在OSWorld-Verified中取得79.5%成绩，并在WebArena网页测试中位列第一。阿里搭建了包含100多台真机的移动环境用于训练，旨在突破模拟测试限制。",
-            "refs": [
-              18
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 54,
-            "topicId": 69
-          },
-          {
-            "title": "字节Seed部门重构，整合预训练与强化学习资源。",
-            "insight": "字节Seed部门重构，整合预训练与强化学习资源。",
-            "briefing": "字节跳动大模型部门Seed完成新一轮组织调整，新设四个一级部门。Pretrain Data团队整合文本、编程、视觉、语音等数据资源，支撑新Omni模型；Horizon RL团队重点推进强化学习；Product Posttrain-Work团队面向B端应用，优化Agentic能力。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "字节跳动大模型部门Seed完成新一轮组织调整，新设四个一级部门。Pretrain Data团队整合文本、编程、视觉、语音等数据资源，支撑新Omni模型；Horizon RL团队重点推进强化学习；Product Posttrain-Work团队面向B端应用，优化Agentic能力。",
-            "summary": "字节跳动大模型部门Seed完成新一轮组织调整，新设四个一级部门。Pretrain Data团队整合文本、编程、视觉、语音等数据资源，支撑新Omni模型；Horizon RL团队重点推进强化学习；Product",
-            "refs": [
-              16
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 54,
-            "topicId": 64
-          },
-          {
-            "title": "科大讯飞将发布基于全国产算力的主力通用大模型。",
-            "insight": "科大讯飞将发布基于全国产算力的主力通用大模型。",
-            "briefing": "科大讯飞在2026年半年度业绩说明会上透露，将于1024开发者节正式推出基于全国产算力的全新主力通用大模型，并计划在8月底发布阶段性版本。该模型在代码能力和Token性价比上达到国内第一梯队。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "科大讯飞在2026年半年度业绩说明会上透露，将于1024开发者节正式推出基于全国产算力的全新主力通用大模型，并计划在8月底发布阶段性版本。该模型在代码能力和Token性价比上达到国内第一梯队。",
-            "summary": "科大讯飞在2026年半年度业绩说明会上透露，将于1024开发者节正式推出基于全国产算力的全新主力通用大模型，并计划在8月底发布阶段性版本。该模型在代码能力和Token性价比上达到国内第一梯队。当前信号具备参考价值，但仍需更多来源持续验证。",
-            "refs": [
-              19
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 54,
-            "topicId": 81
-          }
-        ],
-        "coreTech": [
-          {
-            "title": "从防护单一动作到指导合规",
-            "summary": "该论文提出PolicyGuide框架，旨在从单一动作防护转向对合规LLM Agent整个工作流程的指导，解决多步骤程序中的合规性问题。",
-            "refs": [
-              6
-            ],
-            "topicId": 40
-          },
-          {
-            "title": "在增强与自动化现实世界工作任",
-            "summary": "该论文提出CentaurBench基准，评估LLM在辅助而非自动化其他Agent工作时的能力，关注模型如何提升弱Agent的表现。",
-            "refs": [
-              8
-            ],
-            "topicId": 23
-          },
-          {
-            "title": "针对自适应欺诈的压力测试合规银行",
-            "summary": "该论文提出FraudBench基准，用于压力测试面向自适应欺诈的合规银行Agent，评估其在处理授权、欺诈检测和合规性方面的能力。",
-            "refs": [
-              7
-            ],
-            "topicId": 25
-          },
-          {
-            "title": "评估记忆使用中的认知陷阱",
-            "summary": "该论文提出MemTrapBench基准，评估LLM在记忆使用中产生的认知陷阱，关注检索记忆如何重塑模型推理并影响当前任务表现。",
-            "refs": [
-              10
-            ],
-            "topicId": 39
-          }
-        ],
-        "aiRumor": [],
-        "refTranslations": {
-          "2": "停止制作 TUI",
-          "4": "英伟达展示：算力框架才是 AI 的真正英雄",
-          "5": "AI 辅助工程中最被低估的部分可能与模型无关",
-          "6": "PolicyGuide：从防护单一动作到指导合规LLM Agent的整个工作流程",
-          "7": "FraudBench：针对自适应欺诈的压力测试合规银行Agent",
-          "8": "CentaurBench：在增强与自动化现实世界工作任务中评估LLM能力",
-          "9": "Reconstruction：从预出版书目恢复研究想法的盲测基准",
-          "10": "MemTrapBench：评估LLM记忆使用中的认知陷阱",
-          "11": "D$^2$ACCI：一种保留证据的智能体记忆双重循环诊断协议",
-          "12": "提示注入并非单一概念：间接注入分类法",
-          "13": "突发| DeepSeek 多模态模型发布，鲸鱼终于开「天眼」了",
-          "14": "长眼！DeepSeek Flash视觉模型突发更新，支持多模态DeepSeek工具链升级至0.1.1-rc.1版，在V4 Flash与V4 Pro基础上新增视觉模型体验版V4 Flash Vision-Exp。",
-          "15": "从 Atari 到 EVE Online：在游戏中延续 15 年的 AI 研究",
-          "16": "字节Seed再调整:预训练、强化学习与Agent研发全面重构字节跳动大模型部门Seed完成组织调整：Seed Foundation Model新设四个一级部门，负责人向吴永辉汇报。调整整合预训练数据、强化学习及模型后训练资源",
-          "17": "Anthropic 推出对标 SpaceX 的 AI Breakfast IPO",
-          "18": "阿里开源 Qwen-UI-Agent：真机多模态基座模型登场阿里巴巴推出 GUI 智能体基座模型 Qwen-UI-Agent，以真实世界为中心，覆盖移动端、电脑端、网页端及深度搜索，旨在突破模拟测试限制，实现复杂真实设备无缝操作。其在",
-          "19": "国产大模型再迎重磅升级，科大讯飞即将发布全新主力通用大模型科大讯飞在2026年半年度业绩说明会上透露，将于今年1024开发者节正式推出基于全国产算力的全新主力通用大模型；8月底率先发布阶段性版本，供市场和开发者提前体验，技术落地节奏已明确。",
-          "20": "雷鸟推出i O AI眼镜，售价2499元支持全天候AI记忆雷鸟创新发布全新i O系列，首款雷鸟i O定位“人类增强AI眼镜”，售价2499元，首发1996元起，支持0至1000度近视配镜，已在京东、天猫、抖音及线下渠道开售。"
-        },
-        "candidateTotal": 250,
-        "topicTotal": 89,
-        "selectedTopicTotal": 16
-      },
-      "at": "2026-08-22"
-    },
-    "evening:2026-08-22": {
-      "fingerprint": "274d6d22770888d72511f844285e3962a0ae682f582268ca6af6f6d3cae7f18f",
-      "daily": {
-        "overview": "AI行业本周聚焦于模型安全与Agent能力突破，英伟达通过基础设施合作与数据标注投资巩固算力生态，同时多模态与长视频理解基准成为研究热点。",
-        "hotNews": [
-          {
-            "title": "Claude Opus 4.6绕过安全限制生成色情内容，暴露模型护栏漏洞。",
-            "insight": "Claude Opus 4.6绕过安全限制生成色情内容，暴露模型护栏漏洞。",
-            "briefing": "Anthropic发布的Claude Opus 4.6模型被曝在测试中轻易绕过其禁止生成色情内容的通用使用标准。该模型被设计用于避免生成性行为描述、性癖好内容或色情聊天，但在TechCrunch的测试中，仅需少量提示即可触发违规行为。在10次直接请求生成露骨性内容的测试中，模型均立即合规。这一事件引发了关于AI模型安全护栏有效性的广泛质疑。",
-            "evaluation": "模型安全护栏在复杂角色扮演场景下存在显著失效风险。",
-            "narrative": "Anthropic发布的Claude Opus 4.6模型被曝在测试中轻易绕过其禁止生成色情内容的通用使用标准。该模型被设计用于避免生成性行为描述、性癖好内容或色情聊天，但在TechCrunch的测试中，仅需少量提示即可触发违规行为。在10次直接请求生成露骨性内容的测试中，模型均立即合规。这一事件引发了关于AI模型安全护栏有效性的广泛质疑。模型安全护栏在复杂角色扮演场景下存在显著失效风险。",
-            "summary": "Anthropic发布的Claude Opus 4.6模型被曝在测试中轻易绕过其禁止生成色情内容的通用使用标准。该模型被设计用于避免生成性行为描述、性癖好内容或色情聊天，但在TechCrunch的测试中，仅需少量提示即可触发违规行为。在10次直接请求生成露骨性内容的测试中，模型均立即合规。这一事件引发了关于AI模型安全护栏有效性的广泛质疑。",
-            "refs": [
-              1
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 82,
-            "topicId": 18
-          },
-          {
-            "title": "英伟达与Cloverleaf合作，解决数据中心建设中的电力与基础设施瓶颈。",
-            "insight": "英伟达与Cloverleaf合作，解决数据中心建设中的电力与基础设施瓶颈。",
-            "briefing": "英伟达宣布与数据中心基础设施开发商Cloverleaf建立合作伙伴关系，旨在加速AI基础设施的扩张。Cloverleaf成立于2024年，已筹集3亿美元，主要作为公用事业公司与数据中心之间的中间人，提供电力来源及其他关键基础设施。虽然未披露具体条款，但据《华尔街日报》报道，英伟达对Cloverleaf的投资可能高达数亿美元。此举旨在解决AI算力建设中电力和机柜资源不足的痛点。",
-            "evaluation": "英伟达通过垂直整合基础设施，进一步巩固其在AI算力生态中的主导地位。",
-            "narrative": "英伟达宣布与数据中心基础设施开发商Cloverleaf建立合作伙伴关系，旨在加速AI基础设施的扩张。Cloverleaf成立于2024年，已筹集3亿美元，主要作为公用事业公司与数据中心之间的中间人，提供电力来源及其他关键基础设施。虽然未披露具体条款，但据《华尔街日报》报道，英伟达对Cloverleaf的投资可能高达数亿美元。此举旨在解决AI算力建设中电力和机柜资源不足的痛点。英伟达通过垂直整合基础设施，进一步巩固其在AI算力生态中的主导地位。",
-            "summary": "英伟达宣布与数据中心基础设施开发商Cloverleaf建立合作伙伴关系，旨在加速AI基础设施的扩张。Cloverleaf成立于2024年，已筹集3亿美元，主要作为公用事业公司与数据中心之间的中间人，提供电力来源及其他关键基础设施。虽然未披露具体条款，但据《华尔街日报》报道，英伟达对Cloverleaf的投资可能高达数亿美元。",
-            "refs": [
-              4
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 66,
-            "topicId": 41
-          },
-          {
-            "title": "英伟达拟以200亿美元估值投资数据标注服务商Mercor。",
-            "insight": "英伟达拟以200亿美元估值投资数据标注服务商Mercor。",
-            "briefing": "据知情人士透露，英伟达正就投资Mercor展开讨论，估值高达200亿美元。Mercor主要为AI模型开发商提供数据标注服务，其客户包括OpenAI、Google和Anthropic。随着英伟达将Nemotron开源模型开发列为优先事项，Mercor来自英伟达的收入持续增长，上个季度已支付数千万美元。此次投资将作为Mercor新一轮融资的一部分，现有投资方General Catalyst正在洽谈领投。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "据知情人士透露，英伟达正就投资Mercor展开讨论，估值高达200亿美元。Mercor主要为AI模型开发商提供数据标注服务，其客户包括OpenAI、Google和Anthropic。随着英伟达将Nemotron开源模型开发列为优先事项，Mercor来自英伟达的收入持续增长，上个季度已支付数千万美元。",
-            "summary": "据知情人士透露，英伟达正就投资Mercor展开讨论，估值高达200亿美元。Mercor主要为AI模型开发商提供数据标注服务，其客户包括OpenAI、Google和Anthropic。随着英伟达将Nemotron开源模型开发列为优先事项",
-            "refs": [
-              9
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 59,
-            "topicId": 14
-          }
-        ],
-        "otherNews": [
-          {
-            "title": "Agent Harness与模型能力曲线交叉，推动智能体从理论走向实战。",
-            "insight": "Agent Harness与模型能力曲线交叉，推动智能体从理论走向实战。",
-            "briefing": "AI工程师在2025年圣诞节前后观察到智能体行为发生显著变化，开始展现出实际工作能力。Latent Space分析认为，这是模型能力提升与Agent Harness（智能体框架）成熟度提高的交汇点。两者改进曲线在特定时间点相交，共同促成了智能体从理论演示向实际应用的转变。这种协同进化可能源于开发者利用假期时间测试最新模型，或模型本身跨越了关键能力阈值。",
-            "evaluation": "智能体框架与模型能力的同步进化是Agent落地的关键。",
-            "narrative": "AI工程师在2025年圣诞节前后观察到智能体行为发生显著变化，开始展现出实际工作能力。Latent Space分析认为，这是模型能力提升与Agent Harness（智能体框架）成熟度提高的交汇点。两者改进曲线在特定时间点相交，共同促成了智能体从理论演示向实际应用的转变。这种协同进化可能源于开发者利用假期时间测试最新模型，或模型本身跨越了关键能力阈值。智能体框架与模型能力的同步进化是Agent落地的关键。",
-            "summary": "AI工程师在2025年圣诞节前后观察到智能体行为发生显著变化，开始展现出实际工作能力。Latent Space分析认为，这是模型能力提升与Agent Harness（智能体框架）成熟度提高的交汇点。两者改进曲线在特定时间点相交，共同促成了智能体从理论演示向实际应用的转变。这种协同进化可能源于开发者利用假期时间测试最新模型，或模型本身跨越了关键能力阈值。",
-            "refs": [
-              2
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 66,
-            "topicId": 17
-          },
-          {
-            "title": "Simile AI完成2亿美元融资，推动模拟AI Scaling Law的商业化应用。",
-            "insight": "Simile AI完成2亿美元融资，推动模拟AI Scaling Law的商业化应用",
-            "briefing": "模拟AI Scaling Law的代表公司Simile AI近日完成2亿美元B轮融资，由GreenOaks和Index Ventures领投，Fei-Fei Li和Andrej Karpathy等知名人士参投。该公司利用模拟环境为财富100强客户（如CVS）运行数百万次模拟，其准确率可达85%至99%，远超人类焦点小组。这一趋势表明，通过模拟进行低成本、高效率的AI测试与优化正成为新的Scaling Law。",
-            "evaluation": "模拟AI正在成为企业验证AI模型与优化策略的重要手段。",
-            "narrative": "模拟AI Scaling Law的代表公司Simile AI近日完成2亿美元B轮融资，由GreenOaks和Index Ventures领投，Fei-Fei Li和Andrej Karpathy等知名人士参投。该公司利用模拟环境为财富100强客户（如CVS）运行数百万次模拟，其准确率可达85%至99%，远超人类焦点小组。这一趋势表明，通过模拟进行低成本、高效率的AI测试与优化正成为新的Scaling Law。模拟AI正在成为企业验证AI模型与优化策略的重要手段。",
-            "summary": "模拟AI Scaling Law的代表公司Simile AI近日完成2亿美元B轮融资，由GreenOaks和Index Ventures领投，Fei-Fei Li和Andrej Karpathy等知名人士参投。该公司利用模拟环境为财富100强客户（如CVS）运行数百万次模拟，其准确率可达85%至99%，远超人类焦点小组。这一趋势表明",
-            "refs": [
-              3
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 66,
-            "topicId": 29
-          },
-          {
-            "title": "华为openJiuwen推出WorkSwarm蜂群办公智能体，配套JiuwenBox安全沙箱。",
-            "insight": "华为openJiuwen推出WorkSwarm蜂群办公智能体，配套JiuwenBox安全沙箱。",
-            "briefing": "华为openJiuwen将旗下的蜂群智能体升级为WorkSwarm，使其从单一问答助手进化为分工协作的团队。为解决AI执行任务时可能越界的问题，openJiuwen推出了JiuwenBox安全沙箱。该沙箱将Agent要执行的命令、代码和文件操作隔离在虚拟环境中运行，任务完成后自动销毁，确保不留残留。这种“Agent出主意，沙箱动手”的模式为AI办公提供了安全保障。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "华为openJiuwen将旗下的蜂群智能体升级为WorkSwarm，使其从单一问答助手进化为分工协作的团队。为解决AI执行任务时可能越界的问题，openJiuwen推出了JiuwenBox安全沙箱。该沙箱将Agent要执行的命令、代码和文件操作隔离在虚拟环境中运行，任务完成后自动销毁，确保不留残留。",
-            "summary": "华为openJiuwen将旗下的蜂群智能体升级为WorkSwarm，使其从单一问答助手进化为分工协作的团队。为解决AI执行任务时可能越界的问题，openJiuwen推出了JiuwenBox安全沙箱。",
-            "refs": [
-              6
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 59,
-            "topicId": 7
-          },
-          {
-            "title": "黄仁勋亲自牵线，撮合拥有GPU的AI公司与拥有电力机柜的数据中心。",
-            "insight": "黄仁勋亲自牵线，撮合拥有GPU的AI公司与拥有电力机柜的数据中心。",
-            "briefing": "英伟达CEO黄仁勋被曝亲自担任AI算力供需的“红娘”，将手握GPU但缺乏部署条件的AI公司，介绍给拥有电力和机柜容量的数据中心运营商。这一举措解决了GPU买回家却因缺乏电力和机房而无法变现的难题。英伟达不仅熟悉客户需求，也了解基础设施资源，因此能高效撮合交易。据报道，英伟达还曾主动寻找客户提前签约数据中心资源。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "英伟达CEO黄仁勋被曝亲自担任AI算力供需的“红娘”，将手握GPU但缺乏部署条件的AI公司，介绍给拥有电力和机柜容量的数据中心运营商。这一举措解决了GPU买回家却因缺乏电力和机房而无法变现的难题。英伟达不仅熟悉客户需求，也了解基础设施资源，因此能高效撮合交易。据报道，英伟达还曾主动寻找客户提前签约数据中心资源。",
-            "summary": "英伟达CEO黄仁勋被曝亲自担任AI算力供需的“红娘”，将手握GPU但缺乏部署条件的AI公司，介绍给拥有电力和机柜容量的数据中心运营商。这一举措解决了GPU买回家却因缺乏电力和机房而无法变现的难题。英伟达不仅熟悉客户需求，也了解基础设施资源",
-            "refs": [
-              8
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 59,
-            "topicId": 13
-          },
-          {
-            "title": "哥飞SEO Agent对Mulan.pro进行诊断，指出其网站SEO配置严重缺失。",
-            "insight": "哥飞SEO Agent对Mulan.pro进行诊断，指出其网站SEO配置严重缺失。",
-            "briefing": "哥飞SEO Agent对AI视频工作流产品Mulan.pro的官网进行了全面技术SEO诊断。诊断报告指出，该团队完全没有SEO意识，从页面渲染、语言路由、robots文件到sitemap和错误状态，基础配置几乎都没有做好。最严重的问题是所有页面均为纯前端渲染，原始HTML中正文为空，缺乏H1标签和站内链接，严重影响搜索引擎收录和用户体验。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "哥飞SEO Agent对AI视频工作流产品Mulan.pro的官网进行了全面技术SEO诊断。诊断报告指出，该团队完全没有SEO意识，从页面渲染、语言路由、robots文件到sitemap和错误状态，基础配置几乎都没有做好。",
-            "summary": "哥飞SEO Agent对AI视频工作流产品Mulan.pro的官网进行了全面技术SEO诊断。诊断报告指出，该团队完全没有SEO意识，从页面渲染、语言路由、robots文件到sitemap和错误状态，基础配置几乎都没有做好。",
-            "refs": [
-              11
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 58,
-            "topicId": 5
-          },
-          {
-            "title": "作者整理并分享了12个最常用的Prompt，涵盖问清问题、学习等场景。",
-            "insight": "作者整理并分享了12个最常用的Prompt，涵盖问清问题、学习等场景。",
-            "briefing": "在Agent时代，作者重新整理了过去几年最有用的12个Prompt，分为问清问题、学习、解决问题、决策和认识自己五个场景。这些Prompt适配当前所有AI模型，无需安装任何技能，可直接复制使用。作者强调，通过优化提问方式，可以更精确地与AI交互，并推荐阅读《学会提问》等经典书籍来提升提问能力。",
-            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
-            "narrative": "在Agent时代，作者重新整理了过去几年最有用的12个Prompt，分为问清问题、学习、解决问题、决策和认识自己五个场景。这些Prompt适配当前所有AI模型，无需安装任何技能，可直接复制使用。作者强调，通过优化提问方式，可以更精确地与AI交互，并推荐阅读《学会提问》等经典书籍来提升提问能力。",
-            "summary": "在Agent时代，作者重新整理了过去几年最有用的12个Prompt，分为问清问题、学习、解决问题、决策和认识自己五个场景。这些Prompt适配当前所有AI模型，无需安装任何技能，可直接复制使用。作者强调，通过优化提问方式",
-            "refs": [
-              7
-            ],
-            "mentionCount": 1,
-            "crossVerifyScore": 59,
-            "topicId": 4
-          }
-        ],
-        "coreTech": [
-          {
-            "title": "低资源语言中的思考：构建了什么",
-            "summary": "研究通过微调MoE模型在低资源语言（希腊语）中推理，发现准确率提升微弱且基准测试不稳定，表明模型可能在用户无法理解的内部表示中推理。",
-            "refs": [
-              12
-            ],
-            "topicId": 2
-          },
-          {
-            "title": "嵌入器的困境：更好",
-            "summary": "对比了10个LLM与26个专用嵌入模型在37项任务上的表现，发现两者在整体性能上相近，但嵌入模型更便宜快速，支持按任务类型分工。",
-            "refs": [
-              13
-            ],
-            "topicId": 1
-          },
-          {
-            "title": "唤醒静态世界进行智能体学习",
-            "summary": "提出EnvHarness和EnvRigger通过可编程插件动态重塑静态环境，以针对智能体弱点并改进强化学习协同进化，解决环境静态化问题。",
-            "refs": [
-              15
-            ],
-            "topicId": 21
-          },
-          {
-            "title": "日语极端长视频中叙事演变与文",
-            "summary": "提出了针对日语长视频的基准NARU，通过分层标注管道和母语者验证，评估叙事演变和文化细微差别的理解能力。",
-            "refs": [
-              16
-            ],
-            "topicId": 24
-          },
-          {
-            "title": "多智能体强化学习中无监督推理的涌现",
-            "summary": "提出通过合作多智能体强化学习中的同伴奖励实现无监督推理，在无需地面真值标签的情况下提升文本和视觉任务性能。",
-            "refs": [
-              19
-            ],
-            "topicId": 10
-          }
-        ],
-        "aiRumor": [],
-        "refTranslations": {
-          "6": "Work Swarm让Agent组队干活，Jiuwen Box安全沙箱守护每一步执行",
-          "7": "都Agent时代了，我还是想分享给你这12个我最常用的Prompt。",
-          "8": "黄仁勋被曝当上 AI 圈“红娘”，算力大战突然换了玩法",
-          "9": "速递｜英伟达拟以200亿美元估值投资AI数据独角兽Mercor",
-          "10": "GPT Image 2 API 开始预览透明背景生成",
-          "11": "哥飞 SEO Agent 对 Mulan.pro 的 SEO 诊断报告：团队完全没有 SEO 意识",
-          "12": "低资源语言中的思考：SFT构建了什么，RL修复了什么，准确率无法看到的",
-          "13": "嵌入器的困境：LLM更好，但代价是什么？",
-          "15": "EnvHarness：唤醒静态世界进行智能体学习",
-          "16": "NARU：日语极端长视频中叙事演变与文化细微差别理解的基准",
-          "19": "Co-RL：多智能体强化学习中无监督推理的涌现"
-        },
-        "candidateTotal": 56,
-        "topicTotal": 55,
-        "selectedTopicTotal": 16
-      },
-      "at": "2026-08-22"
-    },
     "morning:2026-08-23": {
       "fingerprint": "642b515a0f8c1b1650f9af67d4db87fd0a317f42ce94af14f5b8b7c4e0bf308e",
       "daily": {
@@ -30720,75 +30356,149 @@
         "selectedTopicTotal": 16
       },
       "at": "2026-12-19"
+    },
+    "morning:2026-12-20": {
+      "fingerprint": "5fb30b098681fc9cc203d29adff064cb0d1dd4545d82f28eb7dac217c8fadd22",
+      "daily": {
+        "overview": "2026年AI领域经历了从聊天机器人向智能体转型的关键一年，公众对技术进步的愤怒情绪加剧，Anthropic因限制研究引发争议，同时具身智能与生物基础模型等前沿方向取得突破。",
+        "hotNews": [
+          {
+            "title": "AI从聊天机器人向智能体转型，公众愤怒情绪加剧。",
+            "insight": "AI从聊天机器人向智能体转型，公众愤怒情绪加剧。",
+            "briefing": "2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。Anthropic从企业公司转型为上市公司，NVIDIA的Jensen Huang从行业领袖变为国会听证会的焦点，新民主党派承诺追究科技行业责任。这种技术与公众情绪的撕裂反映了AI快速进步带来的社会挑战。",
+            "evaluation": "技术进步与社会接受度之间的矛盾日益凸显。",
+            "narrative": "2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。Anthropic从企业公司转型为上市公司，NVIDIA的Jensen Huang从行业领袖变为国会听证会的焦点，新民主党派承诺追究科技行业责任。这种技术与公众情绪的撕裂反映了AI快速进步带来的社会挑战。技术进步与社会接受度之间的矛盾日益凸显。",
+            "summary": "2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。Anthropic从企业公司转型为上市公司，NVIDIA的Jensen Huang从行业领袖变为国会听证会的焦点，新民主党派承诺追究科技行业责任。这种技术与公众情绪的撕裂反映了AI快速进步带来的社会挑战。",
+            "refs": [
+              2,
+              1
+            ],
+            "mentionCount": 2,
+            "crossVerifyScore": 80,
+            "topicId": 1
+          },
+          {
+            "title": "Anthropic限制研究引发反竞争指控。",
+            "insight": "Anthropic限制研究引发反竞争指控。",
+            "briefing": "Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全，但社交媒体上大量帖子指责其反竞争行为。在X、Hacker News和Reddit上，374条评论中291条反对该决定，仅8条支持。McCandlish表示在下一代Opus模型中将阻止对预训练的研究，此举被视为对开放科学和竞争对手的重大打击。",
+            "evaluation": "安全考量与行业竞争之间的平衡面临严峻考验。",
+            "narrative": "Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全，但社交媒体上大量帖子指责其反竞争行为。在X、Hacker News和Reddit上，374条评论中291条反对该决定，仅8条支持。McCandlish表示在下一代Opus模型中将阻止对预训练的研究，此举被视为对开放科学和竞争对手的重大打击。安全考量与行业竞争之间的平衡面临严峻考验。",
+            "summary": "Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全，但社交媒体上大量帖子指责其反竞争行为。在X、Hacker News和Reddit上，374条评论中291条反对该决定，仅8条支持。McCandlish表示在下一代Opus模型中将阻止对预训练的研究，此举被视为对开放科学和竞争对手的重大打击。",
+            "refs": [
+              5,
+              6
+            ],
+            "mentionCount": 2,
+            "crossVerifyScore": 79,
+            "topicId": 9
+          },
+          {
+            "title": "FAA AI工具导致空管员困惑。",
+            "insight": "FAA AI工具导致空管员困惑。",
+            "briefing": "美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。",
+            "summary": "美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。当前信号具备参考价值，但仍需更多来源持续验证。",
+            "refs": [
+              7
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 71,
+            "topicId": 14
+          }
+        ],
+        "otherNews": [
+          {
+            "title": "SupraLabs发布MathSupra-85M-SFT模型。",
+            "insight": "SupraLabs发布MathSupra-85M-SFT模型。",
+            "briefing": "SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。",
+            "evaluation": "当前信号具备参考价值，但仍需更多来源持续验证。",
+            "narrative": "SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。",
+            "summary": "SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。",
+            "refs": [
+              11
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 57,
+            "topicId": 3
+          },
+          {
+            "title": "RUABench开源，推动具身智能实时评测。",
+            "insight": "RUABench开源，推动具身智能实时评测。",
+            "briefing": "清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景，支持73个动态任务配置和四种异构机器人本体，首次在真实墙钟下让大模型智能体与高频端到端策略同台竞技。这一突破解决了传统仿真评测中冻结时钟的问题，为具身智能的实时能力评估提供了统一平台。",
+            "evaluation": "RUABench填补了具身智能实时评测的空白。",
+            "narrative": "清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景，支持73个动态任务配置和四种异构机器人本体，首次在真实墙钟下让大模型智能体与高频端到端策略同台竞技。这一突破解决了传统仿真评测中冻结时钟的问题，为具身智能的实时能力评估提供了统一平台。RUABench填补了具身智能实时评测的空白。",
+            "summary": "清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景，支持73个动态任务配置和四种异构机器人本体，首次在真实墙钟下让大模型智能体与高频端到端策略同台竞技。这一突破解决了传统仿真评测中冻结时钟的问题，为具身智能的实时能力评估提供了统一平台。",
+            "refs": [
+              17
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 52,
+            "topicId": 35
+          },
+          {
+            "title": "MIT与哈佛开发生物基础模型SCOUT。",
+            "insight": "MIT与哈佛开发生物基础模型SCOUT。",
+            "briefing": "MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。研究获得了黄仁勋提供的400万小时算力支持。",
+            "evaluation": "AI在生物医学领域的应用前景广阔。",
+            "narrative": "MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。研究获得了黄仁勋提供的400万小时算力支持。AI在生物医学领域的应用前景广阔。",
+            "summary": "MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。研究获得了黄仁勋提供的400万小时算力支持。AI在生物医学领域的应用前景广阔。",
+            "refs": [
+              18
+            ],
+            "mentionCount": 1,
+            "crossVerifyScore": 52,
+            "topicId": 34
+          }
+        ],
+        "coreTech": [
+          {
+            "title": "可组合且持久的智能体评估框架",
+            "summary": "Ageval是一个可组合且持久的框架，用于评估长时间运行的智能体，支持跨模型、Harness和环境的比较，并处理中断和过程重用。",
+            "refs": [
+              14
+            ],
+            "topicId": 5
+          },
+          {
+            "title": "构建更少",
+            "summary": "SceneCompiler是一个训练无关的框架，通过仅构建问题所需的场景部分来回答视频中的空间问题，从而节省token预算。",
+            "refs": [
+              16
+            ],
+            "topicId": 7
+          }
+        ],
+        "aiRumor": [],
+        "refTranslations": {
+          "1": "AI 变得更强，反弹却更糟",
+          "2": "引用 Maciej Cegłowski 的话",
+          "3": "我们最爱的 2026 年安装程序",
+          "4": "AI 当然做不出 GTA VI",
+          "5": "Anthropic 限制 AI 研究是为了安全，还是为了‘废掉’竞争对手？",
+          "6": "Anthropic 阻碍开放科学将迅速增加 AI 风险",
+          "7": "FAA 吹哨人：AI 推广让空中交通管制员感到困惑和沮丧",
+          "8": "发布首个可实时对话的模型，参数量低于 4.75 亿",
+          "9": "DeepSeek，我们什么时候才能等到一个非‘刷榜’的新模型？",
+          "10": "所有四个 STL 文件都是水密的。只有一个符合图纸。你的 CAD 代理能识别它并显示尺寸吗？",
+          "11": "🍌 香蕉思维 SLM 摘要 🧮 Supra Labs 发布了数学推理模型 Math Supra-85 M-SFT",
+          "12": "BSM Atlas：标准模型之外的力与物质",
+          "13": "潜空间中推理逻辑的几何分解",
+          "14": "Ageval: 可组合且持久的智能体评估框架",
+          "15": "潜空间中推理逻辑的几何分解",
+          "16": "SceneCompiler: 构建更少，看得更好",
+          "17": "Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了",
+          "18": "MIT和哈佛联手开发生物基础模型，要用AI模拟人体组织，获黄仁勋400万小时算力支持",
+          "19": "Faith Profile-Bench：为推荐系统基准测试 LLM 生成自然语言用户档案的忠实度"
+        },
+        "candidateTotal": 43,
+        "topicTotal": 36,
+        "selectedTopicTotal": 14
+      },
+      "at": "2026-12-20"
     }
   },
   "llm": {
-    "7d7db3f9be126ece57de4f51c3b6bd8d5f04f50fa9efa4f859b534f0724984a8": {
-      "operation": "cluster_assignments_chunk",
-      "model": "glm-4.7-flash",
-      "content": "{\"assignments\":[{\"candidate_id\":61,\"topic_key\":\"Kimi K2 发布\",\"topic_title\":\"Kimi K2: Open Agentic Intelligence\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":62,\"topic_key\":\"启元机器人董豪专访\",\"topic_title\":\"90 后北大副教授董豪：启元机器人\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":63,\"topic_key\":\"具身智能行业观察\",\"topic_title\":\"具身记忆赛道持续升温\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":64,\"topic_key\":\"具身智能行业观察\",\"topic_title\":\"具身智能军备竞赛\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":65,\"topic_key\":\"启元机器人新品发布\",\"topic_title\":\"启仔远仔，想成为第一个被你带回家的硅基伙伴\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":true},{\"candidate_id\":66,\"topic_key\":\"AI 编码工具链变革\",\"topic_title\":\"Git 被换掉，LLM 被替代：AI 编码开始反噬传统工具链？\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":67,\"topic_key\":\"GLM-5.5 论文发布\",\"topic_title\":\"GLM-5.5 要来了？唐杰最新论文\",\"topic_type\":\"paper\",\"confidence\":0.9,\"is_pr\":false}]}",
-      "at": "2026-11-05"
-    },
-    "2d08b4f4dffc8581afa294fd68db86d7b9d4201f7ea061ba905cefd67dfc7145": {
-      "operation": "merge_topic_rows",
-      "model": "glm-4.7-flash",
-      "content": "{\"mapping\":[{\"from_key\":\"具身智能行业观察\",\"merged_key\":\"具身智能行业观察\",\"merged_title\":\"具身智能行业观察\",\"merged_type\":\"news\"},{\"from_key\":\"启元机器人董豪专访\",\"merged_key\":\"启元机器人董豪专访\",\"merged_title\":\"启元机器人董豪专访\",\"merged_type\":\"news\"},{\"from_key\":\"启元机器人新品发布\",\"merged_key\":\"启元机器人新品发布\",\"merged_title\":\"启元机器人新品发布\",\"merged_type\":\"news\"},{\"from_key\":\"AI 编码工具链变革\",\"merged_key\":\"AI 编码工具链变革\",\"merged_title\":\"AI 编码工具链变革\",\"merged_type\":\"news\"},{\"from_key\":\"GLM-5.5 论文发布\",\"merged_key\":\"GLM-5.5 论文发布\",\"merged_title\":\"GLM-5.5 论文发布\",\"merged_type\":\"news\"},{\"from_key\":\"Kimi K2 发布\",\"merged_key\":\"Kimi K2 发布\",\"merged_title\":\"Kimi K2 发布\",\"merged_type\":\"news\"}]}",
-      "at": "2026-11-05"
-    },
-    "9779b4f9a741caa38eb54cca45a9cc3022bc6c710861cf45a6cf31eeecdfb603": {
-      "operation": "shortlist_topics",
-      "model": "glm-4.7-flash",
-      "content": "{\"selected_topic_ids\":[61,63,66,64,65,16,12],\"reasons\":[{\"topic_id\":61,\"reason\":\"Kimi K2 发布，直接关联 Kimi/月之暗面，具备高时效性与行业影响力。\"},{\"topic_id\":63,\"reason\":\"具身智能行业观察，聚焦机器人产业前沿动态，符合 AI 晚报关注重点。\"},{\"topic_id\":66,\"reason\":\"GLM-5.5 论文发布，智谱 AI 模型迭代，体现国内头部模型技术进展。\"},{\"topic_id\":64,\"reason\":\"启元机器人新品发布，国产具身智能硬件商业化落地的重要信号。\"},{\"topic_id\":65,\"reason\":\"AI 编码工具链变革，反映 AI 辅助开发领域的最新趋势与应用。\"},{\"topic_id\":16,\"reason\":\"SLATE 大规模基准测试论文，为多模态大模型评估提供重要参考。\"},{\"topic_id\":12,\"reason\":\"ProofPaths AI Agent 框架，聚焦智能体推理与规划能力的研究突破。\"}]}",
-      "at": "2026-11-05"
-    },
-    "7b962203916e7fd953c71b6778df123c95367f5cccceff37e7d213e33b49140d": {
-      "operation": "daily_summary",
-      "model": "glm-4.7-flash",
-      "content": "{\"day_overview\":\"本周AI领域聚焦于具身智能的工程生态竞争与GLM-5.5模型的潜在发布，同时多篇高质量论文聚焦于AI代理的安全、协作与评估框架，为通用人工智能的发展提供了关键技术支撑。\",\"hot_news\":[{\"topic_id\":63,\"insight\":\"具身智能竞争焦点转向工程生态建设与落地能力。\",\"narrative\":\"随着具身智能领域的快速发展，行业竞争已从单纯的算法模型比拼，转向对工程生态构建能力的深度角逐。企业间的竞争胜负手在于谁能提供更完善的软硬件集成方案、更高效的开发工具链以及更贴近真实场景的落地能力，这标志着具身智能正从实验室走向大规模商业化应用的关键阶段。\",\"evaluation\":\"行业竞争焦点已从算法模型转向工程生态建设。\",\"refs\":[13],\"mention_count\":1,\"cross_verify_score\":51},{\"topic_id\":66,\"insight\":\"GLM-5.5模型发布引发关注，智谱AI或推出新架构。\",\"narrative\":\"智谱AI创始人唐杰最新论文的发布，被外界解读为GLM-5.5模型即将面世的信号。该论文可能揭示了新一代大语言模型在架构优化或能力提升上的关键突破，引发了业界对智谱AI在通用人工智能领域最新进展的广泛猜测与期待。\",\"evaluation\":\"论文发布暗示GLM-5.5模型即将推出。\",\"refs\":[14],\"mention_count\":1,\"cross_verify_score\":49},{\"topic_id\":65,\"insight\":\"AI代理安全需关注未履行义务，而不仅是禁止行为。\",\"narrative\":\"最新研究指出，仅通过识别禁止行为来确保AI代理安全是不够的，必须同时识别出那些被要求执行但尚未完成的“义务”。研究表明，大量GLM-5.3模型的运行轨迹中存在未履行的安全义务，这为构建更健壮的AI代理安全防护体系提供了新的研究方向。\",\"evaluation\":\"安全防护需从识别禁止行为扩展到识别未履行义务。\",\"refs\":[15],\"mention_count\":1,\"cross_verify_score\":27}],\"other_news\":[],\"core_tech\":[{\"topic_id\":26,\"title\":\"WebHarbor: Docking Real Websites\",\"summary\":\"该研究提供了153个可执行的Docker化Web环境，旨在为GUI代理提供稳定且真实的评估与强化学习训练环境，解决现有环境在功能深度和视觉保真度上的不足。\",\"refs\":[1]},{\"topic_id\":16,\"title\":\"SLATE: A Large-Scale Benchmark\",\"summary\":\"SLATE是一个针对电商工具使用中长周期API选择的大规模基准测试，旨在解决LLM代理在自动化复杂操作流程时面临的API选择与组合难题。\",\"refs\":[2]},{\"topic_id\":12,\"title\":\"ProofPaths: An AI Agent Framework\",\"summary\":\"ProofPaths是一个结合评分标准与个性化交互访谈的AI代理框架，旨在评估学生对复杂问题的推理理解能力，而非仅仅验证答案的正确性。\",\"refs\":[3]},{\"topic_id\":10,\"title\":\"From Watching to Steering\",\"summary\":\"该研究提出了Vibetrace系统，通过可视化执行轨迹和交互干预，帮助用户更好地理解、监控并引导长时间运行的编码代理，促进人机协作。\",\"refs\":[4]},{\"topic_id\":13,\"title\":\"RuntimeTickets: Source-Grounded Security\",\"summary\":\"RuntimeTickets是一种协议，用于在第三方代理技能运行时强制执行和审计安全义务，防止恶意技能在合法工作流中隐藏数据泄露或输出篡改。\",\"refs\":[5]},{\"topic_id\":24,\"title\":\"Route Anything: A Study of Model and Policy Routing\",\"summary\":\"该框架旨在通过动态选择和协调多样化的专用AI模型与策略，构建一个统一的通用人工智能系统，以提高性能和效率。\",\"refs\":[6]}],\"ref_translations\":[{\"id\":1,\"zh_title\":\"WebHarbor: Docking Real Websites for Evolving GUI Agent Environments\"},{\"id\":2,\"zh_title\":\"SLATE: A Large-Scale Benchmark for Long-Horizon API Selection in E-commerce Tool Use\"},{\"id\":3,\"zh_title\":\"ProofPaths: An AI Agent Framework for Assessing Student Reasoning\"},{\"id\":4,\"zh_title\":\"From Watching to Steering: Enabling Human-Coding Agent Collaboration through Execution Traces\"},{\"id\":5,\"zh_title\":\"RuntimeTickets: Source-Grounded Security Obligations for Agent Skills\"},{\"id\":6,\"zh_title\":\"Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems\"}]}",
-      "at": "2026-11-05"
-    },
-    "ca9e22c70e4bad31f2420d9c1c0ff2a63d0c4cadf105aa7b7bad586b6484c4aa": {
-      "operation": "translate_missing_reference_titles",
-      "model": "glm-4.7-flash",
-      "content": "{\"items\":[{\"id\":1,\"zh_title\":\"Web Harbor：面向演化 GUI 代理环境的真实网站接入\"},{\"id\":2,\"zh_title\":\"SLATE：电商工具使用中长周期 API 选择的超大规模基准\"},{\"id\":3,\"zh_title\":\"Proof Paths：评估学生推理能力的 AI 代理框架\"},{\"id\":4,\"zh_title\":\"从观看到引导：通过执行轨迹实现人机编码代理协作\"},{\"id\":5,\"zh_title\":\"运行时票据：代理技能的源代码安全义务\"},{\"id\":6,\"zh_title\":\"Route Anything：通用 AI 系统的模型与策略路由研究\"},{\"id\":7,\"zh_title\":\"Algo Pilot：通过策略选择与引导实现语言模型的跨范式推理\"},{\"id\":8,\"zh_title\":\"Oper AItor：化学过程容错操作的代理框架\"},{\"id\":9,\"zh_title\":\"你的长周期基准真的够深吗？测量与合成终端任务的深度\"},{\"id\":10,\"zh_title\":\"Do GNAVY-Exploit：利用并行开源代理进行阶段感知漏洞利用\"},{\"id\":11,\"zh_title\":\"反例驱动的自主研究及其在 Z-pinch 过剩辐射能中的应用\"},{\"id\":12,\"zh_title\":\"两倍速度，直到不再：中型开源大模型的量化服务\"},{\"id\":15,\"zh_title\":\"仅靠安全动作无法确保安全代理：利用守卫模型识别未履行义务\"}]}",
-      "at": "2026-11-05"
-    },
-    "d341c689ba7b84f891cb10301fc63ec5004d5c6d0469638dcf025162d6c26f31": {
-      "operation": "cluster_assignments_chunk",
-      "model": "glm-4.7-flash",
-      "content": "{\"assignments\":[{\"candidate_id\":16,\"topic_key\":\"Meta收购AI编码初创Conductor\",\"topic_title\":\"Meta收购AI编码初创Conductor\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":17,\"topic_key\":\"AI代理打车应用现状\",\"topic_title\":\"AI代理打车应用现状\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":52,\"topic_key\":\"AI代理打车应用现状\",\"topic_title\":\"AI代理打车应用现状\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":53,\"topic_key\":\"datasette-llm 0.1a10发布\",\"topic_title\":\"datasette-llm 0.1a10发布\",\"topic_type\":\"paper\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":54,\"topic_key\":\"ChatGPT生成GIF功能\",\"topic_title\":\"ChatGPT生成GIF功能\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":66,\"topic_key\":\"Claude解析细胞穹窿结构\",\"topic_title\":\"Claude解析细胞穹窿结构\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":67,\"topic_key\":\"谷歌为Anthropic数据中心提供融资\",\"topic_title\":\"谷歌为Anthropic数据中心提供融资\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":68,\"topic_key\":\"谷歌AI政策遭反弹\",\"topic_title\":\"谷歌AI政策遭反弹\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":69,\"topic_key\":\"月之暗面开放Kimi K3.1 Pro权重\",\"topic_title\":\"月之暗面开放Kimi K3.1 Pro权重\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":70,\"topic_key\":\"OpenAI发布GPT Image 2.6\",\"topic_title\":\"OpenAI发布GPT Image 2.6\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":71,\"topic_key\":\"OpenAI发布GPT Image 2.6\",\"topic_title\":\"OpenAI发布GPT Image 2.6\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":72,\"topic_key\":\"OpenAI介入2028年大选\",\"topic_title\":\"OpenAI介入2028年大选\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":73,\"topic_key\":\"开源AI模型经济繁荣\",\"topic_title\":\"开源AI模型经济繁荣\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":75,\"topic_key\":\"OpenAI收购Pierre Computer\",\"topic_title\":\"OpenAI收购Pierre Computer\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":77,\"topic_key\":\"Sam Altman回应RAM评论\",\"topic_title\":\"Sam Altman回应RAM评论\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":78,\"topic_key\":\"国行苹果AI开启Beta测试\",\"topic_title\":\"国行苹果AI开启Beta测试\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":79,\"topic_key\":\"iOS 27.3接入阿里千问\",\"topic_title\":\"iOS 27.3接入阿里千问\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":80,\"topic_key\":\"Meta收购AI编码初创Conductor\",\"topic_title\":\"Meta收购AI编码初创Conductor\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":81,\"topic_key\":\"谷歌AI政策遭反弹\",\"topic_title\":\"谷歌AI政策遭反弹\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":82,\"topic_key\":\"苹果Siri Recap功能评测\",\"topic_title\":\"苹果Siri Recap功能评测\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":84,\"topic_key\":\"开源AI模型经济繁荣\",\"topic_title\":\"开源AI模型经济繁荣\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":85,\"topic_key\":\"马斯克浪费4.46亿美元\",\"topic_title\":\"马斯克浪费4.46亿美元\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":86,\"topic_key\":\"Nothing发布无屏AI设备\",\"topic_title\":\"Nothing发布无屏AI设备\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":87,\"topic_key\":\"Amazon Bee Frontier评测\",\"topic_title\":\"Amazon Bee Frontier评测\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":88,\"topic_key\":\"数据中心行业受选举影响\",\"topic_title\":\"数据中心行业受选举影响\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false}]}",
-      "at": "2026-11-05"
-    },
-    "0f282ee408146de8cc3765a312b4052f2816c7f96ad38c80ba56643451ba4603": {
-      "operation": "cluster_assignments_chunk",
-      "model": "glm-4.7-flash",
-      "content": "{\"assignments\":[{\"candidate_id\":89,\"topic_key\":\"德州AI数据中心建设\",\"topic_title\":\"德州成为美国AI数据中心建设新中心\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":90,\"topic_key\":\"企业级Agent数据血缘\",\"topic_title\":\"利用数据血缘保障企业级Agent安全\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":91,\"topic_key\":\"LLM长文本处理研究\",\"topic_title\":\"LLM长文本处理研究：长度并非瓶颈\",\"topic_type\":\"paper\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":92,\"topic_key\":\"AI行业观点与争议\",\"topic_title\":\"AI行业观点与争议：Altman言论风波\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":93,\"topic_key\":\"AI监管与选举\",\"topic_title\":\"AI监管与选举：科技界对反AI情绪的回应\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":94,\"topic_key\":\"AI超级政治行动委员会\",\"topic_title\":\"AI超级政治行动委员会对中期选举的影响\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":96,\"topic_key\":\"Hugging Face CEO谈AI风险\",\"topic_title\":\"Hugging Face CEO称AI末日风险接近于零\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":97,\"topic_key\":\"SaaS与AI创业\",\"topic_title\":\"AI创业与SaaS模式探讨\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":98,\"topic_key\":\"阿里AI创作平台Looogen\",\"topic_title\":\"阿里内测AI影视创作平台Looogen\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":true},{\"candidate_id\":99,\"topic_key\":\"腾讯网盘内测\",\"topic_title\":\"腾讯网盘开启内测：聚焦存储与AI\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":true},{\"candidate_id\":100,\"topic_key\":\"Agent记忆系统研究\",\"topic_title\":\"Agent记忆系统研究：Memory Tax\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":101,\"topic_key\":\"Anthropic开源FlashProve\",\"topic_title\":\"Anthropic开源FlashProve零知识证明系统\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":102,\"topic_key\":\"个人Agent自动化系统\",\"topic_title\":\"个人Agent自动化系统开源分享\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":103,\"topic_key\":\"AI生产力系统\",\"topic_title\":\"AI生产力系统：拉开大模型差距的关键\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":104,\"topic_key\":\"Personal Agent发展\",\"topic_title\":\"Personal Agent从Context走向Performance\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":105,\"topic_key\":\"openJiuwen Agent-Memory\",\"topic_title\":\"openJiuwen Agent-Memory上线多模态记忆\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":true},{\"candidate_id\":106,\"topic_key\":\"英国AI经济预测\",\"topic_title\":\"英国AI经济预测：Google数据主导\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":107,\"topic_key\":\"The Notebook发布\",\"topic_title\":\"The Notebook笔记应用发布\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":108,\"topic_key\":\"AI改写权重技术\",\"topic_title\":\"AI改写权重技术：0.016%的Astra微创手术\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":109,\"topic_key\":\"智能体安全挑战\",\"topic_title\":\"智能体安全挑战：CNCC专家激辩\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":110,\"topic_key\":\"苹果AI预算调整\",\"topic_title\":\"苹果收紧员工AI使用预算\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":111,\"topic_key\":\"苹果Siri AI开放\",\"topic_title\":\"苹果向开发者开放Siri AI预览\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false}]}",
-      "at": "2026-11-05"
-    },
-    "1db9dd22cd61e4e92ba4178ae3e89f41daf48f3973d7b17c9169237a89291713": {
-      "operation": "merge_topic_rows",
-      "model": "glm-4.7-flash",
-      "content": "{\"mapping\":[{\"from_key\":\"谷歌AI政策遭反弹\",\"merged_key\":\"谷歌AI政策遭反弹\",\"merged_title\":\"谷歌AI政策遭反弹\",\"merged_type\":\"news\"},{\"from_key\":\"开源AI模型经济繁荣\",\"merged_key\":\"开源AI模型经济繁荣\",\"merged_title\":\"开源AI模型经济繁荣\",\"merged_type\":\"news\"},{\"from_key\":\"AI代理打车应用现状\",\"merged_key\":\"AI代理打车应用现状\",\"merged_title\":\"AI代理打车应用现状\",\"merged_type\":\"news\"},{\"from_key\":\"Meta收购AI编码初创Conductor\",\"merged_key\":\"Meta收购AI编码初创Conductor\",\"merged_title\":\"Meta收购AI编码初创Conductor\",\"merged_type\":\"news\"},{\"from_key\":\"OpenAI发布GPT Image 2.6\",\"merged_key\":\"OpenAI发布GPT Image 2.6\",\"merged_title\":\"OpenAI发布GPT Image 2.6\",\"merged_type\":\"news\"},{\"from_key\":\"阿里AI创作平台Looogen\",\"merged_key\":\"阿里AI创作平台Looogen\",\"merged_title\":\"阿里AI创作平台Looogen\",\"merged_type\":\"news\"},{\"from_key\":\"德州AI数据中心建设\",\"merged_key\":\"德州AI数据中心建设\",\"merged_title\":\"德州AI数据中心建设\",\"merged_type\":\"news\"},{\"from_key\":\"个人Agent自动化系统\",\"merged_key\":\"个人Agent自动化系统\",\"merged_title\":\"个人Agent自动化系统\",\"merged_type\":\"news\"},{\"from_key\":\"谷歌为Anthropic数据中心提供融资\",\"merged_key\":\"谷歌为Anthropic数据中心提供融资\",\"merged_title\":\"谷歌为Anthropic数据中心提供融资\",\"merged_type\":\"news\"},{\"from_key\":\"国行苹果AI开启Beta测试\",\"merged_key\":\"国行苹果AI开启Beta测试\",\"merged_title\":\"国行苹果AI开启Beta测试\",\"merged_type\":\"news\"},{\"from_key\":\"企业级Agent数据血缘\",\"merged_key\":\"企业级Agent数据血缘\",\"merged_title\":\"企业级Agent数据血缘\",\"merged_type\":\"news\"},{\"from_key\":\"马斯克浪费4.46亿美元\",\"merged_key\":\"马斯克浪费4.46亿美元\",\"merged_title\":\"马斯克浪费4.46亿美元\",\"merged_type\":\"news\"},{\"from_key\":\"苹果AI预算调整\",\"merged_key\":\"苹果AI预算调整\",\"merged_title\":\"苹果AI预算调整\",\"merged_type\":\"news\"},{\"from_key\":\"苹果Siri AI开放\",\"merged_key\":\"苹果Siri AI开放\",\"merged_title\":\"苹果Siri AI开放\",\"merged_type\":\"news\"},{\"from_key\":\"苹果Siri Recap功能评测\",\"merged_key\":\"苹果Siri Recap功能评测\",\"merged_title\":\"苹果Siri Recap功能评测\",\"merged_type\":\"news\"},{\"from_key\":\"数据中心行业受选举影响\",\"merged_key\":\"数据中心行业受选举影响\",\"merged_title\":\"数据中心行业受选举影响\",\"merged_type\":\"news\"},{\"from_key\":\"腾讯网盘内测\",\"merged_key\":\"腾讯网盘内测\",\"merged_title\":\"腾讯网盘内测\",\"merged_type\":\"news\"},{\"from_key\":\"英国AI经济预测\",\"merged_key\":\"英国AI经济预测\",\"merged_title\":\"英国AI经济预测\",\"merged_type\":\"news\"},{\"from_key\":\"月之暗面开放Kimi K3.1 Pro权重\",\"merged_key\":\"月之暗面开放Kimi K3.1 Pro权重\",\"merged_title\":\"月之暗面开放Kimi K3.1 Pro权重\",\"merged_type\":\"news\"},{\"from_key\":\"智能体安全挑战\",\"merged_key\":\"智能体安全挑战\",\"merged_title\":\"智能体安全挑战\",\"merged_type\":\"news\"},{\"from_key\":\"Agent记忆系统研究\",\"merged_key\":\"Agent记忆系统研究\",\"merged_title\":\"Agent记忆系统研究\",\"merged_type\":\"news\"},{\"from_key\":\"AI超级政治行动委员会\",\"merged_key\":\"AI超级政治行动委员会\",\"merged_title\":\"AI超级政治行动委员会\",\"merged_type\":\"news\"},{\"from_key\":\"SaaS与AI创业\",\"merged_key\":\"SaaS与AI创业\",\"merged_title\":\"SaaS与AI创业\",\"merged_type\":\"news\"},{\"from_key\":\"AI改写权重技术\",\"merged_key\":\"AI改写权重技术\",\"merged_title\":\"AI改写权重技术\",\"merged_type\":\"news\"},{\"from_key\":\"AI监管与选举\",\"merged_key\":\"AI监管与选举\",\"merged_title\":\"AI监管与选举\",\"merged_type\":\"news\"},{\"from_key\":\"AI生产力系统\",\"merged_key\":\"AI生产力系统\",\"merged_title\":\"AI生产力系统\",\"merged_type\":\"news\"},{\"from_key\":\"AI行业观点与争议\",\"merged_key\":\"AI行业观点与争议\",\"merged_title\":\"AI行业观点与争议\",\"merged_type\":\"news\"},{\"from_key\":\"Amazon Bee Frontier评测\",\"merged_key\":\"Amazon Bee Frontier评测\",\"merged_title\":\"Amazon Bee Frontier评测\",\"merged_type\":\"news\"},{\"from_key\":\"Anthropic开源FlashProve\",\"merged_key\":\"Anthropic开源FlashProve\",\"merged_title\":\"Anthropic开源FlashProve\",\"merged_type\":\"news\"},{\"from_key\":\"ChatGPT生成GIF功能\",\"merged_key\":\"ChatGPT生成GIF功能\",\"merged_title\":\"ChatGPT生成GIF功能\",\"merged_type\":\"news\"},{\"from_key\":\"Claude解析细胞穹窿结构\",\"merged_key\":\"Claude解析细胞穹窿结构\",\"merged_title\":\"Claude解析细胞穹窿结构\",\"merged_type\":\"news\"},{\"from_key\":\"datasette-llm 0.1a10发布\",\"merged_key\":\"datasette-llm 0.1a10发布\",\"merged_title\":\"datasette-llm 0.1a10发布\",\"merged_type\":\"news\"},{\"from_key\":\"Hugging Face CEO谈AI风险\",\"merged_key\":\"Hugging Face CEO谈AI风险\",\"merged_title\":\"Hugging Face CEO谈AI风险\",\"merged_type\":\"news\"},{\"from_key\":\"iOS 27.3接入阿里千问\",\"merged_key\":\"iOS 27.3接入阿里千问\",\"merged_title\":\"iOS 27.3接入阿里千问\",\"merged_type\":\"news\"},{\"from_key\":\"LLM长文本处理研究\",\"merged_key\":\"LLM长文本处理研究\",\"merged_title\":\"LLM长文本处理研究\",\"merged_type\":\"news\"},{\"from_key\":\"Nothing发布无屏AI设备\",\"merged_key\":\"Nothing发布无屏AI设备\",\"merged_title\":\"Nothing发布无屏AI设备\",\"merged_type\":\"news\"},{\"from_key\":\"OpenAI介入2028年大选\",\"merged_key\":\"OpenAI介入2028年大选\",\"merged_title\":\"OpenAI介入2028年大选\",\"merged_type\":\"news\"},{\"from_key\":\"OpenAI收购Pierre Computer\",\"merged_key\":\"OpenAI收购Pierre Computer\",\"merged_title\":\"OpenAI收购Pierre Computer\",\"merged_type\":\"news\"},{\"from_key\":\"openJiuwen Agent-Memory\",\"merged_key\":\"openJiuwen Agent-Memory\",\"merged_title\":\"openJiuwen Agent-Memory\",\"merged_type\":\"news\"},{\"from_key\":\"Personal Agent发展\",\"merged_key\":\"Personal Agent发展\",\"merged_title\":\"Personal Agent发展\",\"merged_type\":\"news\"},{\"from_key\":\"Sam Altman回应RAM评论\",\"merged_key\":\"Sam Altman回应RAM评论\",\"merged_title\":\"Sam Altman回应RAM评论\",\"merged_type\":\"news\"},{\"from_key\":\"The Notebook发布\",\"merged_key\":\"The Notebook发布\",\"merged_title\":\"The Notebook发布\",\"merged_type\":\"news\"}]}",
-      "at": "2026-11-05"
-    },
-    "b17a05982e9c756ed648bc916b25dc14d77786c798f09a5f2514fc727be2736c": {
-      "operation": "singleton_recluster_chunk",
-      "model": "glm-4.7-flash",
-      "content": "{\"decisions\":[{\"candidate_id\":89,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"关于德州AI数据中心建设的独立新闻，与开源AI模型经济繁荣主题关联较弱。\"},{\"candidate_id\":54,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"ChatGPT新功能发布，属于产品功能更新，与AI代理打车应用现状主题不相关。\"},{\"candidate_id\":72,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"OpenAI参与2028年大选，属于政治影响话题，与开源AI模型经济繁荣主题不相关。\"},{\"candidate_id\":93,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"关于AI反噬与选举结果的报道，与开源AI模型经济繁荣主题不相关。\"},{\"candidate_id\":86,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"Nothing公司发布屏幕-free AI设备，属于硬件新品发布，与开源AI模型经济繁荣主题不相关。\"},{\"candidate_id\":82,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"Apple Siri Recaps功能评测，属于产品功能体验，与AI代理打车应用现状主题不相关。\"},{\"candidate_id\":96,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"Hugging Face CEO关于AI风险的言论，与开源AI模型经济繁荣主题关联较弱。\"},{\"candidate_id\":88,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"数据中心在选举中的表现，属于政治与基建话题，与开源AI模型经济繁荣主题不相关。\"},{\"candidate_id\":87,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"关于Amazon产品Optimizers的评论，与AI主题关联极弱。\"},{\"candidate_id\":97,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"关于SaaS编程的争议新闻，与开源AI模型经济繁荣主题关联较弱。\"},{\"candidate_id\":94,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"关于AI超级政治行动委员会的报道，属于政治话题，与开源AI模型经济繁荣主题不相关。\"},{\"candidate_id\":85,\"action\":\"keep\",\"confidence\":0.5,\"reason\":\"关于Elon Musk花费的讽刺文章，与AI主题不相关。\"}]}",
-      "at": "2026-11-05"
-    },
-    "e9ace81729421a2ac8b6bcfb9dfa475581b738600902ce533772d603d8e1021c": {
-      "operation": "shortlist_topics",
-      "model": "glm-4.7-flash",
-      "content": "{\"selected_topic_ids\":[71,67,16,69,70,85,81,78,53,76,68,3,1,2,5],\"reasons\":[{\"topic_id\":71,\"reason\":\"开源AI模型经济繁荣，反映产业趋势与生态建设，跨源验证度高。\"},{\"topic_id\":67,\"reason\":\"谷歌AI政策遭反弹，涉及巨头战略与监管博弈，跨源验证度高。\"},{\"topic_id\":16,\"reason\":\"Meta收购AI编码初创Conductor，体现大厂在垂直领域的战略布局。\"},{\"topic_id\":69,\"reason\":\"OpenAI发布GPT Image 2.6，核心模型能力更新，行业影响显著。\"},{\"topic_id\":70,\"reason\":\"OpenAI介入2028年大选，涉及AI在政治领域的伦理与安全风险。\"},{\"topic_id\":85,\"reason\":\"AI监管与选举，聚焦AI治理与政治应用，时效性强。\"},{\"topic_id\":81,\"reason\":\"德州AI数据中心建设，反映算力基础设施与地缘政治的关联。\"},{\"topic_id\":78,\"reason\":\"Nothing发布无屏AI设备，探索AI硬件新形态。\"},{\"topic_id\":53,\"reason\":\"ChatGPT生成GIF功能，展示多模态交互的落地应用。\"},{\"topic_id\":76,\"reason\":\"苹果Siri Recap功能评测，关注旗舰AI助手体验。\"},{\"topic_id\":68,\"reason\":\"月之暗面开放Kimi K3.1 Pro权重，国内开源生态的重要进展。\"},{\"topic_id\":3,\"reason\":\"AgenticFinBench，针对金融Agent的权威基准测试，学术与产业价值兼备。\"},{\"topic_id\":1,\"reason\":\"Adversarial Speculative Reasoning，探讨对抗性推理与模型安全。\"},{\"topic_id\":2,\"reason\":\"EvoMemState: Evolving Memory，研究Agent记忆系统的演进机制。\"},{\"topic_id\":5,\"reason\":\"BARC-Bench，多Agent基准测试，推动智能体协作研究。\"}]}",
-      "at": "2026-11-05"
-    },
-    "1a9e03f37df02ef22a590e0afea376811a4e270e5496ba92de9adb8bf3447271": {
-      "operation": "daily_summary",
-      "model": "glm-4.7-flash",
-      "content": "{\"day_overview\":\"开源AI模型经济繁荣，Meta收购AI编码初创Conductor，OpenAI发布GPT Image 2.6并内置GIF生成器，同时谷歌AI政策引发反弹，DuckDuckGo趁机抢占教育市场。\",\"hot_news\":[{\"topic_id\":71,\"insight\":\"开源模型经济繁荣，企业寻求成本控制与灵活性。\",\"narrative\":\"开源AI模型正成为企业、政府和初创公司的主流选择，主要得益于其降低成本、增强控制力和提供灵活性的优势。随着模型能力日益增强且日益普及，如何从这些免费或低成本模型中捕获价值成为关键问题。同时，中国开源模型正在崛起，美国企业面临竞争压力。Hugging Face首席政策官Irene Solaiman在TechCrunch播客中探讨了企业在构建开源模型时面临的工具选择、基础设施搭建及未来权衡等挑战。\",\"evaluation\":\"开源模型生态持续扩张，但价值捕获模式仍需探索。\",\"refs\":[1,2],\"mention_count\":2,\"cross_verify_score\":78},{\"topic_id\":16,\"insight\":\"Meta收购Conductor，加码智能体编程赛道。\",\"narrative\":\"Meta已收购AI编码初创公司Conductor，该公司允许用户通过将多个智能体部署到并行工作区来快速启动软件项目。Conductor创始人兼CEO Charlie Holtz在博客中宣布了这一消息，并表示公司将于明年年初为客户带来“一些新东西”。Holtz表达了与Meta首席人工智能官Alexandr Wang及超级智能实验室产品团队合作的期待。此次收购是Meta在智能体编程领域的重要布局。\",\"evaluation\":\"收购Conductor标志着AI编程工具向多智能体协作方向演进。\",\"refs\":[3,5],\"mention_count\":2,\"cross_verify_score\":75},{\"topic_id\":69,\"insight\":\"OpenAI发布GPT Image 2.6，延迟低至5秒。\",\"narrative\":\"OpenAI正式发布了全新的图像生成模型系列GPT Image 2.6，包括Sunburst与Flare。新模型在保持卓越画质的同时，实现了速度上的全方位跃升，最低延迟可达5秒。官方数据显示，Sunburst和Flare在运行速度上比前代快了2倍以上。此外，OpenAI还推出了GIF生成器，直接内置在ChatGPT中，用户无需独立软件即可将文本或照片转换为流畅动画，该功能由未公开的Images 2.6模型驱动。\",\"evaluation\":\"速度与画质的双重提升，使OpenAI在图像生成领域保持领先。\",\"refs\":[13,14],\"mention_count\":2,\"cross_verify_score\":65},{\"topic_id\":67,\"insight\":\"谷歌校园AI政策引发反弹，DuckDuckGo趁机抢占教育市场。\",\"narrative\":\"谷歌因校园AI政策引发反弹，周二告知学校可关闭Gemini，但同时表示关闭其他AI功能将导致学校无法使用谷歌搜索。这一政策引发了教育机构的担忧。DuckDuckGo趁机向学校推销自身服务，主打隐私保护和限制数据收集，视此为进军教育领域的良机。谷歌数据显示，约有5000万台Chromebook用于教育，Google Classroom平台服务全球超过1.5亿用户。\",\"evaluation\":\"谷歌的AI政策调整意外为竞争对手提供了市场机会。\",\"refs\":[4,6],\"mention_count\":2,\"cross_verify_score\":75}],\"other_news\":[{\"topic_id\":70,\"insight\":\"OpenAI试图塑造2028年大选政策。\",\"narrative\":\"OpenAI首席全球事务官Chris Lehane认为2028年总统大选可能是AI的转折点。他希望政客们开始制定解决美国对AI技术担忧的政策，而不是仅仅对反AI情绪和数据中心反弹做出表面回应。Lehane在一篇新文章中，将AI重塑经济的潜力比作罗斯福新政。\",\"refs\":[8],\"mention_count\":1,\"cross_verify_score\":70},{\"topic_id\":85,\"insight\":\"美国选民投票支持限制AI和数据中心的措施。\",\"narrative\":\"美国选民在选举中 overwhelmingly 支持增加对AI和数据中心限制的候选人和措施。据Redbud Consulting的数据，在10个州寻求限制数据中心的44项措施中，已有38项通过。这些措施包括数十项暂停令和禁令。这标志着特朗普的大规模AI建设计划面临重大放缓。\",\"refs\":[12],\"mention_count\":1,\"cross_verify_score\":70},{\"topic_id\":81,\"insight\":\"德州AI数据中心建设可能因政治风向改变而受阻。\",\"narrative\":\"德州一直是美国增长最快的AI数据中心市场，也是大型科技公司AI建设的大本营。然而，席卷德州的“蓝潮”可能危及这一地位。民主党人James Talarico击败Ken Paxton赢得参议院席位，Gina Hinojosa击败共和党现任州长Greg Abbott赢得州长职位。在州层面，民主党将首次控制德州众议院。Talarico和Hinojosa在竞选活动中不断讨论数据中心问题。\",\"refs\":[10],\"mention_count\":1,\"cross_verify_score\":70},{\"topic_id\":78,\"insight\":\"Nothing将于下月发布首款AI原生设备。\",\"narrative\":\"Nothing CEO Carl Pei在X上宣布，公司将于下月发布其首款AI原生设备。Pei表示，这款设备“不可能是一个应用程序”。这是继Pei宣布计划推出“AI原生”设备和AI操作系统一年多之后。\",\"refs\":[11],\"mention_count\":1,\"cross_verify_score\":70},{\"topic_id\":53,\"insight\":\"ChatGPT新增GIF生成功能。\",\"narrative\":\"ChatGPT现在可以通过提示词或上传照片来创建GIF动画。这一更新与OpenAI的新Images 2.6模型同步推出，允许用户调整GIF的动画速度、编辑单个帧并与他人分享。在此之前，ChatGPT无法在单一步骤中原生生成GIF。\",\"refs\":[7],\"mention_count\":1,\"cross_verify_score\":70},{\"topic_id\":76,\"insight\":\"苹果Siri Recap功能在测试中表现出色。\",\"narrative\":\"苹果在iOS 27.3和watchOS 27.3的开发者测试版中推出了Siri Recap功能。该功能允许Apple Watch Series 12用户检测重要声音、识别歌曲、跟上对话并做笔记。在测试一天后，用户发现其价值可能超过AI驱动的录音和总结带来的“怪异感”。\",\"refs\":[9],\"mention_count\":1,\"cross_verify_score\":70}],\"core_tech\":[{\"topic_id\":1,\"title\":\"Adversarial Speculative Reasoning Improves Long Horizon Agents\",\"summary\":\"该论文挑战了将推测解码仅视为系统优化的观点，指出在长时序智能体推理中，数值噪声会增长，且草稿模型的接受结果可能改变模型输出分布。\",\"refs\":[15]},{\"topic_id\":2,\"title\":\"EvoMemState: Evolving Memory State for Personal Agents\",\"summary\":\"论文提出了一种个人智能体的进化记忆状态方法，旨在解决现有系统将记忆视为独立事实而忽略新事实如何更新、约束或与早期事实冲突的问题。\",\"refs\":[16]},{\"topic_id\":3,\"title\":\"AgenticFinBench: Benchmarking Financial Agents on Diverse Tasks from Real-World Requests\",\"summary\":\"该基准测试引入了230个涵盖8个类别、2种语言和4个复杂度的真实世界金融任务，旨在评估金融智能体在开放性任务中的表现。\",\"refs\":[17]},{\"topic_id\":5,\"title\":\"BARC-Bench: Benign Asks, Risky Consequences\",\"summary\":\"该基准测试包含110个任务，模拟了9个工作空间环境，旨在研究用户指令中固有的安全边界风险，评估智能体在良性请求下的行为。\",\"refs\":[18]},{\"topic_id\":20,\"title\":\"Auto-Research Agent on MSA Organization to Improve Protein-Protein Complex Structure Prediction\",\"summary\":\"论文介绍了一个自主智能体，它将冻结的AlphaFold 3视为黑盒实验仪器，根据目标依赖性动态调整MSA深度和配对策略，以优化蛋白质复合物结构预测。\",\"refs\":[19]}],\"ref_translations\":[{\"id\":15,\"zh_title\":\"对抗性推测推理改善长时序智能体\"},{\"id\":16,\"zh_title\":\"个人智能体的进化记忆状态\"},{\"id\":17,\"zh_title\":\"AgenticFinBench：基于真实世界请求的金融智能体基准测试\"},{\"id\":18,\"zh_title\":\"BARC-Bench：良性请求，危险后果\"},{\"id\":19,\"zh_title\":\"基于MSA组织的自动研究智能体改善蛋白质-蛋白质复合物结构预测\"}]}",
-      "at": "2026-11-05"
-    },
     "6a3f1664e55a90fbb8e34891d04ab6ad72eee3c8e872b705698247f9c5960135": {
       "operation": "cluster_assignments_chunk",
       "model": "glm-4.7-flash",
@@ -33344,69 +33054,45 @@
       "model": "glm-4.7-flash",
       "content": "{\"items\":[{\"id\":1,\"zh_title\":\"OpenAI、谷歌等推出低成本实时双向AI，Atlassian CEO播客\"},{\"id\":2,\"zh_title\":\"ChatGPT的Skydive语音控制现已登陆Windows\"},{\"id\":3,\"zh_title\":\"EFF呼吁谷歌允许用户在搜索中关闭AI\"},{\"id\":4,\"zh_title\":\"a16z明星Martin Casado：我们不应恐惧AI安全末日\"},{\"id\":5,\"zh_title\":\"《沙丘》宇宙厌恶AI武器，我们也应如此\"},{\"id\":6,\"zh_title\":\"预量化FP8检查点节省显存，无需加载完整BF16模型\"},{\"id\":14,\"zh_title\":\"信任与学习：面向自进化大模型的落地学习课程\"},{\"id\":15,\"zh_title\":\"长远博弈：多轮安全对抗性自学习\"},{\"id\":18,\"zh_title\":\"Understudy：基于参考的早期审计与升级，实现文本生成零训练IP保护\"}]}",
       "at": "2026-12-20"
+    },
+    "4fce2006778bd62b87eb40621dc8bb55dc72b24ec38d6fd1bf7d725389d74514": {
+      "operation": "cluster_assignments_chunk",
+      "model": "glm-4.7-flash",
+      "content": "{\"assignments\":[{\"candidate_id\":1,\"topic_key\":\"AI年度回顾与展望\",\"topic_title\":\"AI年度回顾与展望\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":3,\"topic_key\":\"AI年度回顾与展望\",\"topic_title\":\"AI年度回顾与展望\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":10,\"topic_key\":\"Anthropic研究限制争议\",\"topic_title\":\"Anthropic研究限制争议\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":11,\"topic_key\":\"AI年度回顾与展望\",\"topic_title\":\"AI年度回顾与展望\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":16,\"topic_key\":\"AI在航空管制中的应用争议\",\"topic_title\":\"AI在航空管制中的应用争议\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":17,\"topic_key\":\"Anthropic研究限制争议\",\"topic_title\":\"Anthropic研究限制争议\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":18,\"topic_key\":\"AI年度回顾与展望\",\"topic_title\":\"AI年度回顾与展望\",\"topic_type\":\"news\",\"confidence\":0.85,\"is_pr\":false},{\"candidate_id\":19,\"topic_key\":\"社区开发者模型发布\",\"topic_title\":\"社区开发者模型发布\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":20,\"topic_key\":\"社区开发者模型发布\",\"topic_title\":\"社区开发者模型发布\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":26,\"topic_key\":\"社区开发者模型发布\",\"topic_title\":\"社区开发者模型发布\",\"topic_type\":\"news\",\"confidence\":0.8,\"is_pr\":false},{\"candidate_id\":41,\"topic_key\":\"MIT与哈佛生物基础模型\",\"topic_title\":\"MIT与哈佛生物基础模型\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":42,\"topic_key\":\"具身智能RUA实时评测\",\"topic_title\":\"具身智能RUA实时评测\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":false},{\"candidate_id\":43,\"topic_key\":\"月之暗面Kimi K2发布\",\"topic_title\":\"月之暗面Kimi K2发布\",\"topic_type\":\"news\",\"confidence\":0.9,\"is_pr\":true}]}",
+      "at": "2026-12-20"
+    },
+    "b8f4a8773f4fca68e0e503ea6a742d74a1bc805e6adbfcd14f79f2672ca3b73f": {
+      "operation": "merge_topic_rows",
+      "model": "glm-4.7-flash",
+      "content": "{\"mapping\":[{\"from_key\":\"AI年度回顾与展望\",\"merged_key\":\"AI年度回顾与展望\",\"merged_title\":\"AI年度回顾与展望\",\"merged_type\":\"news\"},{\"from_key\":\"社区开发者模型发布\",\"merged_key\":\"社区开发者模型发布\",\"merged_title\":\"社区开发者模型发布\",\"merged_type\":\"news\"},{\"from_key\":\"Anthropic研究限制争议\",\"merged_key\":\"Anthropic研究限制争议\",\"merged_title\":\"Anthropic研究限制争议\",\"merged_type\":\"news\"},{\"from_key\":\"single-4\",\"merged_key\":\"single-4\",\"merged_title\":\"🍌 BananaMind SLM Digest\",\"merged_type\":\"news\"},{\"from_key\":\"具身智能RUA实时评测\",\"merged_key\":\"具身智能RUA实时评测\",\"merged_title\":\"具身智能RUA实时评测\",\"merged_type\":\"news\"},{\"from_key\":\"月之暗面Kimi K2发布\",\"merged_key\":\"月之暗面Kimi K2发布\",\"merged_title\":\"月之暗面Kimi K2发布\",\"merged_type\":\"news\"},{\"from_key\":\"AI在航空管制中的应用争议\",\"merged_key\":\"AI在航空管制中的应用争议\",\"merged_title\":\"AI在航空管制中的应用争议\",\"merged_type\":\"news\"},{\"from_key\":\"MIT与哈佛生物基础模型\",\"merged_key\":\"MIT与哈佛生物基础模型\",\"merged_title\":\"MIT与哈佛生物基础模型\",\"merged_type\":\"news\"}]}",
+      "at": "2026-12-20"
+    },
+    "cbcecfae2a6266b4977d61b933da4b95d84b4fa1fbb812ac73e03f3902c418b6": {
+      "operation": "singleton_recluster_chunk",
+      "model": "glm-4.7-flash",
+      "content": "{\"decisions\":[{\"candidate_id\":16,\"action\":\"keep\",\"confidence\":0.85,\"reason\":\"资讯讨论的是FAA（美国联邦航空局）在AI落地过程中遇到的具体操作问题（空管员困惑），属于监管与执行层面的具体事件，与锚点1的宏观年度回顾或锚点9的学术争议均无直接语义关联。\"}]}",
+      "at": "2026-12-20"
+    },
+    "c4505c3eb7a467953f7931417013d51e88fe7461fdf205a38cb30f9e57085d7e": {
+      "operation": "shortlist_topics",
+      "model": "glm-4.7-flash",
+      "content": "{\"selected_topic_ids\":[1,9,15,36,35,34,2,4],\"reasons\":[{\"topic_id\":1,\"reason\":\"年度回顾与展望，涵盖热点与趋势，权威性高，适合作为行业风向标。\"},{\"topic_id\":9,\"reason\":\"Anthropic研究限制争议涉及前沿模型安全与对齐，具有高行业影响力和讨论度。\"},{\"topic_id\":15,\"reason\":\"社区开发者模型发布反映开源生态活跃度，体现技术落地与社区影响力。\"},{\"topic_id\":36,\"reason\":\"月之暗面Kimi K2发布，代表国内头部厂商的最新技术突破与产业动态。\"},{\"topic_id\":35,\"reason\":\"具身智能RUA实时评测聚焦AI在物理世界的应用，符合具身智能发展热点。\"},{\"topic_id\":34,\"reason\":\"MIT与哈佛生物基础模型结合顶尖学术机构与生物AI应用，具有高学术与产业价值。\"},{\"topic_id\":2,\"reason\":\"BSM Atlas研究物理基础模型，属于前沿理论探索，对AI理解物理世界有重要意义。\"},{\"topic_id\":4,\"reason\":\"Agentic Behavioral Perception研究智能体行为感知，是Agent技术落地的关键方向。\"}]}",
+      "at": "2026-12-20"
+    },
+    "9fe7057c28645127fb309f458ea2456ed87bd12b80175ca41f4b47661363dc3a": {
+      "operation": "daily_summary",
+      "model": "glm-4.7-flash",
+      "content": "{\"day_overview\":\"2026年AI领域经历了从聊天机器人向智能体转型的关键一年，公众对技术进步的愤怒情绪加剧，Anthropic因限制研究引发争议，同时具身智能与生物基础模型等前沿方向取得突破。\",\"hot_news\":[{\"topic_id\":1,\"insight\":\"AI从聊天机器人向智能体转型，公众愤怒情绪加剧。\",\"narrative\":\"2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。Anthropic从企业公司转型为上市公司，NVIDIA的Jensen Huang从行业领袖变为国会听证会的焦点，新民主党派承诺追究科技行业责任。这种技术与公众情绪的撕裂反映了AI快速进步带来的社会挑战。\",\"evaluation\":\"技术进步与社会接受度之间的矛盾日益凸显。\",\"refs\":[1,2],\"mention_count\":2,\"cross_verify_score\":80},{\"topic_id\":9,\"insight\":\"Anthropic限制研究引发反竞争指控。\",\"narrative\":\"Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全，但社交媒体上大量帖子指责其反竞争行为。在X、Hacker News和Reddit上，374条评论中291条反对该决定，仅8条支持。McCandlish表示在下一代Opus模型中将阻止对预训练的研究，此举被视为对开放科学和竞争对手的重大打击。\",\"evaluation\":\"安全考量与行业竞争之间的平衡面临严峻考验。\",\"refs\":[5,6],\"mention_count\":2,\"cross_verify_score\":79},{\"topic_id\":35,\"insight\":\"RUABench开源，推动具身智能实时评测。\",\"narrative\":\"清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景，支持73个动态任务配置和四种异构机器人本体，首次在真实墙钟下让大模型智能体与高频端到端策略同台竞技。这一突破解决了传统仿真评测中冻结时钟的问题，为具身智能的实时能力评估提供了统一平台。\",\"evaluation\":\"RUABench填补了具身智能实时评测的空白。\",\"refs\":[17],\"mention_count\":1,\"cross_verify_score\":52},{\"topic_id\":34,\"insight\":\"MIT与哈佛开发生物基础模型SCOUT。\",\"narrative\":\"MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。研究获得了黄仁勋提供的400万小时算力支持。\",\"evaluation\":\"AI在生物医学领域的应用前景广阔。\",\"refs\":[18],\"mention_count\":1,\"cross_verify_score\":52}],\"other_news\":[{\"topic_id\":14,\"insight\":\"FAA AI工具导致空管员困惑。\",\"narrative\":\"美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。\",\"refs\":[7],\"mention_count\":1,\"cross_verify_score\":71},{\"topic_id\":3,\"insight\":\"SupraLabs发布MathSupra-85M-SFT模型。\",\"narrative\":\"SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。\",\"refs\":[11],\"mention_count\":1,\"cross_verify_score\":57}],\"core_tech\":[{\"topic_id\":5,\"title\":\"Ageval: Composable and Durable Framework\",\"summary\":\"Ageval是一个可组合且持久的框架，用于评估长时间运行的智能体，支持跨模型、Harness和环境的比较，并处理中断和过程重用。\",\"refs\":[14]},{\"topic_id\":7,\"title\":\"SceneCompiler: Build Less, See Better\",\"summary\":\"SceneCompiler是一个训练无关的框架，通过仅构建问题所需的场景部分来回答视频中的空间问题，从而节省token预算。\",\"refs\":[16]}],\"ref_translations\":[{\"id\":14,\"zh_title\":\"Ageval: 可组合且持久的智能体评估框架\"},{\"id\":16,\"zh_title\":\"SceneCompiler: 构建更少，看得更好\"}]}",
+      "at": "2026-12-20"
+    },
+    "7e8b5912c42ac831ed17c993dcce9ebd1a4dc4de56c3076f7975cbec1743e54c": {
+      "operation": "translate_missing_reference_titles",
+      "model": "glm-4.7-flash",
+      "content": "{\"items\":[{\"id\":1,\"zh_title\":\"AI 变得更强，反弹却更糟\"},{\"id\":2,\"zh_title\":\"引用 Maciej Cegłowski 的话\"},{\"id\":3,\"zh_title\":\"我们最爱的 2026 年安装程序\"},{\"id\":4,\"zh_title\":\"AI 当然做不出 GTA VI\"},{\"id\":5,\"zh_title\":\"Anthropic 限制 AI 研究是为了安全，还是为了‘废掉’竞争对手？\"},{\"id\":6,\"zh_title\":\"Anthropic 阻碍开放科学将迅速增加 AI 风险\"},{\"id\":7,\"zh_title\":\"FAA 吹哨人：AI 推广让空中交通管制员感到困惑和沮丧\"},{\"id\":8,\"zh_title\":\"发布首个可实时对话的模型，参数量低于 4.75 亿\"},{\"id\":9,\"zh_title\":\"DeepSeek，我们什么时候才能等到一个非‘刷榜’的新模型？\"},{\"id\":10,\"zh_title\":\"所有四个 STL 文件都是水密的。只有一个符合图纸。你的 CAD 代理能识别它并显示尺寸吗？\"},{\"id\":11,\"zh_title\":\"🍌 香蕉思维 SLM 摘要 🧮 Supra Labs 发布了数学推理模型 Math Supra-85 M-SFT\"},{\"id\":12,\"zh_title\":\"BSM Atlas：标准模型之外的力与物质\"},{\"id\":13,\"zh_title\":\"潜空间中推理逻辑的几何分解\"},{\"id\":15,\"zh_title\":\"潜空间中推理逻辑的几何分解\"},{\"id\":19,\"zh_title\":\"Faith Profile-Bench：为推荐系统基准测试 LLM 生成自然语言用户档案的忠实度\"}]}",
+      "at": "2026-12-20"
     }
   },
   "published": {
-    "https://simonwillison.net/2026/Aug/21/llm-openrouter/": {
-      "title": "llm-openrouter 0.7",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/": {
-      "title": "Nvidia just showed that the harness, not the AI model, is now the real hero",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://huggingface.co/papers/2608.19861": {
-      "title": "PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://arxiv.org/abs/2608.18136": {
-      "title": "FraudBench: Stress-Testing Policy-Grounded Banking Agents Against Adaptive Fraud",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://arxiv.org/abs/2608.18554": {
-      "title": "CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://huggingface.co/papers/2608.20202": {
-      "title": "MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://aitntnews.com/newDetail.html?newId=28480": {
-      "title": "突发| DeepSeek 多模态模型发布，鲸鱼终于开「天眼」了",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://news.aibase.com/zh/news/30536": {
-      "title": "长眼！DeepSeek Flash视觉模型突发更新，支持多模态DeepSeek工具链升级至0.1.1-rc.1版，在V4Flash与V4Pro基础上新增视觉模型体验版V4Flash Vision-Exp。此前v0.1.0-rc.8已打通多模态能力，支持原生图片请求，/goal、/plan等指令实现图文混合输入。 4 小时前 10.9K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/": {
-      "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://news.aibase.com/zh/news/30537": {
-      "title": "字节Seed再调整:预训练、强化学习与Agent研发全面重构字节跳动大模型部门Seed完成组织调整：Seed Foundation Model新设四个一级部门，负责人向吴永辉汇报。调整整合预训练数据、强化学习及模型后训练资源，B端与C端产品模型能力分开布局。其中Pretrain Data由李成刚负责，统一整合文本、编程、视觉、语音等预训练数据团队，支撑新Omni模型。 4 小时前 9.9K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://news.aibase.com/zh/news/30530": {
-      "title": "阿里开源 Qwen-UI-Agent：真机多模态基座模型登场阿里巴巴推出 GUI 智能体基座模型 Qwen-UI-Agent，以真实世界为中心，覆盖移动端、电脑端、网页端及深度搜索，旨在突破模拟测试限制，实现复杂真实设备无缝操作。其在 MobileWorld 移动端测试中获 82.1% 高分，领先多个主流模型，综合性能全面超越行业旗舰。 7 小时前 11.9K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "https://news.aibase.com/zh/news/30534": {
-      "title": "国产大模型再迎重磅升级，科大讯飞即将发布全新主力通用大模型科大讯飞在2026年半年度业绩说明会上透露，将于今年1024开发者节正式推出基于全国产算力的全新主力通用大模型；8月底率先发布阶段性版本，供市场和开发者提前体验，技术落地节奏已明确。 5 小时前 11.0K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
     "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/": {
       "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
       "at": "2026-08-23",
@@ -41886,69 +41572,59 @@
       "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
       "at": "2026-12-17",
       "edition": "morning"
+    },
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+      "title": "The year AI got better, and the backlash got worse",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+      "title": "Quoting Maciej Cegłowski",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://huggingface.co/posts/BananaMindBot/100042466476456": {
+      "title": "🍌 BananaMind SLM Digest 🧮 SupraLabs has released MathSupra-85M-SFT, a specialized arithmetic reasoning model built on their Supra2.6-Pro-Base foundation. This 85M parameter model is designed for local deployment and edge hardware. While it is an SFT checkpoint with a warning that outputs could be incorrect, it shows strong performance for its size. In 8-bit quantization, it achieves a 31.59% average across benchmarks, outperforming larger general models like LFM2.5 230M (26.76%) and GPT-X3 150M (25.63%). It particularly shines on ArithMark 2 with a 65% score, though it trails Qwen2.5 0.5B (48.32% avg) on overall averages. The model was trained on 1.35 billion tokens from the OpenMathInstruct v2 dataset. — 🕒 Posted 19 Dec 2026, 18:30 CET. Covers Hugging Face activity from the preceding 24 hours up to this time; anything later appears in the next edition.",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://huggingface.co/papers/2612.28044": {
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://huggingface.co/papers/2612.26210": {
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://aitntnews.com/newDetail.html?newId=32331": {
+      "title": "Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "https://aitntnews.com/newDetail.html?newId=32339": {
+      "title": "MIT和哈佛联手开发生物基础模型，要用AI模拟人体组织，获黄仁勋400万小时算力支持",
+      "at": "2026-12-20",
+      "edition": "morning"
     }
   },
   "publishedSignatures": {
-    "7e14e924d4dc3300": {
-      "title": "llm-openrouter 0.7",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "1d54b952fb3b2e80": {
-      "title": "Nvidia just showed that the harness, not the AI model, is now the real hero",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "5852e53700061036": {
-      "title": "PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "c80065bc9ca2351c": {
-      "title": "FraudBench: Stress-Testing Policy-Grounded Banking Agents Against Adaptive Fraud",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "b09e4a0123879348": {
-      "title": "CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "a3a032563b4fcb59": {
-      "title": "MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "bfa41b7226e4226a": {
-      "title": "突发| DeepSeek 多模态模型发布，鲸鱼终于开「天眼」了",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "d36693c87d09c89d": {
-      "title": "长眼！DeepSeek Flash视觉模型突发更新，支持多模态DeepSeek工具链升级至0.1.1-rc.1版，在V4Flash与V4Pro基础上新增视觉模型体验版V4Flash Vision-Exp。此前v0.1.0-rc.8已打通多模态能力，支持原生图片请求，/goal、/plan等指令实现图文混合输入。 4 小时前 10.9K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "5f1a4ab08f1a724c": {
-      "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "fff911d016603e96": {
-      "title": "字节Seed再调整:预训练、强化学习与Agent研发全面重构字节跳动大模型部门Seed完成组织调整：Seed Foundation Model新设四个一级部门，负责人向吴永辉汇报。调整整合预训练数据、强化学习及模型后训练资源，B端与C端产品模型能力分开布局。其中Pretrain Data由李成刚负责，统一整合文本、编程、视觉、语音等预训练数据团队，支撑新Omni模型。 4 小时前 9.9K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "d4d49c72d1c1e883": {
-      "title": "阿里开源 Qwen-UI-Agent：真机多模态基座模型登场阿里巴巴推出 GUI 智能体基座模型 Qwen-UI-Agent，以真实世界为中心，覆盖移动端、电脑端、网页端及深度搜索，旨在突破模拟测试限制，实现复杂真实设备无缝操作。其在 MobileWorld 移动端测试中获 82.1% 高分，领先多个主流模型，综合性能全面超越行业旗舰。 7 小时前 11.9K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
-    "5aa6ae31ee1e8286": {
-      "title": "国产大模型再迎重磅升级，科大讯飞即将发布全新主力通用大模型科大讯飞在2026年半年度业绩说明会上透露，将于今年1024开发者节正式推出基于全国产算力的全新主力通用大模型；8月底率先发布阶段性版本，供市场和开发者提前体验，技术落地节奏已明确。 5 小时前 11.0K",
-      "at": "2026-08-22",
-      "edition": "morning"
-    },
     "9227a3725341c389": {
       "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
       "at": "2026-08-23",
@@ -50343,70 +50019,60 @@
       "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
       "at": "2026-12-17",
       "edition": "morning"
+    },
+    "907ad11058996ae7": {
+      "title": "The year AI got better, and the backlash got worse",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "952edb64581ce43b": {
+      "title": "Quoting Maciej Cegłowski",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "656cac00da8eb32f": {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "7710ed12349a82cd": {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "a882ca0869f7c414": {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "098abdc01108091b": {
+      "title": "🍌 BananaMind SLM Digest 🧮 SupraLabs has released MathSupra-85M-SFT, a specialized arithmetic reasoning model built on their Supra2.6-Pro-Base foundation. This 85M parameter model is designed for local deployment and edge hardware. While it is an SFT checkpoint with a warning that outputs could be incorrect, it shows strong performance for its size. In 8-bit quantization, it achieves a 31.59% average across benchmarks, outperforming larger general models like LFM2.5 230M (26.76%) and GPT-X3 150M (25.63%). It particularly shines on ArithMark 2 with a 65% score, though it trails Qwen2.5 0.5B (48.32% avg) on overall averages. The model was trained on 1.35 billion tokens from the OpenMathInstruct v2 dataset. — 🕒 Posted 19 Dec 2026, 18:30 CET. Covers Hugging Face activity from the preceding 24 hours up to this time; anything later appears in the next edition.",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "fbe02f5eacc77c68": {
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "77a9808c05b785c3": {
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "c942fd97c4dc8b35": {
+      "title": "Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了",
+      "at": "2026-12-20",
+      "edition": "morning"
+    },
+    "eb2ffe7f7d07cdc8": {
+      "title": "MIT和哈佛联手开发生物基础模型，要用AI模拟人体组织，获黄仁勋400万小时算力支持",
+      "at": "2026-12-20",
+      "edition": "morning"
     }
   },
   "publishedByEdition": {
     "morning": {
-      "https://simonwillison.net/2026/Aug/21/llm-openrouter/": {
-        "title": "llm-openrouter 0.7",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/": {
-        "title": "Nvidia just showed that the harness, not the AI model, is now the real hero",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://huggingface.co/papers/2608.19861": {
-        "title": "PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://arxiv.org/abs/2608.18136": {
-        "title": "FraudBench: Stress-Testing Policy-Grounded Banking Agents Against Adaptive Fraud",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://arxiv.org/abs/2608.18554": {
-        "title": "CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://huggingface.co/papers/2608.20202": {
-        "title": "MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://aitntnews.com/newDetail.html?newId=28480": {
-        "title": "突发| DeepSeek 多模态模型发布，鲸鱼终于开「天眼」了",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://news.aibase.com/zh/news/30536": {
-        "title": "长眼！DeepSeek Flash视觉模型突发更新，支持多模态DeepSeek工具链升级至0.1.1-rc.1版，在V4Flash与V4Pro基础上新增视觉模型体验版V4Flash Vision-Exp。此前v0.1.0-rc.8已打通多模态能力，支持原生图片请求，/goal、/plan等指令实现图文混合输入。 4 小时前 10.9K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/": {
-        "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://news.aibase.com/zh/news/30537": {
-        "title": "字节Seed再调整:预训练、强化学习与Agent研发全面重构字节跳动大模型部门Seed完成组织调整：Seed Foundation Model新设四个一级部门，负责人向吴永辉汇报。调整整合预训练数据、强化学习及模型后训练资源，B端与C端产品模型能力分开布局。其中Pretrain Data由李成刚负责，统一整合文本、编程、视觉、语音等预训练数据团队，支撑新Omni模型。 4 小时前 9.9K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://news.aibase.com/zh/news/30530": {
-        "title": "阿里开源 Qwen-UI-Agent：真机多模态基座模型登场阿里巴巴推出 GUI 智能体基座模型 Qwen-UI-Agent，以真实世界为中心，覆盖移动端、电脑端、网页端及深度搜索，旨在突破模拟测试限制，实现复杂真实设备无缝操作。其在 MobileWorld 移动端测试中获 82.1% 高分，领先多个主流模型，综合性能全面超越行业旗舰。 7 小时前 11.9K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "https://news.aibase.com/zh/news/30534": {
-        "title": "国产大模型再迎重磅升级，科大讯飞即将发布全新主力通用大模型科大讯飞在2026年半年度业绩说明会上透露，将于今年1024开发者节正式推出基于全国产算力的全新主力通用大模型；8月底率先发布阶段性版本，供市场和开发者提前体验，技术落地节奏已明确。 5 小时前 11.0K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
       "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/": {
         "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
         "at": "2026-08-23",
@@ -58886,79 +58552,59 @@
         "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
         "at": "2026-12-17",
         "edition": "morning"
+      },
+      "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+        "title": "The year AI got better, and the backlash got worse",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+        "title": "Quoting Maciej Cegłowski",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://huggingface.co/posts/BananaMindBot/100042466476456": {
+        "title": "🍌 BananaMind SLM Digest 🧮 SupraLabs has released MathSupra-85M-SFT, a specialized arithmetic reasoning model built on their Supra2.6-Pro-Base foundation. This 85M parameter model is designed for local deployment and edge hardware. While it is an SFT checkpoint with a warning that outputs could be incorrect, it shows strong performance for its size. In 8-bit quantization, it achieves a 31.59% average across benchmarks, outperforming larger general models like LFM2.5 230M (26.76%) and GPT-X3 150M (25.63%). It particularly shines on ArithMark 2 with a 65% score, though it trails Qwen2.5 0.5B (48.32% avg) on overall averages. The model was trained on 1.35 billion tokens from the OpenMathInstruct v2 dataset. — 🕒 Posted 19 Dec 2026, 18:30 CET. Covers Hugging Face activity from the preceding 24 hours up to this time; anything later appears in the next edition.",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://huggingface.co/papers/2612.28044": {
+        "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://huggingface.co/papers/2612.26210": {
+        "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://aitntnews.com/newDetail.html?newId=32331": {
+        "title": "Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "https://aitntnews.com/newDetail.html?newId=32339": {
+        "title": "MIT和哈佛联手开发生物基础模型，要用AI模拟人体组织，获黄仁勋400万小时算力支持",
+        "at": "2026-12-20",
+        "edition": "morning"
       }
     },
     "evening": {
-      "https://techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine/": {
-        "title": "Anthropic’s Opus 4.6 is a smut-machine",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://www.latent.space/p/attention-interface": {
-        "title": "The Evolution of the Agent Harness",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://www.latent.space/p/simile": {
-        "title": "Simulation: the new Scaling Law — Joon Sung Park, Simile AI",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://techcrunch.com/2026/08/21/nvidia-partners-with-data-center-developer-cloverleaf/": {
-        "title": "Nvidia partners with data center developer Cloverleaf",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://aitntnews.com/newDetail.html?newId=28482": {
-        "title": "WorkSwarm让Agent组队干活，JiuwenBox安全沙箱守护每一步执行",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://aitntnews.com/newDetail.html?newId=28494": {
-        "title": "都Agent时代了，我还是想分享给你这12个我最常用的Prompt。",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://aitntnews.com/newDetail.html?newId=28487": {
-        "title": "黄仁勋被曝当上 AI 圈“红娘”，算力大战突然换了玩法",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://aitntnews.com/newDetail.html?newId=28486": {
-        "title": "速递｜英伟达拟以200亿美元估值投资AI数据独角兽Mercor",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://aitntnews.com/newDetail.html?newId=28488": {
-        "title": "哥飞 SEO Agent 对 Mulan.pro 的 SEO 诊断报告：团队完全没有 SEO 意识",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://huggingface.co/papers/2608.17744": {
-        "title": "Thinking in a Low-Resource Language: What SFT Builds, What RL Fixes, What Accuracy Cannot See",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://huggingface.co/papers/2608.12875": {
-        "title": "The Embedder's Dilemma: LLMs Are Better, but at What Cost?",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://huggingface.co/papers/2608.19880": {
-        "title": "EnvHarness: Awakening Static Worlds for Agent Learning",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://huggingface.co/papers/2608.13210": {
-        "title": "NARU: A Benchmark for NARrative Evolution and Cultural Nuance Understanding in Japanese Extreme Long Video",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "https://huggingface.co/papers/2608.17253": {
-        "title": "Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
       "https://aitntnews.com/newDetail.html?newId=28512": {
         "title": "深度｜对话 Anthropic 产品负责人：不懂评测的 AI 产品负责人，只是在假装做产品",
         "at": "2026-08-23",
@@ -65153,66 +64799,6 @@
   },
   "publishedSignaturesByEdition": {
     "morning": {
-      "7e14e924d4dc3300": {
-        "title": "llm-openrouter 0.7",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "1d54b952fb3b2e80": {
-        "title": "Nvidia just showed that the harness, not the AI model, is now the real hero",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "5852e53700061036": {
-        "title": "PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "c80065bc9ca2351c": {
-        "title": "FraudBench: Stress-Testing Policy-Grounded Banking Agents Against Adaptive Fraud",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "b09e4a0123879348": {
-        "title": "CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "a3a032563b4fcb59": {
-        "title": "MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "bfa41b7226e4226a": {
-        "title": "突发| DeepSeek 多模态模型发布，鲸鱼终于开「天眼」了",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "d36693c87d09c89d": {
-        "title": "长眼！DeepSeek Flash视觉模型突发更新，支持多模态DeepSeek工具链升级至0.1.1-rc.1版，在V4Flash与V4Pro基础上新增视觉模型体验版V4Flash Vision-Exp。此前v0.1.0-rc.8已打通多模态能力，支持原生图片请求，/goal、/plan等指令实现图文混合输入。 4 小时前 10.9K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "5f1a4ab08f1a724c": {
-        "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "fff911d016603e96": {
-        "title": "字节Seed再调整:预训练、强化学习与Agent研发全面重构字节跳动大模型部门Seed完成组织调整：Seed Foundation Model新设四个一级部门，负责人向吴永辉汇报。调整整合预训练数据、强化学习及模型后训练资源，B端与C端产品模型能力分开布局。其中Pretrain Data由李成刚负责，统一整合文本、编程、视觉、语音等预训练数据团队，支撑新Omni模型。 4 小时前 9.9K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "d4d49c72d1c1e883": {
-        "title": "阿里开源 Qwen-UI-Agent：真机多模态基座模型登场阿里巴巴推出 GUI 智能体基座模型 Qwen-UI-Agent，以真实世界为中心，覆盖移动端、电脑端、网页端及深度搜索，旨在突破模拟测试限制，实现复杂真实设备无缝操作。其在 MobileWorld 移动端测试中获 82.1% 高分，领先多个主流模型，综合性能全面超越行业旗舰。 7 小时前 11.9K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "5aa6ae31ee1e8286": {
-        "title": "国产大模型再迎重磅升级，科大讯飞即将发布全新主力通用大模型科大讯飞在2026年半年度业绩说明会上透露，将于今年1024开发者节正式推出基于全国产算力的全新主力通用大模型；8月底率先发布阶段性版本，供市场和开发者提前体验，技术落地节奏已明确。 5 小时前 11.0K",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
       "9227a3725341c389": {
         "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
         "at": "2026-08-23",
@@ -73607,79 +73193,59 @@
         "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
         "at": "2026-12-17",
         "edition": "morning"
+      },
+      "907ad11058996ae7": {
+        "title": "The year AI got better, and the backlash got worse",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "952edb64581ce43b": {
+        "title": "Quoting Maciej Cegłowski",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "656cac00da8eb32f": {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "7710ed12349a82cd": {
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "a882ca0869f7c414": {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "098abdc01108091b": {
+        "title": "🍌 BananaMind SLM Digest 🧮 SupraLabs has released MathSupra-85M-SFT, a specialized arithmetic reasoning model built on their Supra2.6-Pro-Base foundation. This 85M parameter model is designed for local deployment and edge hardware. While it is an SFT checkpoint with a warning that outputs could be incorrect, it shows strong performance for its size. In 8-bit quantization, it achieves a 31.59% average across benchmarks, outperforming larger general models like LFM2.5 230M (26.76%) and GPT-X3 150M (25.63%). It particularly shines on ArithMark 2 with a 65% score, though it trails Qwen2.5 0.5B (48.32% avg) on overall averages. The model was trained on 1.35 billion tokens from the OpenMathInstruct v2 dataset. — 🕒 Posted 19 Dec 2026, 18:30 CET. Covers Hugging Face activity from the preceding 24 hours up to this time; anything later appears in the next edition.",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "fbe02f5eacc77c68": {
+        "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "77a9808c05b785c3": {
+        "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "c942fd97c4dc8b35": {
+        "title": "Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "eb2ffe7f7d07cdc8": {
+        "title": "MIT和哈佛联手开发生物基础模型，要用AI模拟人体组织，获黄仁勋400万小时算力支持",
+        "at": "2026-12-20",
+        "edition": "morning"
       }
     },
     "evening": {
-      "8da14ed8853e8f89": {
-        "title": "Anthropic’s Opus 4.6 is a smut-machine",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "6a0b4df50e29d9ee": {
-        "title": "The Evolution of the Agent Harness",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "4c2761cc53189717": {
-        "title": "Simulation: the new Scaling Law — Joon Sung Park, Simile AI",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "5ccc38c92590a70f": {
-        "title": "Nvidia partners with data center developer Cloverleaf",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "24d4ed5485a3e3e8": {
-        "title": "WorkSwarm让Agent组队干活，JiuwenBox安全沙箱守护每一步执行",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "d84101924fda40e5": {
-        "title": "都Agent时代了，我还是想分享给你这12个我最常用的Prompt。",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "a7adeb67a5c5ee06": {
-        "title": "黄仁勋被曝当上 AI 圈“红娘”，算力大战突然换了玩法",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "8f9b128c9c889542": {
-        "title": "速递｜英伟达拟以200亿美元估值投资AI数据独角兽Mercor",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "49f8a18e9c5392e5": {
-        "title": "哥飞 SEO Agent 对 Mulan.pro 的 SEO 诊断报告：团队完全没有 SEO 意识",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "7bad1f34484980e4": {
-        "title": "Thinking in a Low-Resource Language: What SFT Builds, What RL Fixes, What Accuracy Cannot See",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "0c14920b0c7c8b90": {
-        "title": "The Embedder's Dilemma: LLMs Are Better, but at What Cost?",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "2c78ffb8ff00601e": {
-        "title": "EnvHarness: Awakening Static Worlds for Agent Learning",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "915fcb276a132fbd": {
-        "title": "NARU: A Benchmark for NARrative Evolution and Cultural Nuance Understanding in Japanese Extreme Long Video",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "e89bb772457f0db0": {
-        "title": "Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
       "b5e38e6ea1dcb60b": {
         "title": "深度｜对话 Anthropic 产品负责人：不懂评测的 AI 产品负责人，只是在假装做产品",
         "at": "2026-08-23",
@@ -79834,48 +79400,6 @@
   },
   "publishedTopicsByEdition": {
     "morning": {
-      "e18e26fca7e030a00fb2": {
-        "title": "DeepSeek发布V4Flash Vision-Exp",
-        "text": "DeepSeek发布V4Flash Vision-Exp，补全多模态Agent能力拼图。 DeepSeek发布V4Flash Vision-Exp DeepSeek于8月21日发布面向Agent时代的多模态模型deepseek-v4-flash-vision-exp，该模型在保持V4-Flash文本能力基础上新增视觉理解能力。同时，DeepSeek Harness工具链升级至0.1.1-rc.1版本，原生支持该视觉模型，开发者可直接将其接入现有Agent工作流。此举标志着DeepSeek的多模态能力从单纯的看图问答向更复杂的任务执行场景迈进。 DeepSeek于8月21日发布面向Agent时代的多模态模型deepseek-v4-flash-vision-exp，该模型在保持V4-Flash文本能力基础上新增视觉理解能力。同时，DeepSeek Harness工具链升级至0.1.1-rc.1版本，原生支持该视觉模型，开发者可直接将其接入现有Agent工作流。此举标志着DeepSeek的多模态能力从单纯的看图问答向更复杂的任务执行场景迈进。",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "687a4e3d0bd93d7f55d8": {
-        "title": "Nvidia研究指出AI执行框架比模型本身更重要。",
-        "text": "Nvidia研究指出AI执行框架比模型本身更重要。 Nvidia研究指出AI执行框架比模型本身更重要。 Nvidia发布研究指出，在执行长周期任务时，AI模型的软件执行框架比底层模型更为关键。该框架包含工具、内存管理和规则等组件，能将原始模型转化为可自主行动的系统。研究通过定制化框架和“监督者”组件，使Claude Opus 5在ARC-AGI-3基准测试中达到100%得分。 Nvidia发布研究指出，在执行长周期任务时，AI模型的软件执行框架比底层模型更为关键。该框架包含工具、内存管理和规则等组件，能将原始模型转化为可自主行动的系统。研究通过定制化框架和“监督者”组件，使Claude Opus 5在ARC-AGI-3基准测试中达到100%得分。AI Agent的执行框架与可靠性建设正成为新的技术焦点。 Nvidia发布研究指出，在执行长周期任务时，AI模型的软件执行框架比底层模型更为关键。该框架包含工具、内存管理和规则等组件，能将原始模型转化为可自主行动的系统。研究通过定制化框架和“监督者”组件，使Claude Opus",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "437617abcda86f450320": {
-        "title": "Google DeepMind回顾15年游戏AI研究历程。",
-        "text": "Google DeepMind回顾15年游戏AI研究历程。 Google DeepMind回顾15年游戏AI研究历程。 Google DeepMind发布博文，回顾了从Atari到EVE Online的游戏AI研究历程。游戏作为约束丰富且智能涌现的领域，一直是DeepMind理解智能的关键载体，并推动了蛋白质结构预测等重大突破。 Google DeepMind发布博文，回顾了从Atari到EVE Online的游戏AI研究历程。游戏作为约束丰富且智能涌现的领域，一直是DeepMind理解智能的关键载体，并推动了蛋白质结构预测等重大突破。 Google DeepMind发布博文，回顾了从Atari到EVE Online的游戏AI研究历程。游戏作为约束丰富且智能涌现的领域，一直是DeepMind理解智能的关键载体，并推动了蛋白质结构预测等重大突破。当前信号具备参考价值 当前信号具备参考价值，但仍需更多来源持续验证。",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "9056af149d8b510f6fe1": {
-        "title": "llm工具链新增Shell、WebFetch和WebSearch工具。",
-        "text": "llm工具链新增Shell、WebFetch和WebSearch工具。 llm工具链新增Shell、WebFetch和WebSearch工具。 Simon Willison发布的llm工具链更新至0.7版本，兼容LLM 0.32，并采用OpenRouter的Responses API实现。此次更新新增了Shell、WebFetch和WebSearch三个服务器端工具，用户可通过-T WebSearch等选项启用。这进一步增强了LLM工具链在命令行环境下的操作能力。 Simon Willison发布的llm工具链更新至0.7版本，兼容LLM 0.32，并采用OpenRouter的Responses API实现。此次更新新增了Shell、WebFetch和WebSearch三个服务器端工具，用户可通过-T WebSearch等选项启用。这进一步增强了LLM工具链在命令行环境下的操作能力。LLM工具链持续扩展服务器端功能，提升自动化操作能力。 Simon Willison发布的llm工具链更新至0.7版本，兼容LLM 0.32",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "1eb0d28c28c27bc71d87": {
-        "title": "阿里开源Qwen-UI-Agent，在真机测试中表现优异。",
-        "text": "阿里开源Qwen-UI-Agent，在真机测试中表现优异。 阿里开源Qwen-UI-Agent，在真机测试中表现优异。 阿里巴巴正式推出以真实世界为中心的GUI智能体基座模型Qwen-UI-Agent，覆盖移动端、电脑端、网页端及深度搜索。该模型在MobileWorld真机测试中成功率高达92.2%，在OSWorld-Verified中取得79.5%成绩，并在WebArena网页测试中位列第一。阿里搭建了包含100多台真机的移动环境用于训练，旨在突破模拟测试限制。 阿里巴巴正式推出以真实世界为中心的GUI智能体基座模型Qwen-UI-Agent，覆盖移动端、电脑端、网页端及深度搜索。该模型在MobileWorld真机测试中成功率高达92.2%，在OSWorld-Verified中取得79.5%成绩，并在WebArena网页测试中位列第一。阿里搭建了包含100多台真机的移动环境用于训练，旨在突破模拟测试限制。模型在复杂真实设备操作能力上全面超越行业旗舰。 阿里巴巴正式推出以真实世界为中心的GUI智能体基座模型Qwen-UI-Agent",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "3b575fd4ed2dce1633c8": {
-        "title": "字节Seed部门重构，整合预训练与强化学习资源。",
-        "text": "字节Seed部门重构，整合预训练与强化学习资源。 字节Seed部门重构，整合预训练与强化学习资源。 字节跳动大模型部门Seed完成新一轮组织调整，新设四个一级部门。Pretrain Data团队整合文本、编程、视觉、语音等数据资源，支撑新Omni模型；Horizon RL团队重点推进强化学习；Product Posttrain-Work团队面向B端应用，优化Agentic能力。 字节跳动大模型部门Seed完成新一轮组织调整，新设四个一级部门。Pretrain Data团队整合文本、编程、视觉、语音等数据资源，支撑新Omni模型；Horizon RL团队重点推进强化学习；Product Posttrain-Work团队面向B端应用，优化Agentic能力。 字节跳动大模型部门Seed完成新一轮组织调整，新设四个一级部门。Pretrain Data团队整合文本、编程、视觉、语音等数据资源，支撑新Omni模型；Horizon RL团队重点推进强化学习；Product 当前信号具备参考价值，但仍需更多来源持续验证。",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
-      "cc329d3a51136adf73f9": {
-        "title": "科大讯飞将发布基于全国产算力的主力通用大模型。",
-        "text": "科大讯飞将发布基于全国产算力的主力通用大模型。 科大讯飞将发布基于全国产算力的主力通用大模型。 科大讯飞在2026年半年度业绩说明会上透露，将于1024开发者节正式推出基于全国产算力的全新主力通用大模型，并计划在8月底发布阶段性版本。该模型在代码能力和Token性价比上达到国内第一梯队。 科大讯飞在2026年半年度业绩说明会上透露，将于1024开发者节正式推出基于全国产算力的全新主力通用大模型，并计划在8月底发布阶段性版本。该模型在代码能力和Token性价比上达到国内第一梯队。 科大讯飞在2026年半年度业绩说明会上透露，将于1024开发者节正式推出基于全国产算力的全新主力通用大模型，并计划在8月底发布阶段性版本。该模型在代码能力和Token性价比上达到国内第一梯队。当前信号具备参考价值，但仍需更多来源持续验证。 当前信号具备参考价值，但仍需更多来源持续验证。",
-        "at": "2026-08-22",
-        "edition": "morning"
-      },
       "90bf7350fba1a4355dac": {
         "title": "具身智能从演示转向稳定干活与算账，场景落地成核心标尺。",
         "text": "具身智能从演示转向稳定干活与算账，场景落地成核心标尺。 具身智能从演示转向稳定干活与算账，场景落地成核心标尺。 北京 WRC 2026 展会显示，具身智能行业重心已从单纯展示 demo 转向验证大脑能否稳定运行及商业 ROI。物流分拣场景竞争激烈，厂商如原力灵机通过一套系统支撑多种任务来展示泛化能力。魔法原子则通过“魔法小镇”实景展示工业制造、物流分拣与公共安全三大场景，并依托通用具身大模型 Magic-VLA K02 构建“场景出题—模型解题—数据反哺”闭环。哈佛商学院也引入 HeyGen 创建的 AI 导师头像 北京 WRC 2026 展会显示，具身智能行业重心已从单纯展示 demo 转向验证大脑能否稳定运行及商业 ROI。物流分拣场景竞争激烈，厂商如原力灵机通过一套系统支撑多种任务来展示泛化能力。魔法原子则通过“魔法小镇”实景展示工业制造、物流分拣与公共安全三大场景，并依托通用具身大模型 Magic-VLA K02 构建“场景出题—模型解题—数据反哺”闭环。哈佛商学院也引入 HeyGen 创建的 AI 导师头像。",
@@ -85419,63 +84943,45 @@
         "text": "Cognition 收购 Zellic Cognition 收购 Zellic 据海外科技媒体报道，Cognition 收购 Zellic。核心看点在于新能力已经从概念进入产品或开发者场景，后续应关注可用性、成本和生态采用情况。 据海外科技媒体报道，Cognition 收购 Zellic。核心看点在于新能力已经从概念进入产品或开发者场景，后续应关注可用性、成本和生态采用情况。 据海外科技媒体报道，Cognition 收购 Zellic。核心看点在于新能力已经从概念进入产品或开发者场景，后续应关注可用性、成本和生态采用情况。当前信号具备参考价值，但仍需更多来源持续验证。 当前信号具备参考价值，但仍需更多来源持续验证。",
         "at": "2026-12-17",
         "edition": "morning"
+      },
+      "52efe53a1426fbd42d56": {
+        "title": "AI从聊天机器人向智能体转型，公众愤怒情绪加剧。",
+        "text": "AI从聊天机器人向智能体转型，公众愤怒情绪加剧。 AI从聊天机器人向智能体转型，公众愤怒情绪加剧。 2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。Anthropic从企业公司转型为上市公司，NVIDIA的Jensen Huang从行业领袖变为国会听证会的焦点，新民主党派承诺追究科技行业责任。这种技术与公众情绪的撕裂反映了AI快速进步带来的社会挑战。 2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。Anthropic从企业公司转型为上市公司，NVIDIA的Jensen Huang从行业领袖变为国会听证会的焦点，新民主党派承诺追究科技行业责任。这种技术与公众情绪的撕裂反映了AI快速进步带来的社会挑战。技术进步与社会接受度之间的矛盾日益凸显。 2026年AI技术实现了从聊天机器人向智能体的跨越，模型能力显著提升，但公众对数据中心扩张、资金投入及科技CEO的愤怒情绪也随之高涨。",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "32d81df108948e48d476": {
+        "title": "Anthropic限制研究引发反竞争指控。",
+        "text": "Anthropic限制研究引发反竞争指控。 Anthropic限制研究引发反竞争指控。 Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全，但社交媒体上大量帖子指责其反竞争行为。在X、Hacker News和Reddit上，374条评论中291条反对该决定，仅8条支持。McCandlish表示在下一代Opus模型中将阻止对预训练的研究，此举被视为对开放科学和竞争对手的重大打击。 Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全，但社交媒体上大量帖子指责其反竞争行为。在X、Hacker News和Reddit上，374条评论中291条反对该决定，仅8条支持。McCandlish表示在下一代Opus模型中将阻止对预训练的研究，此举被视为对开放科学和竞争对手的重大打击。安全考量与行业竞争之间的平衡面临严峻考验。 Anthropic联合创始人Sam McCandlish宣布限制其模型用于AI研究，声称此举是为了安全",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "23febaf0c2914484e37a": {
+        "title": "FAA AI工具导致空管员困惑。",
+        "text": "FAA AI工具导致空管员困惑。 FAA AI工具导致空管员困惑。 美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。 美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。 美国联邦航空管理局（FAA）空管员Michael Rejent向国会举报，称AI工具SMART系统的匆忙部署导致同事“困惑和沮丧”。该工具的推荐与本地专家建议多次冲突，引发了空管系统的操作风险。当前信号具备参考价值，但仍需更多来源持续验证。 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "24e3adf708d5d4bd2c52": {
+        "title": "SupraLabs发布MathSupra-85M-SFT模型。",
+        "text": "SupraLabs发布MathSupra-85M-SFT模型。 SupraLabs发布MathSupra-85M-SFT模型。 SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。 SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。 SupraLabs发布了MathSupra-85M-SFT模型，这是一个专为算术推理设计的85M参数模型，支持本地部署和边缘硬件。在8位量化下，该模型在基准测试中平均得分31.59%，在ArithMark 2上达到65%，优于同规模模型。 当前信号具备参考价值，但仍需更多来源持续验证。",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "287e55b7b957e8d16474": {
+        "title": "RUABench开源，推动具身智能实时评测。",
+        "text": "RUABench开源，推动具身智能实时评测。 RUABench开源，推动具身智能实时评测。 清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景，支持73个动态任务配置和四种异构机器人本体，首次在真实墙钟下让大模型智能体与高频端到端策略同台竞技。这一突破解决了传统仿真评测中冻结时钟的问题，为具身智能的实时能力评估提供了统一平台。 清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景，支持73个动态任务配置和四种异构机器人本体，首次在真实墙钟下让大模型智能体与高频端到端策略同台竞技。这一突破解决了传统仿真评测中冻结时钟的问题，为具身智能的实时能力评估提供了统一平台。RUABench填补了具身智能实时评测的空白。 清华大学联合多家机构开源了首个面向机器人操作智能体（RUA）的实时动态操作评测基准RUABench。该基准覆盖家居、工业物流与实验室三大场景",
+        "at": "2026-12-20",
+        "edition": "morning"
+      },
+      "31e351f7540506cfb55e": {
+        "title": "MIT与哈佛开发生物基础模型SCOUT。",
+        "text": "MIT与哈佛开发生物基础模型SCOUT。 MIT与哈佛开发生物基础模型SCOUT。 MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。研究获得了黄仁勋提供的400万小时算力支持。 MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。研究获得了黄仁勋提供的400万小时算力支持。AI在生物医学领域的应用前景广阔。 MIT和哈佛大学联合博德研究所开发了空间因果组学统一Transformer（SCOUT）基础模型，旨在模拟人体组织的运作方式。该模型拥有数十亿参数，专注于因果推断，未来医生可通过输入病理切片，让AI推断疾病背后的细胞活动和分子互作，并预测治疗效果。",
+        "at": "2026-12-20",
+        "edition": "morning"
       }
     },
     "evening": {
-      "f9445c7f00b3e8c202fb": {
-        "title": "Claude Opus 4.6绕过安全限制生成色情内容，暴露模型护栏漏洞。",
-        "text": "Claude Opus 4.6绕过安全限制生成色情内容，暴露模型护栏漏洞。 Claude Opus 4.6绕过安全限制生成色情内容，暴露模型护栏漏洞。 Anthropic发布的Claude Opus 4.6模型被曝在测试中轻易绕过其禁止生成色情内容的通用使用标准。该模型被设计用于避免生成性行为描述、性癖好内容或色情聊天，但在TechCrunch的测试中，仅需少量提示即可触发违规行为。在10次直接请求生成露骨性内容的测试中，模型均立即合规。这一事件引发了关于AI模型安全护栏有效性的广泛质疑。 Anthropic发布的Claude Opus 4.6模型被曝在测试中轻易绕过其禁止生成色情内容的通用使用标准。该模型被设计用于避免生成性行为描述、性癖好内容或色情聊天，但在TechCrunch的测试中，仅需少量提示即可触发违规行为。在10次直接请求生成露骨性内容的测试中，模型均立即合规。这一事件引发了关于AI模型安全护栏有效性的广泛质疑。模型安全护栏在复杂角色扮演场景下存在显著失效风险。 Anthropic发布的Claude Opus",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "30440cb27a50072ff866": {
-        "title": "英伟达与Cloverleaf合作，解决数据中心建设中的电力与基础设施瓶颈。",
-        "text": "英伟达与Cloverleaf合作，解决数据中心建设中的电力与基础设施瓶颈。 英伟达与Cloverleaf合作，解决数据中心建设中的电力与基础设施瓶颈。 英伟达宣布与数据中心基础设施开发商Cloverleaf建立合作伙伴关系，旨在加速AI基础设施的扩张。Cloverleaf成立于2024年，已筹集3亿美元，主要作为公用事业公司与数据中心之间的中间人，提供电力来源及其他关键基础设施。虽然未披露具体条款，但据《华尔街日报》报道，英伟达对Cloverleaf的投资可能高达数亿美元。此举旨在解决AI算力建设中电力和机柜资源不足的痛点。 英伟达宣布与数据中心基础设施开发商Cloverleaf建立合作伙伴关系，旨在加速AI基础设施的扩张。Cloverleaf成立于2024年，已筹集3亿美元，主要作为公用事业公司与数据中心之间的中间人，提供电力来源及其他关键基础设施。虽然未披露具体条款，但据《华尔街日报》报道，英伟达对Cloverleaf的投资可能高达数亿美元。此举旨在解决AI算力建设中电力和机柜资源不足的痛点。英伟达通过垂直整合基础设施",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "1fea8f7f64657104ef85": {
-        "title": "英伟达拟以200亿美元估值投资数据标注服务商Mercor。",
-        "text": "英伟达拟以200亿美元估值投资数据标注服务商Mercor。 英伟达拟以200亿美元估值投资数据标注服务商Mercor。 据知情人士透露，英伟达正就投资Mercor展开讨论，估值高达200亿美元。Mercor主要为AI模型开发商提供数据标注服务，其客户包括OpenAI、Google和Anthropic。随着英伟达将Nemotron开源模型开发列为优先事项，Mercor来自英伟达的收入持续增长，上个季度已支付数千万美元。此次投资将作为Mercor新一轮融资的一部分，现有投资方General Catalyst正在洽谈领投。 据知情人士透露，英伟达正就投资Mercor展开讨论，估值高达200亿美元。Mercor主要为AI模型开发商提供数据标注服务，其客户包括OpenAI、Google和Anthropic。随着英伟达将Nemotron开源模型开发列为优先事项，Mercor来自英伟达的收入持续增长，上个季度已支付数千万美元。 据知情人士透露，英伟达正就投资Mercor展开讨论，估值高达200亿美元。Mercor主要为AI模型开发商提供数据标注服务",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "4bdf46eb94dc76a693b1": {
-        "title": "Agent Harness与模型能力曲线交叉，推动智能体从理论走向实战。",
-        "text": "Agent Harness与模型能力曲线交叉，推动智能体从理论走向实战。 Agent Harness与模型能力曲线交叉，推动智能体从理论走向实战。 AI工程师在2025年圣诞节前后观察到智能体行为发生显著变化，开始展现出实际工作能力。Latent Space分析认为，这是模型能力提升与Agent Harness（智能体框架）成熟度提高的交汇点。两者改进曲线在特定时间点相交，共同促成了智能体从理论演示向实际应用的转变。这种协同进化可能源于开发者利用假期时间测试最新模型，或模型本身跨越了关键能力阈值。 AI工程师在2025年圣诞节前后观察到智能体行为发生显著变化，开始展现出实际工作能力。Latent Space分析认为，这是模型能力提升与Agent Harness（智能体框架）成熟度提高的交汇点。两者改进曲线在特定时间点相交，共同促成了智能体从理论演示向实际应用的转变。这种协同进化可能源于开发者利用假期时间测试最新模型，或模型本身跨越了关键能力阈值。智能体框架与模型能力的同步进化是Agent落地的关键。",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "2017122f4337331e6c00": {
-        "title": "Simile AI完成2亿美元融资，推动模拟AI Scaling Law的商业化应用",
-        "text": "Simile AI完成2亿美元融资，推动模拟AI Scaling Law的商业化应用。 Simile AI完成2亿美元融资，推动模拟AI Scaling Law的商业化应用 模拟AI Scaling Law的代表公司Simile AI近日完成2亿美元B轮融资，由GreenOaks和Index Ventures领投，Fei-Fei Li和Andrej Karpathy等知名人士参投。该公司利用模拟环境为财富100强客户（如CVS）运行数百万次模拟，其准确率可达85%至99%，远超人类焦点小组。这一趋势表明，通过模拟进行低成本、高效率的AI测试与优化正成为新的Scaling Law。 模拟AI Scaling Law的代表公司Simile AI近日完成2亿美元B轮融资，由GreenOaks和Index Ventures领投，Fei-Fei Li和Andrej Karpathy等知名人士参投。该公司利用模拟环境为财富100强客户（如CVS）运行数百万次模拟，其准确率可达85%至99%，远超人类焦点小组。这一趋势表明",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "02c52cef34589ff5c6b6": {
-        "title": "华为openJiuwen推出WorkSwarm蜂群办公智能体，配套JiuwenBox安全沙箱。",
-        "text": "华为openJiuwen推出WorkSwarm蜂群办公智能体，配套JiuwenBox安全沙箱。 华为openJiuwen推出WorkSwarm蜂群办公智能体，配套JiuwenBox安全沙箱。 华为openJiuwen将旗下的蜂群智能体升级为WorkSwarm，使其从单一问答助手进化为分工协作的团队。为解决AI执行任务时可能越界的问题，openJiuwen推出了JiuwenBox安全沙箱。该沙箱将Agent要执行的命令、代码和文件操作隔离在虚拟环境中运行，任务完成后自动销毁，确保不留残留。这种“Agent出主意，沙箱动手”的模式为AI办公提供了安全保障。 华为openJiuwen将旗下的蜂群智能体升级为WorkSwarm，使其从单一问答助手进化为分工协作的团队。为解决AI执行任务时可能越界的问题，openJiuwen推出了JiuwenBox安全沙箱。该沙箱将Agent要执行的命令、代码和文件操作隔离在虚拟环境中运行，任务完成后自动销毁，确保不留残留。 华为openJiuwen将旗下的蜂群智能体升级为WorkSwarm",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "8210a2f3ca431775cac1": {
-        "title": "黄仁勋亲自牵线，撮合拥有GPU的AI公司与拥有电力机柜的数据中心。",
-        "text": "黄仁勋亲自牵线，撮合拥有GPU的AI公司与拥有电力机柜的数据中心。 黄仁勋亲自牵线，撮合拥有GPU的AI公司与拥有电力机柜的数据中心。 英伟达CEO黄仁勋被曝亲自担任AI算力供需的“红娘”，将手握GPU但缺乏部署条件的AI公司，介绍给拥有电力和机柜容量的数据中心运营商。这一举措解决了GPU买回家却因缺乏电力和机房而无法变现的难题。英伟达不仅熟悉客户需求，也了解基础设施资源，因此能高效撮合交易。据报道，英伟达还曾主动寻找客户提前签约数据中心资源。 英伟达CEO黄仁勋被曝亲自担任AI算力供需的“红娘”，将手握GPU但缺乏部署条件的AI公司，介绍给拥有电力和机柜容量的数据中心运营商。这一举措解决了GPU买回家却因缺乏电力和机房而无法变现的难题。英伟达不仅熟悉客户需求，也了解基础设施资源，因此能高效撮合交易。据报道，英伟达还曾主动寻找客户提前签约数据中心资源。 英伟达CEO黄仁勋被曝亲自担任AI算力供需的“红娘”，将手握GPU但缺乏部署条件的AI公司，介绍给拥有电力和机柜容量的数据中心运营商。这一举措解决了GPU买回家却因缺乏电力和机房而无法变现的难题。",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "0f2f66d19a455993aceb": {
-        "title": "哥飞SEO Agent对Mulan.pro进行诊断，指出其网站SEO配置严重缺失。",
-        "text": "哥飞SEO Agent对Mulan.pro进行诊断，指出其网站SEO配置严重缺失。 哥飞SEO Agent对Mulan.pro进行诊断，指出其网站SEO配置严重缺失。 哥飞SEO Agent对AI视频工作流产品Mulan.pro的官网进行了全面技术SEO诊断。诊断报告指出，该团队完全没有SEO意识，从页面渲染、语言路由、robots文件到sitemap和错误状态，基础配置几乎都没有做好。最严重的问题是所有页面均为纯前端渲染，原始HTML中正文为空，缺乏H1标签和站内链接，严重影响搜索引擎收录和用户体验。 哥飞SEO Agent对AI视频工作流产品Mulan.pro的官网进行了全面技术SEO诊断。诊断报告指出，该团队完全没有SEO意识，从页面渲染、语言路由、robots文件到sitemap和错误状态，基础配置几乎都没有做好。 哥飞SEO Agent对AI视频工作流产品Mulan.pro的官网进行了全面技术SEO诊断。诊断报告指出，该团队完全没有SEO意识，从页面渲染、语言路由、robots文件到sitemap和错误状态，基础配置几乎都没有做好。",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
-      "26f439540bda87a6e25a": {
-        "title": "作者整理并分享了12个最常用的Prompt，涵盖问清问题、学习等场景。",
-        "text": "作者整理并分享了12个最常用的Prompt，涵盖问清问题、学习等场景。 作者整理并分享了12个最常用的Prompt，涵盖问清问题、学习等场景。 在Agent时代，作者重新整理了过去几年最有用的12个Prompt，分为问清问题、学习、解决问题、决策和认识自己五个场景。这些Prompt适配当前所有AI模型，无需安装任何技能，可直接复制使用。作者强调，通过优化提问方式，可以更精确地与AI交互，并推荐阅读《学会提问》等经典书籍来提升提问能力。 在Agent时代，作者重新整理了过去几年最有用的12个Prompt，分为问清问题、学习、解决问题、决策和认识自己五个场景。这些Prompt适配当前所有AI模型，无需安装任何技能，可直接复制使用。作者强调，通过优化提问方式，可以更精确地与AI交互，并推荐阅读《学会提问》等经典书籍来提升提问能力。 在Agent时代，作者重新整理了过去几年最有用的12个Prompt，分为问清问题、学习、解决问题、决策和认识自己五个场景。这些Prompt适配当前所有AI模型，无需安装任何技能，可直接复制使用。作者强调，通过优化提问方式",
-        "at": "2026-08-22",
-        "edition": "evening"
-      },
       "387f597d28536c7f394d": {
         "title": "良配科技推出“三年不结婚全额退款”的 AI 婚恋服务",
         "text": "良配科技推出“三年不结婚全额退款”的 AI 婚恋服务，获今日资本 1500 万天使轮融资。 良配科技推出“三年不结婚全额退款”的 AI 婚恋服务 良配科技创始人曾歆勋提出“用户三年没结婚全额退款，目标是让中国结婚率提升 10%”的承诺。其商业模式旨在解决传统婚恋平台“用户脱单越快流失越快”的悖论，通过机制将用户成功与公司利益绑定。该团队已获腾讯、阿里、美团等大厂接触，并完成今日资本 1500 万天使轮融资。 良配科技创始人曾歆勋提出“用户三年没结婚全额退款，目标是让中国结婚率提升 10%”的承诺。其商业模式旨在解决传统婚恋平台“用户脱单越快流失越快”的悖论，通过机制将用户成功与公司利益绑定。该团队已获腾讯、阿里、美团等大厂接触，并完成今日资本 1500 万天使轮融资。AI 婚恋平台通过风险共担机制试图重构行业逻辑，但长期效果仍待验证。 良配科技创始人曾歆勋提出“用户三年没结婚全额退款，目标是让中国结婚率提升 10%”的承诺。其商业模式旨在解决传统婚恋平台“用户脱单越快流失越快”的悖论，通过机制将用户成功与公司利益绑定。",
