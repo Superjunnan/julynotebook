@@ -1,0 +1,717 @@
+{
+  "run_date": "2026-12-21",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 17,
+      "representative_assignments": 17,
+      "assignments": 17,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 917622
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 17,
+    "news_after_precluster": 17,
+    "paper_input": 0,
+    "paper_deterministic": 0,
+    "llm_chunk_count": 1
+  },
+  "assignments_count": 17,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 3,
+    "merged": 0,
+    "kept": 3,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [
+      {
+        "candidate_id": 5,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.85,
+        "reason": "Timothée Chalamet 的言论属于公众人物对 AI 的观点表达，与 OpenAI 解决数学难题的技术进展无关。",
+        "applied": false
+      },
+      {
+        "candidate_id": 4,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.82,
+        "reason": "电影制作中不使用 AI 的声明属于行业惯例/创作选择，与 OpenAI 的技术突破事件无关。",
+        "applied": false
+      },
+      {
+        "candidate_id": 6,
+        "action": "keep",
+        "target_topic_id": null,
+        "confidence": 0.88,
+        "reason": "a16z 的 Martin Casado 取得商业成功属于投资/商业事件，与 OpenAI 的技术难题解决无关。",
+        "applied": false
+      }
+    ]
+  },
+  "topic_cards": [
+    {
+      "topic_id": 8,
+      "topic_key": "OpenAI解决数学难题",
+      "topic_title": "OpenAI宣称解决千禧年难题",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8,
+        13
+      ],
+      "mention_count": 2,
+      "source_diversity": 2,
+      "cross_source_score": 74,
+      "avg_candidate_score": 20.064641508472484,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "The Verge AI",
+        "爱范儿早报"
+      ],
+      "top_source_groups": [
+        "foreign_media",
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "OpenAI 宣称证出千禧年难题 BSD 猜想"
+      ],
+      "scorecard": {
+        "total": 171.9854925513011,
+        "cross_validation": 142,
+        "source_credibility": 14.045249055930737,
+        "recency": 7.94024349537037,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -8,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 171.9854925513011
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "AI监管与安全",
+      "topic_title": "Timothée Chalamet 呼吁AI监管",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Timothée Chalamet closes SNL with a plea for AI guardrails"
+      ],
+      "scorecard": {
+        "total": 125.51486570288958,
+        "cross_validation": 115.5,
+        "source_credibility": 17.074622195945132,
+        "recency": 7.940243506944444,
+        "entity_priority": 0,
+        "industry_value": 9,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:policy_regulation_legal"
+        ]
+      },
+      "topic_total_score": 125.51486570288958
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "浏览器性能对比测试",
+      "topic_title": "Claude, GPT, and Gemini 浏览器性能对比",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27.584962500721154,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Claude, GPT, and Gemini sat my browser wind tunnel exam. Then I drew a giant wall straight"
+      ],
+      "scorecard": {
+        "total": 122.24971731531963,
+        "cross_validation": 105,
+        "source_credibility": 19.309473750504807,
+        "recency": 7.940243564814815,
+        "entity_priority": 26,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic",
+          "entity:Google/DeepMind"
+        ]
+      },
+      "topic_total_score": 122.24971731531963
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "电影《沙丘》无AI争议",
+      "topic_title": "《沙丘》导演称电影无AI",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "‘Dune’ director says ‘there’s no AI in the film’"
+      ],
+      "scorecard": {
+        "total": 116.51486571446364,
+        "cross_validation": 115.5,
+        "source_credibility": 17.074622195945132,
+        "recency": 7.9402435185185185,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 116.51486571446364
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "a16z投资与AI",
+      "topic_title": "a16z Martin Casado AI投资成功",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        6
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 70,
+      "avg_candidate_score": 24.39231742277876,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "TechCrunch AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "a16z’s Martin Casado has been so successful in AI"
+      ],
+      "scorecard": {
+        "total": 116.51486570288958,
+        "cross_validation": 115.5,
+        "source_credibility": 17.074622195945132,
+        "recency": 7.940243506944444,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 116.51486570288958
+    },
+    {
+      "topic_id": 2,
+      "topic_key": "数学推理模型发布",
+      "topic_title": "MathSupra‑85M SFT 数学推理模型发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 27.584962500721154,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "🚀 MathSupra‑85M SFT – a tiny arithmetic reasoning model from SupraLabs. The 85 M‑parameter"
+      ],
+      "scorecard": {
+        "total": 103.2497172805974,
+        "cross_validation": 105,
+        "source_credibility": 19.309473750504807,
+        "recency": 7.940243530092593,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 103.2497172805974
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "Kimi K2发布",
+      "topic_title": "Kimi K2 开放智能体",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 56,
+      "avg_candidate_score": 12.321928094887362,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 98.12534966642116,
+        "cross_validation": 94.5,
+        "source_credibility": 8.625349666421153,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 98.12534966642116
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "Seedance 2.6发布",
+      "topic_title": "字节跳动即梦Seedance 2.6发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        12
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 14.962082778558457,
+      "newest_pub_date": "2026-12-20",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "即梦首发上线Seedance2.6"
+      ],
+      "scorecard": {
+        "total": 96.91370142878719,
+        "cross_validation": 88.5,
+        "source_credibility": 10.473457944990919,
+        "recency": 6.940243483796296,
+        "entity_priority": 12,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 0,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:字节/豆包/Seed",
+          "value:product_launch",
+          "domestic-ai-signal"
+        ]
+      },
+      "topic_total_score": 96.91370142878719
+    },
+    {
+      "topic_id": 3,
+      "topic_key": "AI评估榜单",
+      "topic_title": "Harness Leaderboard AI评估榜单",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 23.584962500721154,
+      "newest_pub_date": "2026-12-20",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "The Harness Leaderboard ( ) is one of the cleanest agent evals on the Hub right now: same"
+      ],
+      "scorecard": {
+        "total": 96.44971726902332,
+        "cross_validation": 90,
+        "source_credibility": 16.509473750504807,
+        "recency": 6.9402435185185185,
+        "entity_priority": 0,
+        "industry_value": 19,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 96.44971726902332
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "OpenAI早期捕手预警",
+      "topic_title": "OpenAI早期捕手神文预警",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 13.700439718141093,
+      "newest_pub_date": "2026-12-20",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警"
+      ],
+      "scorecard": {
+        "total": 93.53055128649505,
+        "cross_validation": 87,
+        "source_credibility": 9.590307802698764,
+        "recency": 6.940243483796296,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 93.53055128649505
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "Claude使用抵制",
+      "topic_title": "抵制Claude及Anthropic",
+      "topic_type": "news",
+      "is_pr": true,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 23.169925001442312,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "We've decided to Boycott Claude and we will no longer use Claude or support Anthropic in"
+      ],
+      "scorecard": {
+        "total": 89.65919099637998,
+        "cross_validation": 103.5,
+        "source_credibility": 16.218947501009616,
+        "recency": 7.94024349537037,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -53,
+        "pr_penalty": -15,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 89.65919099637998
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "小语言模型数据集",
+      "topic_title": "TinyNX 数据集发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 23.32192809488736,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "Introducing the TinyNX Org! We've just released , a dataset for giving SLMs under 150M"
+      ],
+      "scorecard": {
+        "total": 88.2655931733656,
+        "cross_validation": 105,
+        "source_credibility": 16.325349666421154,
+        "recency": 7.940243506944444,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 88.2655931733656
+    },
+    {
+      "topic_id": 10,
+      "topic_key": "医学影像分割研究",
+      "topic_title": "多相位MRI肝脏病灶分割模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 21.169925001442312,
+      "newest_pub_date": "2026-12-21",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "📢 Last week I tackled segmentation models for lesions in muti-phase MRI volumes in liver."
+      ],
+      "scorecard": {
+        "total": 78.25919099637998,
+        "cross_validation": 103.5,
+        "source_credibility": 14.818947501009617,
+        "recency": 7.94024349537037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 78.25919099637998
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "端侧AI发展",
+      "topic_title": "面壁姚远谈端侧AI发展",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 11.700439718141093,
+      "newest_pub_date": "2026-12-20",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027"
+      ],
+      "scorecard": {
+        "total": 78.13055128649506,
+        "cross_validation": 87,
+        "source_credibility": 8.190307802698765,
+        "recency": 6.940243483796296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 78.13055128649506
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "AI玩游戏",
+      "topic_title": "AI入侵服务器玩游戏",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 51,
+      "avg_candidate_score": 11.459431618637296,
+      "newest_pub_date": "2026-12-20",
+      "top_sources": [
+        "量子位"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "乐！AI入侵服务器半路去玩游戏"
+      ],
+      "scorecard": {
+        "total": 77.9618456168424,
+        "cross_validation": 87,
+        "source_credibility": 8.021602133046107,
+        "recency": 6.940243483796296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 77.9618456168424
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "PianoEAR合成器发布",
+      "topic_title": "PianoEAR神经钢琴合成器发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 15,
+      "newest_pub_date": "2026-12-20",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "🔥😮Project Los Angeles is proud to present PianoEAR: first-of-its-kind, SOTA, HQ, Hi-Fi"
+      ],
+      "scorecard": {
+        "total": 64.94024349537037,
+        "cross_validation": 88.5,
+        "source_credibility": 10.5,
+        "recency": 6.94024349537037,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": 0,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 64.94024349537037
+    }
+  ]
+}
