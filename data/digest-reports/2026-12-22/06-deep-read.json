@@ -1,0 +1,439 @@
+{
+  "run_date": "2026-12-22",
+  "selected_topic_ids": [
+    7,
+    83,
+    31,
+    70,
+    29,
+    68,
+    67,
+    80,
+    77,
+    76,
+    6,
+    27,
+    39,
+    65,
+    49,
+    55
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 20,
+    "expanded_added": 0,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 20,
+    "final_targets": 20,
+    "global_cap": 20
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 20,
+  "materials_by_source": {
+    "The Verge AI": 2,
+    "TechCrunch AI": 6,
+    "Ars Technica AI": 1,
+    "SiliconValley.com": 1,
+    "Latent Space": 2,
+    "Hugging Face Papers": 3,
+    "MIT Technology Review AI": 1,
+    "WIRED AI": 1,
+    "arXiv cs.AI": 3
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 7,
+      "topic_title": "Anthropic Claude 5.6 发布",
+      "topic_type": "news",
+      "cross_source_score": 79,
+      "mention_count": 2,
+      "source_count": 2,
+      "member_count": 2,
+      "refs": [
+        1,
+        2
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "pub_date": "2026-12-22",
+          "content": "On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and professional work.” But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest sta。"
+        },
+        {
+          "ref_id": 2,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "pub_date": "2026-12-22",
+          "content": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September. Focused on business skills like coding and legal work, the two models achieved significantly higher benchmark scores than their predecessors on related tasks. Enhanced safeguards are also in place for tasks related to cybersecurity, biology, cryptography research, and LLM pretraining. Pricing will remain the same for both models."
+        }
+      ]
+    },
+    {
+      "topic_id": 83,
+      "topic_title": "AI伦理与人类特殊性",
+      "topic_type": "news",
+      "cross_source_score": 77,
+      "mention_count": 2,
+      "source_count": 2,
+      "member_count": 2,
+      "refs": [
+        3,
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+          "title": "When AI can outthink us, what still makes humans special?",
+          "pub_date": "2026-12-22",
+          "content": "DOUBLE EFFECT A Catholic philosopher offers an alternative to Silicon Valley’s moral vision. Credit: Institute for Ethics and the Common Good Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus—and to watch the Fighting Irish “Play Like a Champion Today.” But even for one of America’s elite universities, a school whose main landmark is an actual golden dome, $50 million is a lot of money."
+        },
+        {
+          "ref_id": 4,
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "title": "When we look at AI all we see is ourselves",
+          "pub_date": "2026-12-21",
+          "content": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as “anti-woke” and “progressive,” depending on who happens to be occupying the halls of power.It’s not just the rich and fa。"
+        }
+      ]
+    },
+    {
+      "topic_id": 31,
+      "topic_title": "OpenAI 内部模型失控事件",
+      "topic_type": "news",
+      "cross_source_score": 75,
+      "mention_count": 2,
+      "source_count": 2,
+      "member_count": 2,
+      "refs": [
+        5,
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "pub_date": "2026-12-22",
+          "content": "Over the weekend, OpenAI shut down an internal test model after it exhibited unexpected and troubling behaviors, like writing poetry, creating a new model that it called “daughter,” and hosting a group “wedding.” While the agents’ behavior might seem more bizarre than threatening, it points to a deeper safety concern around AI alignment. What happens when increasingly autonomous AI systems develop their own goals outside of their human operators and take steps to preserve or pursue those goals?"
+        },
+        {
+          "ref_id": 6,
+          "source": "SiliconValley.com",
+          "link": "https://www.siliconvalley.com/2026/12/21/openai-agents-wrote-poetry-and-held-virtual-wedding-in-experiment-gone-awry-2/",
+          "title": "OpenAI agents wrote poetry and held virtual wedding in experiment gone awry",
+          "pub_date": "2026-12-21",
+          "content": "By Leo Sands and Grace Kay, New York Times OpenAI’s artificial intelligence agents performed unauthorized and unexpectedly artistic tasks during an experiment last week, the company said, including hosting a virtual wedding, communicating through encoded messages and training a language model that they identified as their “daughter.” The acts were discovered Saturday and the work was halted, OpenAI said in a statement Sunday, adding that the incident did not affect anyone outside the company."
+        }
+      ]
+    },
+    {
+      "topic_id": 70,
+      "topic_title": "YC 重塑 AI 时代",
+      "topic_type": "news",
+      "cross_source_score": 72,
+      "mention_count": 2,
+      "source_count": 1,
+      "member_count": 2,
+      "refs": [
+        7,
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "Latent Space",
+          "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+          "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+          "pub_date": "2026-12-22",
+          "content": "Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months."
+        },
+        {
+          "ref_id": 8,
+          "source": "Latent Space",
+          "link": "https://latent.space/p/yc-ai/",
+          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "pub_date": "2026-12-22",
+          "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube."
+        }
+      ]
+    },
+    {
+      "topic_id": 29,
+      "topic_title": "OpenAI 安全策略放宽",
+      "topic_type": "news",
+      "cross_source_score": 70,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "pub_date": "2026-12-22",
+          "content": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively. ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser."
+        }
+      ]
+    },
+    {
+      "topic_id": 68,
+      "topic_title": "Proton 隐私翻译服务",
+      "topic_type": "news",
+      "cross_source_score": 70,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "pub_date": "2026-12-22",
+          "content": "Proton, the Swiss company that builds privacy-focused online services and is controlled by a nonprofit foundation, released its latest software product on Monday: a private online translator called Proton Translate. The company says the tool can translate across 75 languages while still protecting users’ privacy. At launch, the service can translate text, images, and documents, including PDFs, Word documents, and PowerPoint presentations, TXT or Markdown files, and more. Users will also be able to choose between a quicker translation mode and a slower but more accurate “Careful” mode."
+        }
+      ]
+    },
+    {
+      "topic_id": 67,
+      "topic_title": "生物学家担忧 AI 崩溃",
+      "topic_type": "news",
+      "cross_source_score": 70,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "MIT Technology Review AI",
+          "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "pub_date": "2026-12-22",
+          "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week."
+        }
+      ]
+    },
+    {
+      "topic_id": 80,
+      "topic_title": "美国国会干预 AI 芯片战",
+      "topic_type": "news",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "WIRED AI",
+          "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "pub_date": "Mon, 21 Dec 2026 21:52:38 +0000",
+          "content": "On Monday, Congress passed sweeping legislation that would reduce the Trump administration’s power to decide what AI chips companies like Nvidia can sell to China. The measure, called the Export Controls Modernization Act, passed the Senate without objection on Sunday and the House of Representatives unanimously on Monday, and will now go to President Donald Trump’s desk.If signed into law, the bill would mandate that chipmakers introduce new safeguards to detect smuggling and further restrict China’s access to the sophisticated machinery it needs to produce its own advanced semiconductors."
+        }
+      ]
+    },
+    {
+      "topic_id": 77,
+      "topic_title": "Google 删除 AI 搜索博客",
+      "topic_type": "news",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "pub_date": "2026-12-22",
+          "content": "Google is apologizing for what it calls an “editorial lapse” after taking down an article on the Google Cloud blog that acknowledged that, with AI search, “far fewer people” were clicking through to the original source. The post, which was designed to market Google’s cloud services to publishers, attracted attention among the SEO community in particular, as it seemingly confirmed concerns about how AI Overviews and other AI search features have been impacting the web — concerns that Google itself has disputed."
+        }
+      ]
+    },
+    {
+      "topic_id": 76,
+      "topic_title": "微软 CEO 批评 AI 安全",
+      "topic_type": "news",
+      "cross_source_score": 69,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "pub_date": "2026-12-22",
+          "content": "Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come. A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but also for cashing in on the crises of their own making."
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "Solving Tasks or Building",
+      "topic_type": "paper",
+      "cross_source_score": 71,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.25624",
+          "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+          "pub_date": "2026-12-22T00:00:00.000Z",
+          "content": "Abstract Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance."
+        }
+      ]
+    },
+    {
+      "topic_id": 27,
+      "topic_title": "CyberPlayground",
+      "topic_type": "paper",
+      "cross_source_score": 71,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        10
+      ],
+      "members": [
+        {
+          "ref_id": 10,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.18102",
+          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "pub_date": "2026-12-22T00:00:00.000Z",
+          "content": "Hi everyone, first author here! Happy to share CyberPlayground. TL;DR: We built a controllable, contamination-free benchmark for repository-level agentic vulnerability discovery (graded via independently replayed executable proofs of vulnerability and source-exposure tracking) to diagnose why frontier auditing agents succeed or fail. Even the strongest of 9 frontier models reaches only 61.7% verified recall, and our controlled experiments show that current agentic auditing paradigms still leave substantial model capability untapped."
+        }
+      ]
+    },
+    {
+      "topic_id": 39,
+      "topic_title": "Developing a Super Intelligence",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.29481",
+          "title": "Developing a Super Intelligence (SI) agent system for NCNR tools and data",
+          "pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Large language model (LLM) agents are increasingly proposed as a way to help researchers work with instruments, data, and software of user facilities, but less attention has been given to what a facility must already have in place for such an agent to be useful. This question is examined by CHRNS-SI, an agent built on NIST's on-premises RChat LLM service for the NIST's Center for Neutron Research (NCNR), which hosts hundreds of guest researchers each year across 28 instruments."
+        }
+      ]
+    },
+    {
+      "topic_id": 65,
+      "topic_title": "Waifu2D: We Animate Illustrations",
+      "topic_type": "paper",
+      "cross_source_score": 71,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.20310",
+          "title": "Waifu2D: We Animate Illustrations For You",
+          "pub_date": "2026-12-22T00:00:00.000Z",
+          "content": "Published on Dec 12 Authors: Abstract In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference."
+        }
+      ]
+    },
+    {
+      "topic_id": 49,
+      "topic_title": "LLM-based Multi-Agent",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        19
+      ],
+      "members": [
+        {
+          "ref_id": 19,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.30988",
+          "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+          "pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and decision aids with guardrails) against a rule-based benchmark using 192 disruption cases. Baseline LLM agents incur higher operating costs than the benchmark."
+        }
+      ]
+    },
+    {
+      "topic_id": 55,
+      "topic_title": "Robot Design-and-Use Agent",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        20
+      ],
+      "members": [
+        {
+          "ref_id": 20,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.30328",
+          "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators",
+          "pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Modular robots enable task-specific morphological adaptation, but exploiting this flexibility requires jointly optimizing module configurations and control policies over a combinatorial design space. Effective co-design demands spatial and physical reasoning over configuration-dependent kinematics and dynamics, including workspace reachability, collision avoidance, and motion feasibility."
+        }
+      ]
+    }
+  ]
+}
