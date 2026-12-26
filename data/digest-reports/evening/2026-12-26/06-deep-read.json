@@ -1,0 +1,320 @@
+{
+  "run_date": "2026-12-26",
+  "selected_topic_ids": [
+    53,
+    59,
+    24,
+    57,
+    45,
+    2,
+    21,
+    25,
+    43,
+    17,
+    6,
+    3,
+    35,
+    36,
+    1,
+    4
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 17,
+    "expanded_added": 3,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 16,
+  "materials_by_source": {
+    "Hugging Face Posts": 2,
+    "Simon Willison's Weblog": 1,
+    "Hugging Face Papers": 9,
+    "WIRED AI": 1,
+    "AITNT 资讯": 3
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 24,
+      "topic_title": "AI音乐创作工具",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32542",
+          "title": "AI音乐开始「精装修」了！阿里HappyShrimp 2.0实测",
+          "pub_date": "2026-12-26",
+          "content": "最近，一首交响乐版《传奇》在短视频平台火了。 网友用 AI 重新改编这首经典情歌，熟悉的旋律配上恢弘弦乐，层层递进的编曲让整首歌有了电影配乐般的气势，迅速引发二创传播。 由此可见，AI 已成为新的音乐创作工具。近期，Suno、Google DeepMind 等厂商接连升级音乐模型，人声生成、音频参考、分轨编辑等能力不断增强，AI 音乐能玩的花样越来越多。 今天，阿里也有了新动作，推出新一代 AI 音乐生成模型 HappyShrimp 2.0（快乐虾米）。 这次升级聚焦四大能力： 支持最多三段音频混合参考，可以自由组合旋律、音色和曲风；优化音色克隆，进一步还原唱法、咬字和口音；支持局部修改歌词与旋律，尽可能保留原曲其他部分；单次最长可生成 10 分钟音乐，还能精细控制各段落的时长、配器和人声。 有了这些能力，随口哼唱的一段旋律就能变成一首完整的歌，还可以让它用我们自己的声音来唱，哪怕只想改其中一个字，也能轻松做到。 HappyShrimp 2.0 还首次开放 API 调用服务，在千问 AI 平台、鲸锐AI、万镜一刻、updream、MVLAND、跳跃视界、Tunee等平台同步上线，让 AI 音乐生成进入更多内容创作场景。 我们甚至拿它和前几天刚发布的 AI 视频生成模型 HappyWan 联动，做出了一支音乐 MV： 可以看到，AI 音乐正在追求更精细的创作控制。"
+        }
+      ]
+    },
+    {
+      "topic_id": 45,
+      "topic_title": "百度SVG生成技术",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/mlboydaisuke/532394062624634",
+          "title": "Baidu's Unlimited-SVG on a Galaxy S26: turn a flat icon into an SVG with named parts you can recolor and move. Unlimited-SVG is MIT-licensed. An image tracer gives you paths with no names. In the clip, the model runs on the phone's CPU and names the main sail \"mainsail\" and the hull \"hull\". The waits are cut, and the drawing is shown at 4x speed. To run it: the Vector Redraw Android app (APK) and setup steps:",
+          "pub_date": "2026-12-26T05:47:55.000Z",
+          "content": "Baidu's Unlimited-SVG on a Galaxy S26: turn a flat icon into an SVG with named parts you can recolor and move. mlboydaisuke/Unlimited-SVG-LiteRTUnlimited-SVG is MIT-licensed. An image tracer gives you paths with no names.In the clip, the model runs on the phone's CPU and names the main sail \"mainsail\" and the hull \"hull\". The waits are cut, and the drawing is shown at 4x speed.To run it: the Vector Redraw Android app (APK) and setup steps: https://github.com/john-rocky/LiteRT-Models/tree/main/vector-redraw。"
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_title": "大模型记忆优化",
+      "topic_type": "news",
+      "cross_source_score": 69,
+      "mention_count": 2,
+      "source_count": 2,
+      "member_count": 2,
+      "refs": [
+        1,
+        2
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/savoji/381203867426997",
+          "title": "A 9B memory writer cut serialized agent memory by 52.1% for 3.13 fewer QA points. That is the cost of the second RL stage in Learning What to Remember (MemoraX W1), which trains the memory write step instead of prompting it. The authors say prompting a general-purpose LLM struggles to control information completeness, structural consistency and output cost at once. Their writer is built on Qwen3.5-9B and emits structured memories in a five-field protocol. For long-running agents, memory is read back later, so the write step sets the read cost. 🔍 The recipe • SFT on a multi-route data pipeline, then two RL phases with one reward: downstream answer quality plus an output-length penalty • Phase 1 weights quality and gives Quality Writer • Phase 2 continues from it, weights length, and gives Efficient Writer 📊 The numbers • Efficient vs Quality Writer: 52.1% fewer serialized memory tokens (valid outputs), 3.13 lower mean offline QA, on three internal monitoring sets • With answer model and judge fixed, the top score in each setting (private plus eight public benchmarks) came from a MemorySystem using one of the two writers • Offline, preference optimization plus dual-teacher distillation lets one dense model switch modes via a system prompt ⚠️ Caveats • MemoraX-MemBench is private; the abstract gives no per-benchmark or prompted-baseline numbers • Weights and code release are not mentioned Takeaway: treat the writer as its own component, and track read-time memory tokens next to QA accuracy. Do you measure what your agent's memory costs in tokens, or only QA accuracy? • Medium: • Substack: • X: • Website:",
+          "pub_date": "2026-12-26",
+          "content": "A 9B memory writer cut serialized agent memory by 52.1% for 3.13 fewer QA points. That is the cost of the second RL stage in Learning What to Remember (MemoraX W1), which trains the memory write step instead of prompting it.The authors say prompting a general-purpose LLM struggles to control information completeness, structural consistency and output cost at once. Their writer is built on Qwen3.5-9B and emits structured memories in a five-field protocol."
+        },
+        {
+          "ref_id": 2,
+          "source": "Simon Willison's Weblog",
+          "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "pub_date": "2026-12-26",
+          "content": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing."
+        }
+      ]
+    },
+    {
+      "topic_id": 21,
+      "topic_title": "MAGI-2视频模型发布",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32530",
+          "title": "巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策",
+          "pub_date": "2026-12-26",
+          "content": "播客采访 Koji | 编辑 十字路口 | 排版 NCon 🚥 2026 年 11 月底，MAGI-2 的发布是 AI 视频模型的一个重要时刻。 它是全球首个在 480B MoE 规模上跑通「原生音视频同构 + 30 秒长镜头 + 20 路多模态参考」的前沿模型，在 Artificial Analysis 榜单登顶世界第一，同时把推理成本打到了对手的近 1/10。 在字节、谷歌、阿里等巨头重兵压境下，做出这一里程碑的，是一家仅百人出头的中国创业公司 Sand AI。 两周前，MAGI-2 刷屏全网，紧接着我们迎来了 HappyWan、Kling 4.5、PixVerse V7、Seedance 2.6 等多款强模型接连发布，进入贴身肉搏。 本周十字路口，我们邀请到 Sand AI 创始成员、MAGI 系列模型研发负责人李凌志，以及训练数据与商业化负责人王佳，请他们从训练一线复盘了 MAGI-2 爆火背后的关键决策、训练哲学、成本底气与团队文化。 AA 裸考，第二天推理机被打爆 👦🏻 Koji 凌志，前阵子 MAGI-2 刷屏时，我看到你凌晨 2 点在 X 上发了一条动态，只有一句话：“go big or go home”。那个时候是什么心情？是没有预期到 MAGI-2 会这么爆吗？ Sand AI 官网首页，展示最新视频生成模型 MAGI-2。"
+        }
+      ]
+    },
+    {
+      "topic_id": 25,
+      "topic_title": "Google Gemini AI更新",
+      "topic_type": "news",
+      "cross_source_score": 64,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "WIRED AI",
+          "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "pub_date": "2026-12-26",
+          "content": "Google's Gemini AI app is evolving again: Back in August 2024, Gemini added Gems as ways to customize the AI bot for certain scenarios. So, you might have one Gem to act as a kindly science professor, another as a fitness coach, and another as a framework for creating storybooks. They acted like offshoots of the main AI bot, for dedicated tasks.Now, Gems are going away, and Google is replacing them inside Gemini with Skills. There are some differences, and some similarities, and Skills will be available to every Gemini user—whether you're paying for a subscription or not."
+        }
+      ]
+    },
+    {
+      "topic_id": 17,
+      "topic_title": "企业AI算力成本与Token消耗",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32536",
+          "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+          "pub_date": "2026-12-26",
+          "content": "今年，企业用AI，多少有点陷入了一种矛盾的心态。 就拿Meta来说，今年4月，还有员工自发在公司内部搞了个Token消耗排行榜，8万多人同台竞技，争当「Token传奇」。 结果到了12月，画风突变。据The Information最新披露，Meta已经计划从明年1月起，按岗位给员工发放每月Token额度。 隔壁Salesforce动作更快，眼看部分员工一个月用AI就能花掉数千美元，11月便给员工划定了每月100至1000美元不等的AI开支上限。 当下企业应用AI也是如此。既怕员工不用AI，又怕员工太能用AI。 一边，恨不得全公司上下都能用上Agent，把能交给AI的活儿统统交出去；另一边，每到月底看着账单，又忍不住犯嘀咕： 大家究竟拿AI干啥了？？ △AI生成 放眼整个行业，这两种心态甚至已经各自有了一个专属名词： 一个叫Tokenmaxxing（Token最大化），主打一个放开了用，甚至把Token消耗量当成衡量员工AI应用水平的指标。 另一个叫Token Panic（Token恐慌），一张超出预期的账单下来，限额度、换便宜模型，能省一点是一点。 更扎心的是，资源分布还呈现出二八失衡。据Gartner预测，平均而言，仅20%的AI任务，就能吃掉企业80%甚至更多的Token支出。 当AI真正进入核心业务生产，企业到底该怎么管好这笔账？ 究竟该鼓励员工多花还是少花？"
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_title": "Beyond a Single Agent",
+      "topic_type": "paper",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.37946",
+          "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+          "pub_date": "2026-12-25T00:00:00.000Z",
+          "content": "Published on Dec 22 Authors: , , , , , , Abstract A multi-agent information-flow-control defense prevents prompt infection by keeping untrusted content as opaque references and restricting untrusted agents to schema-enforced communication, evaluated with a new multi-agent benchmark. In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection."
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_title": "Nesterov Policy Optimization",
+      "topic_type": "paper",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        10
+      ],
+      "members": [
+        {
+          "ref_id": 10,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.41057",
+          "title": "Nesterov Policy Optimization",
+          "pub_date": "2026-12-25T00:00:00.000Z",
+          "content": "Published on Dec 24 · Submitted by Jack on Dec 25 Authors: , , , , , , , , , Abstract Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models."
+        }
+      ]
+    },
+    {
+      "topic_id": 35,
+      "topic_title": "State in Plain Words",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.40097",
+          "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+          "pub_date": "2026-12-25T00:00:00.000Z",
+          "content": "Hi everyone! First author here 👋 LLM agents use natural language to make plans, summarize progress, exchange ideas, reflect on experience, and build on each other’s work. We are interested in how the properties of natural language itself shape these processes. Consider a seemingly simple act of communication. An agent tells a colleague what it has already done. In doing so, it may also pass along its understanding of what remains to be done, what counts as success, and why."
+        }
+      ]
+    },
+    {
+      "topic_id": 36,
+      "topic_title": "What Drives On-Policy Self",
+      "topic_type": "paper",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.40749",
+          "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+          "pub_date": "2026-12-25T00:00:00.000Z",
+          "content": "Published on Dec 24 Authors: , , , , , , Abstract On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance."
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_title": "CADFlow: Evaluating Multimodal",
+      "topic_type": "paper",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.41332",
+          "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+          "pub_date": "2026-12-25T00:00:00.000Z",
+          "content": "Published on Dec 24 Authors: , , , , , , , Abstract A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements. Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts."
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_title": "Organizational AGI",
+      "topic_type": "paper",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.31967",
+          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+          "pub_date": "2026-12-25T00:00:00.000Z",
+          "content": "Published on Dec 24 Authors: , , , , , , , , , Abstract General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks. Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member."
+        }
+      ]
+    }
+  ]
+}
