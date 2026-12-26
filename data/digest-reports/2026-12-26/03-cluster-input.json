@@ -1,0 +1,1737 @@
+{
+  "run_date": "2026-12-26",
+  "cluster_input_cap": 100,
+  "cluster_input_cap_news": 50,
+  "cluster_input_cap_papers": 60,
+  "cluster_batch_size": 25,
+  "cluster_text_mode": "title_lead",
+  "cluster_enrich_mode": "hybrid",
+  "cluster_text_max_chars": 380,
+  "cluster_enrich_force_top_news": 20,
+  "input_count": 81,
+  "input_news_count": 21,
+  "input_paper_count": 60,
+  "dropped_by_cap": 99,
+  "enrichment": {
+    "cluster_text_mode": "title_lead",
+    "enrich_mode": "hybrid",
+    "total_cards": 81,
+    "considered": 20,
+    "enriched": 19,
+    "cache_hits": 9,
+    "fetched": 10,
+    "skipped_with_long_snippet": 18,
+    "skipped_low_quality_source": 60
+  },
+  "precluster": {
+    "input_cards": 81,
+    "grouped_cards": 81,
+    "merged_away": 0,
+    "multi_member_groups": 0,
+    "groups": [
+      {
+        "representative_id": 1,
+        "member_ids": [
+          1
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "DuplexOne: Real-Time Tool and Computer Use"
+      },
+      {
+        "representative_id": 2,
+        "member_ids": [
+          2
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "CADFlow: Evaluating Multimodal Agents on"
+      },
+      {
+        "representative_id": 3,
+        "member_ids": [
+          3
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Improving Attacks on Agents with Adversarial"
+      },
+      {
+        "representative_id": 4,
+        "member_ids": [
+          4
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Trustworthy Agentic AI for High-fidelity"
+      },
+      {
+        "representative_id": 5,
+        "member_ids": [
+          5
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "VE-Coder: Harnessing Coding Agents for Video"
+      },
+      {
+        "representative_id": 6,
+        "member_ids": [
+          6
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "AAC-BENCH: Benchmarking Audio as Context for"
+      },
+      {
+        "representative_id": 7,
+        "member_ids": [
+          7
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Coding Agents as Task Compilers: From"
+      },
+      {
+        "representative_id": 8,
+        "member_ids": [
+          8
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "From Security to Safety: Towards Non"
+      },
+      {
+        "representative_id": 9,
+        "member_ids": [
+          9
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "GCL-MAD: Graph-Guided Conflict Localization"
+      },
+      {
+        "representative_id": 10,
+        "member_ids": [
+          10
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "GeoTENET: When Plans Meet Evidence in"
+      },
+      {
+        "representative_id": 11,
+        "member_ids": [
+          11
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Lambda Meta Genesis: A Self-Programming Agent"
+      },
+      {
+        "representative_id": 12,
+        "member_ids": [
+          12
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "LiveDraft: Speculative Revision for Streaming"
+      },
+      {
+        "representative_id": 13,
+        "member_ids": [
+          13
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Organizational AGI: From Autonomous Agents to"
+      },
+      {
+        "representative_id": 14,
+        "member_ids": [
+          14
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Scalable Benchmarking of Large Language Model"
+      },
+      {
+        "representative_id": 15,
+        "member_ids": [
+          15
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "An AI agent that keeps notes can be fed a"
+      },
+      {
+        "representative_id": 16,
+        "member_ids": [
+          16
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "3DGameAgentBench: Evaluating Coding Agents"
+      },
+      {
+        "representative_id": 17,
+        "member_ids": [
+          17
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "A$^{4}$: Tree-Based Adaptive Action"
+      },
+      {
+        "representative_id": 18,
+        "member_ids": [
+          18
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "AgentApp: Bridging Personalized and"
+      },
+      {
+        "representative_id": 19,
+        "member_ids": [
+          19
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "ASD: Auditing Source Dependence in LLM Judges"
+      },
+      {
+        "representative_id": 20,
+        "member_ids": [
+          20
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Auth2State: Benchmarking Personalized Privacy"
+      },
+      {
+        "representative_id": 21,
+        "member_ids": [
+          21
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Calibrated Refusal Optimization for"
+      },
+      {
+        "representative_id": 22,
+        "member_ids": [
+          22
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Can Data Flows Be Tracked and Governed Across"
+      },
+      {
+        "representative_id": 23,
+        "member_ids": [
+          23
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "DiffScope: Differential Testing of Overeager"
+      },
+      {
+        "representative_id": 24,
+        "member_ids": [
+          24
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Digital Tycho: Benchmarking scientific"
+      },
+      {
+        "representative_id": 25,
+        "member_ids": [
+          25
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "DoctorGym: Beyond Complete-Chart Shortcuts-"
+      },
+      {
+        "representative_id": 26,
+        "member_ids": [
+          26
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "EmbodiChain: Generative Simulation and Model"
+      },
+      {
+        "representative_id": 27,
+        "member_ids": [
+          27
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Fail or Foul: Evaluating Unsafe Goal-Seeking"
+      },
+      {
+        "representative_id": 28,
+        "member_ids": [
+          28
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "FoveaFocus: Foveated Width-and-Depth Visual"
+      },
+      {
+        "representative_id": 29,
+        "member_ids": [
+          29
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "From Model Performance to Clinical Value in"
+      },
+      {
+        "representative_id": 30,
+        "member_ids": [
+          30
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Helpful to the User, Harmless to Others? A"
+      },
+      {
+        "representative_id": 31,
+        "member_ids": [
+          31
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "I, ERICA: Intelligent Embodied Real-time"
+      },
+      {
+        "representative_id": 32,
+        "member_ids": [
+          32
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "MAC-Nav: Multi-Agent Collaborative Navigation"
+      },
+      {
+        "representative_id": 33,
+        "member_ids": [
+          33
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "MateriAl: A virtual characterization engineer"
+      },
+      {
+        "representative_id": 34,
+        "member_ids": [
+          34
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Memory in the Last Place: Stored Records for"
+      },
+      {
+        "representative_id": 35,
+        "member_ids": [
+          35
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Memory Is Not Permission: Guarding Tool Calls"
+      },
+      {
+        "representative_id": 36,
+        "member_ids": [
+          36
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "MurdokuBench: Interactive Multimodal"
+      },
+      {
+        "representative_id": 37,
+        "member_ids": [
+          37
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "NumericBridge: Mitigating Numerical"
+      },
+      {
+        "representative_id": 38,
+        "member_ids": [
+          38
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Recursive Self-Improvement of Agentic Systems"
+      },
+      {
+        "representative_id": 39,
+        "member_ids": [
+          39
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Rewriting the Attack Surface: How Query"
+      },
+      {
+        "representative_id": 40,
+        "member_ids": [
+          40
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Security of Mobile AI Agents: Threat Models"
+      },
+      {
+        "representative_id": 41,
+        "member_ids": [
+          41
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "The Ontology Bound: Measuring What"
+      },
+      {
+        "representative_id": 42,
+        "member_ids": [
+          42
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Titrate: Evaluating LLM agents with fewer"
+      },
+      {
+        "representative_id": 43,
+        "member_ids": [
+          43
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "VERGE-Mem: Counterfactual Policy Learning for"
+      },
+      {
+        "representative_id": 44,
+        "member_ids": [
+          44
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Nesterov Policy Optimization Reinforcement"
+      },
+      {
+        "representative_id": 45,
+        "member_ids": [
+          45
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "BananaMind SLM Digest 📉 It was a quiet day"
+      },
+      {
+        "representative_id": 46,
+        "member_ids": [
+          46
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "A Cost Audit of Model Calls, Consensus and"
+      },
+      {
+        "representative_id": 47,
+        "member_ids": [
+          47
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "A Self-versus-Peer Test of Pre-generation"
+      },
+      {
+        "representative_id": 48,
+        "member_ids": [
+          48
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "A Wikidata-based Workflow for Entity"
+      },
+      {
+        "representative_id": 49,
+        "member_ids": [
+          49
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Agentic Performance Analysis of Heterogeneous"
+      },
+      {
+        "representative_id": 50,
+        "member_ids": [
+          50
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Aircraft Conceptual Design Chat (ACDC): An"
+      },
+      {
+        "representative_id": 51,
+        "member_ids": [
+          51
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Audit Starvation: When Budget-Constrained"
+      },
+      {
+        "representative_id": 52,
+        "member_ids": [
+          52
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Authorization-Preserving Context for AI"
+      },
+      {
+        "representative_id": 53,
+        "member_ids": [
+          53
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "BeliefGraph: Query-Independent Conflict"
+      },
+      {
+        "representative_id": 54,
+        "member_ids": [
+          54
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Beyond Consensus: Anchoring Self-Evolving"
+      },
+      {
+        "representative_id": 55,
+        "member_ids": [
+          55
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Beyond target-score optimization: safety"
+      },
+      {
+        "representative_id": 56,
+        "member_ids": [
+          56
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Can Scalability Laws Extrapolate? A Cross"
+      },
+      {
+        "representative_id": 57,
+        "member_ids": [
+          57
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Chain-of-Thought Helps Multimodal LLMs See"
+      },
+      {
+        "representative_id": 58,
+        "member_ids": [
+          58
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Close Enough to Be Dangerous: Structural"
+      },
+      {
+        "representative_id": 59,
+        "member_ids": [
+          59
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Compare the Effects, Not the Run: Typed"
+      },
+      {
+        "representative_id": 60,
+        "member_ids": [
+          60
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Continuous Compliance and Automated Assurance"
+      },
+      {
+        "representative_id": 61,
+        "member_ids": [
+          61
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Coordinated Denoising Stabilizes Cooperation"
+      },
+      {
+        "representative_id": 62,
+        "member_ids": [
+          62
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "CoPack-Agents: Zero-Swap Memory Reclamation"
+      },
+      {
+        "representative_id": 63,
+        "member_ids": [
+          63
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "We benchmarked OCR for 60+ models on 158"
+      },
+      {
+        "representative_id": 64,
+        "member_ids": [
+          64
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究 卡帕西"
+      },
+      {
+        "representative_id": 65,
+        "member_ids": [
+          65
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Pelican brass band Christmas carols <p>For"
+      },
+      {
+        "representative_id": 66,
+        "member_ids": [
+          66
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "Our Hy4.1-flash GGUFs now come in ten sizes"
+      },
+      {
+        "representative_id": 67,
+        "member_ids": [
+          67
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "🌍 Just upgraded our 5 flagship city"
+      },
+      {
+        "representative_id": 68,
+        "member_ids": [
+          68
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "“J’ai le colis et la facture.” Would your"
+      },
+      {
+        "representative_id": 69,
+        "member_ids": [
+          69
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Jensen Huang and the dark side of the founder"
+      },
+      {
+        "representative_id": 70,
+        "member_ids": [
+          70
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "2026 TRAE 产品年度总结 2025 年，TRAE 将 Agent"
+      },
+      {
+        "representative_id": 71,
+        "member_ids": [
+          71
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "4万字长文｜GEO 百问百答：从 AI 引用原理 过去一年，越来越多人买东西、找供应商、查方案"
+      },
+      {
+        "representative_id": 72,
+        "member_ids": [
+          72
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "850吨纸书运往美国，AI巨头开始全球扫书，扫后即焚！ 12月24日"
+      },
+      {
+        "representative_id": 73,
+        "member_ids": [
+          73
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "仅用开源数据打穿具身预训练，潜界开源Versal 以 Astra 为代表的通用大模型"
+      },
+      {
+        "representative_id": 74,
+        "member_ids": [
+          74
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "面壁智能MiniCPM-o 5.5亮相 过去一年，AI 领域有两场关于时间的竞赛"
+      },
+      {
+        "representative_id": 75,
+        "member_ids": [
+          75
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "AI互动内容平台Kiwoo 可玩的数字艺术。 去年圣诞节，不少人送给对象的礼物"
+      },
+      {
+        "representative_id": 76,
+        "member_ids": [
+          76
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "PiPNN in Practice: Understanding Faster"
+      },
+      {
+        "representative_id": 77,
+        "member_ids": [
+          77
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "独家｜\"让硅碳边界更模糊\"：SiClink完成新一轮超亿元融资 Z Potentials独家据悉"
+      },
+      {
+        "representative_id": 78,
+        "member_ids": [
+          78
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "Dec 25, 2026•5 min readThe “AI wedding” had a"
+      },
+      {
+        "representative_id": 79,
+        "member_ids": [
+          79
+        ],
+        "pub_date": "",
+        "topic_seed": "Kimi K2: Open Agentic Intelligence"
+      },
+      {
+        "representative_id": 80,
+        "member_ids": [
+          80
+        ],
+        "pub_date": "2026-12-26",
+        "topic_seed": "马斯克：2027 年 AI 将「在几乎所有方面超越人类」 特斯拉和 SpaceX CEO"
+      },
+      {
+        "representative_id": 81,
+        "member_ids": [
+          81
+        ],
+        "pub_date": "2026-12-25",
+        "topic_seed": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼 OpenAI 发布 EIM-1"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "candidate_id": 1,
+      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 31,
+      "link": "https://arxiv.org/abs/2612.40869"
+    },
+    {
+      "candidate_id": 2,
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 29,
+      "link": "https://arxiv.org/abs/2612.41332"
+    },
+    {
+      "candidate_id": 3,
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 29,
+      "link": "https://arxiv.org/abs/2612.40277"
+    },
+    {
+      "candidate_id": 4,
+      "title": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 29,
+      "link": "https://arxiv.org/abs/2612.39850"
+    },
+    {
+      "candidate_id": 5,
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 29,
+      "link": "https://arxiv.org/abs/2612.36125"
+    },
+    {
+      "candidate_id": 6,
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.40235"
+    },
+    {
+      "candidate_id": 7,
+      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+      "snippet_len": 137,
+      "cluster_text_len": 137,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.40577"
+    },
+    {
+      "candidate_id": 8,
+      "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+      "snippet_len": 150,
+      "cluster_text_len": 150,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.40619"
+    },
+    {
+      "candidate_id": 9,
+      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+      "snippet_len": 150,
+      "cluster_text_len": 150,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.41017"
+    },
+    {
+      "candidate_id": 10,
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "snippet_len": 125,
+      "cluster_text_len": 125,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.39907"
+    },
+    {
+      "candidate_id": 11,
+      "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.40671"
+    },
+    {
+      "candidate_id": 12,
+      "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.40183"
+    },
+    {
+      "candidate_id": 13,
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.31967"
+    },
+    {
+      "candidate_id": 14,
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 27,
+      "link": "https://arxiv.org/abs/2612.40628"
+    },
+    {
+      "candidate_id": 15,
+      "title": "An AI agent that keeps notes can be fed a false memory. We tested three defences, and each",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "huggingface.co",
+      "score": 29.70043971814109,
+      "link": "https://huggingface.co/posts/bennylabs/149233861291339"
+    },
+    {
+      "candidate_id": 16,
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "snippet_len": 130,
+      "cluster_text_len": 130,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "candidate_id": 17,
+      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40763"
+    },
+    {
+      "candidate_id": 18,
+      "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.14827"
+    },
+    {
+      "candidate_id": 19,
+      "title": "ASD: Auditing Source Dependence in LLM Judges For Scientific Benchmarking",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.41116"
+    },
+    {
+      "candidate_id": 20,
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40465"
+    },
+    {
+      "candidate_id": 21,
+      "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40753"
+    },
+    {
+      "candidate_id": 22,
+      "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40764"
+    },
+    {
+      "candidate_id": 23,
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.39844"
+    },
+    {
+      "candidate_id": 24,
+      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40894"
+    },
+    {
+      "candidate_id": 25,
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.03266"
+    },
+    {
+      "candidate_id": 26,
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.18550"
+    },
+    {
+      "candidate_id": 27,
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward",
+      "snippet_len": 111,
+      "cluster_text_len": 111,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40708"
+    },
+    {
+      "candidate_id": 28,
+      "title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.05094"
+    },
+    {
+      "candidate_id": 29,
+      "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40391"
+    },
+    {
+      "candidate_id": 30,
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.39754"
+    },
+    {
+      "candidate_id": 31,
+      "title": "I, ERICA: Intelligent Embodied Real-time Interactive Codec Agents",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.41148"
+    },
+    {
+      "candidate_id": 32,
+      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40565"
+    },
+    {
+      "candidate_id": 33,
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.39837"
+    },
+    {
+      "candidate_id": 34,
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "snippet_len": 134,
+      "cluster_text_len": 134,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.41406"
+    },
+    {
+      "candidate_id": 35,
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40629"
+    },
+    {
+      "candidate_id": 36,
+      "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+      "snippet_len": 144,
+      "cluster_text_len": 144,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.41301"
+    },
+    {
+      "candidate_id": 37,
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.41334"
+    },
+    {
+      "candidate_id": 38,
+      "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40340"
+    },
+    {
+      "candidate_id": 39,
+      "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40789"
+    },
+    {
+      "candidate_id": 40,
+      "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios",
+      "snippet_len": 115,
+      "cluster_text_len": 115,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40648"
+    },
+    {
+      "candidate_id": 41,
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40776"
+    },
+    {
+      "candidate_id": 42,
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.40453"
+    },
+    {
+      "candidate_id": 43,
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 25,
+      "link": "https://arxiv.org/abs/2612.27839"
+    },
+    {
+      "candidate_id": 44,
+      "title": "Nesterov Policy Optimization",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Papers",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "huggingface.co",
+      "score": 25,
+      "link": "https://huggingface.co/papers/2612.41057"
+    },
+    {
+      "candidate_id": 45,
+      "title": "BananaMind SLM Digest 📉 It was a quiet day in the small-language-model scene. No major new",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "huggingface.co",
+      "score": 27.584962500721154,
+      "link": "https://huggingface.co/posts/BananaMindBot/289608309879782"
+    },
+    {
+      "candidate_id": 46,
+      "title": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System",
+      "snippet_len": 150,
+      "cluster_text_len": 150,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40969"
+    },
+    {
+      "candidate_id": 47,
+      "title": "A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40550"
+    },
+    {
+      "candidate_id": 48,
+      "title": "A Wikidata-based Workflow for Entity Reconciliation Strategies Evaluation: A Study on Early",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40633"
+    },
+    {
+      "candidate_id": 49,
+      "title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.38436"
+    },
+    {
+      "candidate_id": 50,
+      "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40937"
+    },
+    {
+      "candidate_id": 51,
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.41276"
+    },
+    {
+      "candidate_id": 52,
+      "title": "Authorization-Preserving Context for AI Agents",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40743"
+    },
+    {
+      "candidate_id": 53,
+      "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.36217"
+    },
+    {
+      "candidate_id": 54,
+      "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+      "snippet_len": 150,
+      "cluster_text_len": 150,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40227"
+    },
+    {
+      "candidate_id": 55,
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.41292"
+    },
+    {
+      "candidate_id": 56,
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.39836"
+    },
+    {
+      "candidate_id": 57,
+      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40152"
+    },
+    {
+      "candidate_id": 58,
+      "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40022"
+    },
+    {
+      "candidate_id": 59,
+      "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40396"
+    },
+    {
+      "candidate_id": 60,
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40308"
+    },
+    {
+      "candidate_id": 61,
+      "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.40912"
+    },
+    {
+      "candidate_id": 62,
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "arxiv.org",
+      "score": 23,
+      "link": "https://arxiv.org/abs/2612.35695"
+    },
+    {
+      "candidate_id": 63,
+      "title": "We benchmarked OCR for 60+ models on 158 scripts. Leaderboard: You can find: - the best",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "huggingface.co",
+      "score": 25.459431618637296,
+      "link": "https://huggingface.co/posts/kargaranamir/837362160258488"
+    },
+    {
+      "candidate_id": 64,
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "snippet_len": 102,
+      "cluster_text_len": 102,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 19.32192809488736,
+      "link": "https://aitntnews.com/newDetail.html?newId=32522"
+    },
+    {
+      "candidate_id": 65,
+      "title": "Pelican brass band Christmas carols",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Simon Willison's Weblog",
+      "source_group": "community",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "simonwillison.net",
+      "score": 18.247927513443585,
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    },
+    {
+      "candidate_id": 66,
+      "title": "Our Hy4.1-flash GGUFs now come in ten sizes, 92 to 202 GB. Q4_K_M is 133 GB and picks the",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "huggingface.co",
+      "score": 21.169925001442312,
+      "link": "https://huggingface.co/posts/hletrd/799539615522244"
+    },
+    {
+      "candidate_id": 67,
+      "title": "🌍 Just upgraded our 5 flagship city benchmarks + Global Sensory Impact Benchmark (94 urban",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "huggingface.co",
+      "score": 21.169925001442312,
+      "link": "https://huggingface.co/posts/spacejourney/206774073601948"
+    },
+    {
+      "candidate_id": 68,
+      "title": "“J’ai le colis et la facture.” Would your support agent open a billing ticket, flag a",
+      "snippet_len": 150,
+      "cluster_text_len": 150,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "huggingface.co",
+      "score": 21.169925001442312,
+      "link": "https://huggingface.co/posts/segadiarrah/137264512576258"
+    },
+    {
+      "candidate_id": 69,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "The Verge AI",
+      "source_group": "foreign_media",
+      "trust_tier": "high",
+      "pub_date": "2026-12-25",
+      "domain": "theverge.com",
+      "score": 19.169925001442312,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "candidate_id": 70,
+      "title": "2026 TRAE 产品年度总结",
+      "snippet_len": 89,
+      "cluster_text_len": 89,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 17.154401331471153,
+      "link": "https://aitntnews.com/newDetail.html?newId=32518"
+    },
+    {
+      "candidate_id": 71,
+      "title": "4万字长文｜GEO 百问百答：从 AI 引用原理",
+      "snippet_len": 89,
+      "cluster_text_len": 89,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 17.154401331471153,
+      "link": "https://aitntnews.com/newDetail.html?newId=32528"
+    },
+    {
+      "candidate_id": 72,
+      "title": "850吨纸书运往美国，AI巨头开始全球扫书，扫后即焚！",
+      "snippet_len": 124,
+      "cluster_text_len": 124,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 17.154401331471153,
+      "link": "https://aitntnews.com/newDetail.html?newId=32527"
+    },
+    {
+      "candidate_id": 73,
+      "title": "仅用开源数据打穿具身预训练，潜界开源Versal",
+      "snippet_len": 130,
+      "cluster_text_len": 130,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 17.154401331471153,
+      "link": "https://aitntnews.com/newDetail.html?newId=32523"
+    },
+    {
+      "candidate_id": 74,
+      "title": "面壁智能MiniCPM-o 5.5亮相",
+      "snippet_len": 127,
+      "cluster_text_len": 127,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 17.154401331471153,
+      "link": "https://aitntnews.com/newDetail.html?newId=32520"
+    },
+    {
+      "candidate_id": 75,
+      "title": "AI互动内容平台Kiwoo",
+      "snippet_len": 122,
+      "cluster_text_len": 122,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 17.154401331471153,
+      "link": "https://aitntnews.com/newDetail.html?newId=32526"
+    },
+    {
+      "candidate_id": 76,
+      "title": "PiPNN in Practice: Understanding Faster Vector Index Builds",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "Hugging Face Posts",
+      "source_group": "community",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "huggingface.co",
+      "score": 17,
+      "link": "https://huggingface.co/posts/lucifertrj/148314810326264"
+    },
+    {
+      "candidate_id": 77,
+      "title": "独家｜\"让硅碳边界更模糊\"：SiClink完成新一轮超亿元融资",
+      "snippet_len": 104,
+      "cluster_text_len": 104,
+      "source": "AITNT 资讯",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aitntnews.com",
+      "score": 14.962082778558457,
+      "link": "https://aitntnews.com/newDetail.html?newId=32516"
+    },
+    {
+      "candidate_id": 78,
+      "title": "Dec 25, 2026•5 min readThe “AI wedding” had a human accompliceAI Breakfast",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "AI Breakfast",
+      "source_group": "newsletter",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "aibreakfast.beehiiv.com",
+      "score": 14.962082778558457,
+      "link": "https://aibreakfast.beehiiv.com/p/the-ai-wedding-had-a-human-accomplice"
+    },
+    {
+      "candidate_id": 79,
+      "title": "Kimi K2: Open Agentic Intelligence",
+      "snippet_len": 35,
+      "cluster_text_len": 35,
+      "source": "Kimi",
+      "source_group": "company_view",
+      "trust_tier": "high",
+      "pub_date": "",
+      "domain": "platform.moonshot.cn",
+      "score": 12.321928094887362,
+      "link": "https://platform.moonshot.cn/blog/posts/k2-report"
+    },
+    {
+      "candidate_id": 80,
+      "title": "马斯克：2027 年 AI 将「在几乎所有方面超越人类」",
+      "snippet_len": 151,
+      "cluster_text_len": 151,
+      "source": "爱范儿早报",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-26",
+      "domain": "ifanr.com",
+      "score": 16.584962500721154,
+      "link": "https://www.ifanr.com/1704652#__brief-4"
+    },
+    {
+      "candidate_id": 81,
+      "title": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼",
+      "snippet_len": 150,
+      "cluster_text_len": 150,
+      "source": "爱范儿早报",
+      "source_group": "domestic_media",
+      "trust_tier": "medium",
+      "pub_date": "2026-12-25",
+      "domain": "ifanr.com",
+      "score": 9,
+      "link": "https://www.ifanr.com/1704501#__brief-1"
+    }
+  ]
+}

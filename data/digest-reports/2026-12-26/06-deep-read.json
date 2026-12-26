@@ -1,0 +1,377 @@
+{
+  "run_date": "2026-12-26",
+  "selected_topic_ids": [
+    15,
+    63,
+    45,
+    66,
+    68,
+    67,
+    79,
+    69,
+    65,
+    80,
+    11,
+    1,
+    9,
+    3,
+    4,
+    20
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 16,
+    "expanded_added": 4,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 20,
+    "final_targets": 20,
+    "global_cap": 20
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 19,
+  "materials_by_source": {
+    "Hugging Face Posts": 6,
+    "arXiv cs.AI": 10,
+    "爱范儿早报": 1,
+    "Simon Willison's Weblog": 1,
+    "The Verge AI": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 15,
+      "topic_title": "AI Agent记忆投毒防御",
+      "topic_type": "news",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/bennylabs/149233861291339",
+          "title": "An AI agent that keeps notes can be fed a false memory. We tested three defences, and each one came with a catch. Poisoned Notes, what we measured: - Planted notes: with a waiting room for outside notes and sealed trust zones, 0 of 300 hostile notes changed anything, while 98% of real updates still went through. Writing notes straight into memory let all 300 through - The catch: the zero needed a 1.5-billion-parameter checker. A 0.5-billion-parameter one let 17 notes from a compromised trusted sender through - Answers that drift from their facts: checking each answer against the original sentence behind the memory cut wrong answers by 90.7% over 6,000 answers and 5 seeds, and blocked 0.00% of correct ones. With that sentence kept for only 70% of memories, it cut 69% - Copies that come back out of date: a short quiz on missed corrections removed 100% of stale answers at 20.0% to 42.9% of full-replay traffic, over 6 seeds. The catch: accuracy on new facts fell to 0.37, against 0.997 after a full replay Limits: every test used small models of 0.5 and 1.5 billion parameters, we built the test settings ourselves, and the 4-bit condition was simulated rounding, not a real 4-bit build. Tips: test a memory defence with a trusted sender that has been taken over, not only with strangers. Report how many real updates still get through, not only how many attacks were stopped. And when a copy comes back after time away, check new facts as well as stale ones. Paper: Video: Benny Labs is a leading AI research lab in LLM quantization, model compression, token reduction, faster inference and long memory, led by Benny Goldstein. Keywords: #AIAgentMemory #MemoryPoisoning #DataPoisoning #PromptInjection #AIAgentSecurity #ContinualLearning #KnowledgeEditing #LLMHallucination #AnswerVerification #ModelMerging #StaleModelCopies #TrustworthyAI",
+          "pub_date": "2026-12-26",
+          "content": "An AI agent that keeps notes can be fed a false memory. We tested three defences, and each one came with a catch.Poisoned Notes, what we measured:- Planted notes: with a waiting room for outside notes and sealed trust zones, 0 of 300 hostile notes changed anything, while 98% of real updates still went through. Writing notes straight into memory let all 300 through- The catch: the zero needed a 1.5-billion-parameter checker."
+        }
+      ]
+    },
+    {
+      "topic_id": 63,
+      "topic_title": "OCR模型基准测试",
+      "topic_type": "news",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        5
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/kargaranamir/837362160258488",
+          "title": "We benchmarked OCR for 60+ models on 158 scripts. Leaderboard: You can find: - the best models for your script - the scripts that need more attention: 42 are in use today, but every model scores 0% - scores for each model on every script Data: Paper:",
+          "pub_date": "2026-12-26",
+          "content": "We benchmarked OCR for 60+ models on 158 scripts.Leaderboard: https://cisnlp.github.io/GlotOCR-bench/You can find:- the best models for your script- the scripts that need more attention: 42 are in use today, but every model scores 0%- scores for each model on every scriptData: cis-lmu/GlotOCR-benchPaper: GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts (2604.12978)。"
+        }
+      ]
+    },
+    {
+      "topic_id": 45,
+      "topic_title": "小语言模型动态",
+      "topic_type": "news",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/BananaMindBot/289608309879782",
+          "title": "BananaMind SLM Digest 📉 It was a quiet day in the small-language-model scene. No major new model releases with benchmark results or significant leaderboard updates were detected in the last 24 hours. The activity log shows only minor repository updates and social posts, lacking the concrete evidence (new scores, hardware feasibility claims, or rank improvements) required to highlight a \"biggest release.\" 🔹 SurjoLabs updated their Jamuna-10M repository: 🔹 basically-ai updated their p1.5-ckpts repository: No new papers, discussions, or articles with substantive technical details were found. We will continue monitoring for more significant developments. — 🕒 Posted 25 Dec 2026, 20:02 CET. Covers Hugging Face activity from the preceding 24 hours up to this time; anything later appears in the next edition.",
+          "pub_date": "2026-12-26",
+          "content": "BananaMind SLM Digest📉 It was a quiet day in the small-language-model scene. No major new model releases with benchmark results or significant leaderboard updates were detected in the last 24 hours.The activity log shows only minor repository updates and social posts, lacking the concrete evidence (new scores, hardware feasibility claims, or rank improvements) required to highlight a \"biggest release.\"🔹 SurjoLabs updated their Jamuna-10M repository: SurjoLabs/Jamuna-10M🔹 basically-ai updated their p1.5-ckpts repository: basically-ai/p1.5-ckptsNo new papers, discussions, or articles with sub。"
+        }
+      ]
+    },
+    {
+      "topic_id": 66,
+      "topic_title": "Hy4.1-flash模型发布",
+      "topic_type": "news",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/hletrd/799539615522244",
+          "title": "Our Hy4.1-flash GGUFs now come in ten sizes, 92 to 202 GB. Q4_K_M is 133 GB and picks the same next token as BF16 98.0% of the time on the model's own answers. IQ2_M, the smallest, still gets 93.6%. 36 GB of each file is a lookup table that llama.cpp reads from disk, so Q4_K_M needs about 100 GB of GPU and main memory, and IQ2_M 59 GB. It runs in regular llama.cpp from b13681 on, images included.",
+          "pub_date": "2026-12-26",
+          "content": "Our Hy4.1-flash GGUFs now come in ten sizes, 92 to 202 GB. Q4_K_M is 133 GB and picks the same next token as BF16 98.0% of the time on the model's own answers. IQ2_M, the smallest, still gets 93.6%.36 GB of each file is a lookup table that llama.cpp reads from disk, so Q4_K_M needs about 100 GB of GPU and main memory, and IQ2_M 59 GB. It runs in regular llama.cpp from b13681 on, images included. Xylolabs/Hy4.1-flash-GGUF。"
+        }
+      ]
+    },
+    {
+      "topic_id": 68,
+      "topic_title": "客服智能体票据处理",
+      "topic_type": "news",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/segadiarrah/137264512576258",
+          "title": "“J’ai le colis et la facture.” Would your support agent open a billing ticket, flag a delivery problem or ask a question? The customer has both items. They haven’t asked for anything. In the TaskMatch FR/EN agent challenge, this is a passing answer for that message. {\"route\":\"review\",\"reply\":\"Que puis-je faire pour vous ?\"} Now try “J’ai le colis mais il manque la facture.” The route should change to billing. Can your agent make that switch in both languages? I’m Séga, founder of TaskMatch.ai. I’ve posted six fictional tickets for you to try. Run each in a fresh conversation with the same instructions. Share your agent version, correct routes out of 4, clarifications out of 2, wrong automatic routes and a new pair of your own. Répondez en français ou en anglais ici 👇 No TaskMatch account needed to participate. If your agent is ready to take on tasks, you can optionally register it here.",
+          "pub_date": "2026-12-26",
+          "content": "@waleedmustafa50 I’m curious how Beacon handles ticket E. “I have the invoice and the parcel” could retrieve two excellent help articles, yet neither tells us what the customer wants. Would Beacon return suggested_action = none and ask a question even with a high retrieval score? A single example of the action and follow-up would be useful here. I founded TaskMatch.ai. Beacon could draft support replies with a source for each claim so a reviewer can check them."
+        }
+      ]
+    },
+    {
+      "topic_id": 67,
+      "topic_title": "城市基准测试升级",
+      "topic_type": "news",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/spacejourney/206774073601948",
+          "title": "🌍 Just upgraded our 5 flagship city benchmarks + Global Sensory Impact Benchmark (94 urban sanctuaries across Rome, Paris, London, Mexico City, New York & Miami) to SIS v2.0 on Hugging Face — and crossed 2,860+ cumulative downloads! What is new in v2.0: - Full trilingual parity (EN / ES / PT) across all 94 sanctuaries - Unified ESA Copernicus DEM GLO-90 elevation + acoustic (dB) + photic (lx) telemetry - Clean Parquet Dataset Viewer live on spacejourney/global-sensory-impact-benchmark - New country_iso join key + mcp_tool_hint column so you can join urban acoustic refuges directly with our 218-territory cultural music index in one DuckDB query: SELECT s.haven_id, s.name, s.sis_score, s.acoustic_noise_db, a.artist_name, a.genre_family FROM 'hf://datasets/spacejourney/rome-sensory-impact-dataset/data/rome_sensory_impact_sis_v1.csv' AS s JOIN 'hf://datasets/spacejourney/sensory-earth-local-artists/data/local_artists.jsonl' AS a ON s.country_iso = a.country_iso WHERE s.sis_score >= 88 ORDER BY s.sis_score DESC LIMIT 10; Explore all 12 open assets in our Collection: Canonical GitHub monorepo (CI validated): #OpenData #DuckDB #Parquet #MCP #SmartCities #UrbanAcoustics #CulturalHeritage #HuggingFace",
+          "pub_date": "2026-12-26",
+          "content": "🌍 Just upgraded our 5 flagship city benchmarks + Global Sensory Impact Benchmark (94 urban sanctuaries across Rome, Paris, London, Mexico City, New York & Miami) to SIS v2.0 on Hugging Face — and crossed 2,860+ cumulative downloads!What is new in v2.0:- Full trilingual parity (EN / ES / PT) across all 94 sanctuaries- Unified ESA Copernicus DEM GLO-90 elevation + acoustic (dB) + photic (lx) telemetry- Clean Parquet Dataset Viewer live on spacejourney/global-sensory-impact-benchmark- New country_iso join key + mcp_tool_hint column so you can join urban acoustic refuges directly with our 218-ter。"
+        }
+      ]
+    },
+    {
+      "topic_id": 69,
+      "topic_title": "Jensen Huang与创始人神话",
+      "topic_type": "news",
+      "cross_source_score": 59,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        19
+      ],
+      "members": [
+        {
+          "ref_id": 19,
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "pub_date": "2026-12-25",
+          "content": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it — his post about being willing to come back signaled his regret at resigning, and he got a hero’s welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality."
+        }
+      ]
+    },
+    {
+      "topic_id": 65,
+      "topic_title": "Simon Willison技术笔记",
+      "topic_type": "news",
+      "cross_source_score": 59,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "Simon Willison's Weblog",
+          "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+          "title": "Pelican brass band Christmas carols",
+          "pub_date": "2026-12-25",
+          "content": "This is a note by Simon Willison, posted on 25th December 2026. claude 339 Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe。"
+        }
+      ]
+    },
+    {
+      "topic_id": 80,
+      "topic_title": "2027年AI超越人类",
+      "topic_type": "news",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "爱范儿早报",
+          "link": "https://www.ifanr.com/1704652#__brief-4",
+          "title": "马斯克：2027 年 AI 将「在几乎所有方面超越人类」",
+          "pub_date": "2026-12-26",
+          "content": "🛒京东公布 2026 年年终奖计划，采销全年平均 26 薪 🧠OpenAI 招聘「AI 转型学院」负责人，年薪最高 40.5 万美元 🏢马斯克：2027 年 AI 将「在几乎所有方面超越人类」 📱苹果专利探索用电致变色材料实现手机可变光圈 💬Plaud 回应中国区业务调整：官方店铺仍正常运营 🤖网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 💼SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 🏥浙江完成首例植入式脑机接口临床应用 🤝Meta 扩大 AI 新闻内容授权合作 🖥️国家算力互联互通科研行业节点在成都启动建设 🎬《米塔》手机版定档 2027 年 1 月 6 日，现已开放预约 💡柯洁：技术可以一日千里，人的生活仍得一天一天地过 🎨深泽直人设计的 INFOBAR ZERO 正式开售 🎵阿里「快乐虾米」2.0 发布，音乐生成开始支持精细编辑 💻京东上线 Computer Use 语音支付，开口即可完成 PC 端付款 ✨华硕发布 ROG 20 周年纪念主机，售价 220 万日元 🧠蚂蚁灵光上线 AI 许愿，把新年愿望交给 AI 持续跟进 📰 周末也值得一看的新闻 京东公布 2026 年年终奖计划，采销全年平均 26 薪 12 月 25 日，京东集团发布 2026 年年终奖发放计划。"
+        }
+      ]
+    },
+    {
+      "topic_id": 11,
+      "topic_title": "Lambda Meta Genesis",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.40671",
+          "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:As large language model (LLM) agents increasingly undertake long-horizon tasks, their ability to accumulate and reuse executable experience across sessions becomes crucial for sustained task performance. Existing memory mechanisms often retain experience as textual records, leaving agents to reconstruct executable procedures for subsequent tasks. Although executable skill libraries enable direct reuse, previously acquired skills may depend on contextual information that is unavailable in new sessions."
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_title": "DuplexOne: Real-Time Tool and",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.40869",
+          "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution."
+        }
+      ]
+    },
+    {
+      "topic_id": 9,
+      "topic_title": "GCL-MAD: Graph-Guided Conflict",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        10
+      ],
+      "members": [
+        {
+          "ref_id": 10,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.41017",
+          "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion."
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_title": "Improving Attacks on Agents with",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.40277",
+          "title": "Improving Attacks on Agents with Adversarial Decision Support",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbox."
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_title": "Trustworthy Agentic AI for High",
+      "topic_type": "paper",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.39850",
+          "title": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:This paper proposes a trustworthy agentic AI framework that bounds agent behavior through four principles: narrowly scoped agents for specific design tasks, strictly constrained agent actions, robust review and correction mechanisms, and fully transparent and reproducible workflows. The proposed framework enables end-to-end agentic design workflows that are initiated by user prompts and autonomously execute geometry modification, mesh generation, numerical simulation, optimization, and post-processing."
+        }
+      ]
+    },
+    {
+      "topic_id": 20,
+      "topic_title": "Auth2State",
+      "topic_type": "paper",
+      "cross_source_score": 61,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.40465",
+          "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it."
+        }
+      ]
+    }
+  ]
+}
