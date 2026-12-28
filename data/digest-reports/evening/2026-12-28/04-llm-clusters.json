@@ -1,0 +1,1806 @@
+{
+  "run_date": "2026-12-28",
+  "cluster_chunks": [
+    {
+      "chunk_index": 1,
+      "chunk_size": 24,
+      "representative_assignments": 24,
+      "assignments": 24,
+      "fallback_assignments": 0,
+      "strategy": "llm_news",
+      "elapsed_ms": 9175
+    },
+    {
+      "chunk_index": 2,
+      "chunk_size": 21,
+      "assignments": 21,
+      "fallback_assignments": 0,
+      "strategy": "deterministic_paper"
+    }
+  ],
+  "mode_breakdown": {
+    "news_input": 24,
+    "news_after_precluster": 24,
+    "paper_input": 21,
+    "paper_deterministic": 21,
+    "llm_chunk_count": 1
+  },
+  "assignments_count": 45,
+  "fallback_assignments": 0,
+  "singleton_recluster": {
+    "enabled": true,
+    "anchor_count": 1,
+    "singleton_candidates": 0,
+    "merged": 0,
+    "kept": 0,
+    "invalid_or_low_confidence": 0,
+    "min_confidence": 0.72,
+    "min_topic_score": 68,
+    "max_items": 24,
+    "decisions": [],
+    "note": "no_singletons"
+  },
+  "topic_cards": [
+    {
+      "topic_id": 43,
+      "topic_key": "Kimi K2",
+      "topic_title": "Kimi K2发布",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        44
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 57,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "Kimi"
+      ],
+      "top_source_groups": [
+        "company_view"
+      ],
+      "sample_titles": [
+        "Kimi K2: Open Agentic Intelligence"
+      ],
+      "scorecard": {
+        "total": 150.99030780269877,
+        "cross_validation": 96,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 11,
+        "industry_value": 7,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 8,
+        "edition_bias": 54,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:月之暗面/Kimi",
+          "value:product_launch",
+          "domestic-ai-signal",
+          "edition:domestic-evening"
+        ]
+      },
+      "topic_total_score": 150.99030780269877
+    },
+    {
+      "topic_id": 1,
+      "topic_key": "paper:2612.40707",
+      "topic_title": "BenchSage: Building Executable",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        1
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 29,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"
+      ],
+      "scorecard": {
+        "total": 114.89503324074073,
+        "cross_validation": 106.5,
+        "source_credibility": 20.299999999999997,
+        "recency": 7.095033240740741,
+        "entity_priority": 0,
+        "industry_value": 19,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 114.89503324074073
+    },
+    {
+      "topic_id": 36,
+      "topic_key": "Qwen4模型",
+      "topic_title": "Qwen4-35B-A3B思考模式",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        36
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 19.169925001442312,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "If you run Qwen4-35B-A3B without thinking mode, ~25% of its output tokens go toward"
+      ],
+      "scorecard": {
+        "total": 114.5139805912874,
+        "cross_validation": 90,
+        "source_credibility": 13.418947501009617,
+        "recency": 7.095033090277778,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 4,
+        "edition_bias": 48,
+        "penalties": -48,
+        "pr_penalty": 0,
+        "signals": [
+          "domestic-ai-signal",
+          "edition:domestic-evening"
+        ]
+      },
+      "topic_total_score": 114.5139805912874
+    },
+    {
+      "topic_id": 10,
+      "topic_key": "paper:2612.37610",
+      "topic_title": "Speak, Plan, Switch",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        10
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User"
+      ],
+      "scorecard": {
+        "total": 109.1950331712963,
+        "cross_validation": 105,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.095033171296296,
+        "entity_priority": 0,
+        "industry_value": 19,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 109.1950331712963
+    },
+    {
+      "topic_id": 2,
+      "topic_key": "paper:2612.37753",
+      "topic_title": "UniVA-Skill: A Full-Stack Agent",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        2
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation"
+      ],
+      "scorecard": {
+        "total": 105.4950332175926,
+        "cross_validation": 106.5,
+        "source_credibility": 18.9,
+        "recency": 7.095033217592593,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 105.4950332175926
+    },
+    {
+      "topic_id": 5,
+      "topic_key": "paper:2612.41334",
+      "topic_title": "NumericBridge",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        5
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"
+      ],
+      "scorecard": {
+        "total": 101.59503319444445,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.0950331944444445,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:chip_compute_infra"
+        ]
+      },
+      "topic_total_score": 101.59503319444445
+    },
+    {
+      "topic_id": 15,
+      "topic_key": "paper:2612.32646",
+      "topic_title": "Towards Everyday Egocentric",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        15
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences"
+      ],
+      "scorecard": {
+        "total": 96.79503315972221,
+        "cross_validation": 105,
+        "source_credibility": 14.7,
+        "recency": 7.095033159722222,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 96.79503315972221
+    },
+    {
+      "topic_id": 3,
+      "topic_key": "paper:2612.40423",
+      "topic_title": "Where Ribs Meet Walls",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        3
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 64,
+      "avg_candidate_score": 27,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts"
+      ],
+      "scorecard": {
+        "total": 94.49503319444446,
+        "cross_validation": 106.5,
+        "source_credibility": 18.9,
+        "recency": 7.0950331944444445,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 94.49503319444446
+    },
+    {
+      "topic_id": 4,
+      "topic_key": "paper:2612.37545",
+      "topic_title": "Basil 1B: Building a Reasoning",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        4
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 25,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training"
+      ],
+      "scorecard": {
+        "total": 91.59503319444445,
+        "cross_validation": 105,
+        "source_credibility": 17.5,
+        "recency": 7.0950331944444445,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 91.59503319444445
+    },
+    {
+      "topic_id": 6,
+      "topic_key": "paper:2612.38166",
+      "topic_title": "AF-JEV: Audio-Faithful JEV Models",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        6
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+      ],
+      "scorecard": {
+        "total": 90.19503319444445,
+        "cross_validation": 105,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.0950331944444445,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 90.19503319444445
+    },
+    {
+      "topic_id": 7,
+      "topic_key": "paper:2612.39241",
+      "topic_title": "Don't Just Flag Errors",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        7
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data"
+      ],
+      "scorecard": {
+        "total": 90.19503318287036,
+        "cross_validation": 105,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.09503318287037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 90.19503318287036
+    },
+    {
+      "topic_id": 8,
+      "topic_key": "paper:2612.27322",
+      "topic_title": "MinervaE: Training an Open-Source",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        8
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"
+      ],
+      "scorecard": {
+        "total": 90.19503318287036,
+        "cross_validation": 105,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.09503318287037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 90.19503318287036
+    },
+    {
+      "topic_id": 9,
+      "topic_key": "paper:2612.41448",
+      "topic_title": "Motion World Models for Robot Control",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        9
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 23,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Motion World Models for Robot Control"
+      ],
+      "scorecard": {
+        "total": 90.19503318287036,
+        "cross_validation": 105,
+        "source_credibility": 16.099999999999998,
+        "recency": 7.09503318287037,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 90.19503318287036
+    },
+    {
+      "topic_id": 11,
+      "topic_key": "paper:2612.40471",
+      "topic_title": "HOI-World: Joint Video and 4D",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        11
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction"
+      ],
+      "scorecard": {
+        "total": 88.7950331712963,
+        "cross_validation": 105,
+        "source_credibility": 14.7,
+        "recency": 7.095033171296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 88.7950331712963
+    },
+    {
+      "topic_id": 12,
+      "topic_key": "paper:2612.40783",
+      "topic_title": "Obs2Act: Co-Evolving Reusable",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        12
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback"
+      ],
+      "scorecard": {
+        "total": 88.7950331712963,
+        "cross_validation": 105,
+        "source_credibility": 14.7,
+        "recency": 7.095033171296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 88.7950331712963
+    },
+    {
+      "topic_id": 13,
+      "topic_key": "paper:2612.41456",
+      "topic_title": "One Native MLLM to Unify",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        13
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction"
+      ],
+      "scorecard": {
+        "total": 88.7950331712963,
+        "cross_validation": 105,
+        "source_credibility": 14.7,
+        "recency": 7.095033171296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 88.7950331712963
+    },
+    {
+      "topic_id": 14,
+      "topic_key": "paper:2612.27098",
+      "topic_title": "Skydive Duo: Bridge",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        14
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 63,
+      "avg_candidate_score": 21,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free"
+      ],
+      "scorecard": {
+        "total": 88.7950331712963,
+        "cross_validation": 105,
+        "source_credibility": 14.7,
+        "recency": 7.095033171296296,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 88.7950331712963
+    },
+    {
+      "topic_id": 24,
+      "topic_key": "paper:2612.34357",
+      "topic_title": "Angle-Scheduled Muon",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        24
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule"
+      ],
+      "scorecard": {
+        "total": 85.89503313657407,
+        "cross_validation": 103.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.095033136574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 85.89503313657407
+    },
+    {
+      "topic_id": 25,
+      "topic_key": "paper:2612.40074",
+      "topic_title": "Love an Elephant, Write Larger Numbers",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        25
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Love an Elephant, Write Larger Numbers"
+      ],
+      "scorecard": {
+        "total": 85.89503313657407,
+        "cross_validation": 103.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.095033136574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 85.89503313657407
+    },
+    {
+      "topic_id": 26,
+      "topic_key": "paper:2612.40160",
+      "topic_title": "Product Error Networks",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        26
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of"
+      ],
+      "scorecard": {
+        "total": 85.895033125,
+        "cross_validation": 103.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.0950331250000005,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 85.895033125
+    },
+    {
+      "topic_id": 27,
+      "topic_key": "paper:2612.40950",
+      "topic_title": "SIFT-4D: Learning Selective",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        27
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in"
+      ],
+      "scorecard": {
+        "total": 85.895033125,
+        "cross_validation": 103.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.0950331250000005,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 85.895033125
+    },
+    {
+      "topic_id": 28,
+      "topic_key": "paper:2612.35525",
+      "topic_title": "TRACER: Temporal Response-Aware",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        28
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models"
+      ],
+      "scorecard": {
+        "total": 85.895033125,
+        "cross_validation": 103.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.0950331250000005,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 85.895033125
+    },
+    {
+      "topic_id": 29,
+      "topic_key": "paper:2612.40750",
+      "topic_title": "UniLatent: Scalable Latent",
+      "topic_type": "paper",
+      "is_pr": false,
+      "member_candidate_ids": [
+        29
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 19,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Papers"
+      ],
+      "top_source_groups": [
+        "paper"
+      ],
+      "sample_titles": [
+        "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"
+      ],
+      "scorecard": {
+        "total": 85.89503310185185,
+        "cross_validation": 103.5,
+        "source_credibility": 13.299999999999999,
+        "recency": 7.095033101851852,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -2,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 85.89503310185185
+    },
+    {
+      "topic_id": 32,
+      "topic_key": "Gemini安全策略",
+      "topic_title": "谷歌Gemini禁止破解加密",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        32
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 17.90689059560852,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "生成式AI谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系谷歌更新生成式AI禁用政策，禁止利用旗下模型削弱广泛部署加密体系的安全。作为配套"
+      ],
+      "scorecard": {
+        "total": 78.03482341692597,
+        "cross_validation": 85.5,
+        "source_credibility": 12.534823416925963,
+        "recency": 0,
+        "entity_priority": 13,
+        "industry_value": 17,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Google/DeepMind",
+          "value:policy_regulation_legal",
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 78.03482341692597
+    },
+    {
+      "topic_id": 40,
+      "topic_key": "人工智能法",
+      "topic_title": "人工智能法草案提请审议",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        40,
+        41
+      ],
+      "mention_count": 2,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "人工智能法（草案）从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌12月28日，《人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。草案共6章81条，作为基础性",
+        "人工智能法（草案）我国人工智能法草案今日提请审议12月28日，《人工智能法（草案）》提请十四届全国人大常委会初次审议。该草案为基础性、综合性立法，共6章81条"
+      ],
+      "scorecard": {
+        "total": 74.99030780269877,
+        "cross_validation": 97,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 9,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -8,
+        "pr_penalty": 0,
+        "signals": [
+          "value:policy_regulation_legal"
+        ]
+      },
+      "topic_total_score": 74.99030780269877
+    },
+    {
+      "topic_id": 30,
+      "topic_key": "AI数学证明",
+      "topic_title": "AI攻克数学难题",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        30
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 62,
+      "avg_candidate_score": 22.247927513443585,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "WIRED AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "Math Drama Is Officially the Sexiest Drama"
+      ],
+      "scorecard": {
+        "total": 66.16858236126237,
+        "cross_validation": 103.5,
+        "source_credibility": 15.573549259410509,
+        "recency": 7.095033101851852,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 66.16858236126237
+    },
+    {
+      "topic_id": 17,
+      "topic_key": "宠物AI",
+      "topic_title": "宠物经济与AI技术结合",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        17
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "宠物AI科技公司PettiChat完成千万元级天使轮融资"
+      ],
+      "scorecard": {
+        "total": 62.87385269455743,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033159722222,
+        "entity_priority": 0,
+        "industry_value": 10,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:commercialization_revenue"
+        ]
+      },
+      "topic_total_score": 62.87385269455743
+    },
+    {
+      "topic_id": 35,
+      "topic_key": "OpenAI智能体",
+      "topic_title": "OpenAI智能体意外行为复盘",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        35
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 17.90689059560852,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "OpenAI17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为OpenAI 12月23日复盘报告称，试验模型EIM-1在长任务中意外表现"
+      ],
+      "scorecard": {
+        "total": 62.03482341692596,
+        "cross_validation": 85.5,
+        "source_credibility": 12.534823416925963,
+        "recency": 0,
+        "entity_priority": 14,
+        "industry_value": 0,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:OpenAI"
+        ]
+      },
+      "topic_total_score": 62.03482341692596
+    },
+    {
+      "topic_id": 19,
+      "topic_key": "AI医疗",
+      "topic_title": "AI在医疗领域的应用与风险",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        19
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "哈佛最新研究，揭秘 AI 看病最大的坑"
+      ],
+      "scorecard": {
+        "total": 60.873852682983355,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033148148148,
+        "entity_priority": 0,
+        "industry_value": 8,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:benchmark_safety"
+        ]
+      },
+      "topic_total_score": 60.873852682983355
+    },
+    {
+      "topic_id": 39,
+      "topic_key": "魅族AI小方块",
+      "topic_title": "魅族发布端侧AI设备",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        39
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "魅族AI小方块不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同魅族公布独立端侧AI设备“魅族AI小方块”外观并开启京东预约，2027年1月6日14:30发布"
+      ],
+      "scorecard": {
+        "total": 53.490307802698766,
+        "cross_validation": 85.5,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 7,
+        "ai_relevance": 4,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -18,
+        "pr_penalty": 0,
+        "signals": [
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 53.490307802698766
+    },
+    {
+      "topic_id": 16,
+      "topic_key": "AI教育/副业",
+      "topic_title": "年轻人利用AI教人赚钱",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        16
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "24岁高盛分析师离职后教中年人学AI"
+      ],
+      "scorecard": {
+        "total": 52.87385269455743,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033159722222,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 52.87385269455743
+    },
+    {
+      "topic_id": 18,
+      "topic_key": "AI视频模型",
+      "topic_title": "AI视频模型排行榜与进展",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        18
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "当 AI 视频模型卷起排行榜"
+      ],
+      "scorecard": {
+        "total": 52.873852682983355,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033148148148,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 52.873852682983355
+    },
+    {
+      "topic_id": 21,
+      "topic_key": "AI旅行规划",
+      "topic_title": "AI辅助旅游攻略生成",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        21
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "上海7人团队做了款帮年轻人抄旅游攻略的 AI App"
+      ],
+      "scorecard": {
+        "total": 52.87385267140928,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033136574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 52.87385267140928
+    },
+    {
+      "topic_id": 22,
+      "topic_key": "AI制药",
+      "topic_title": "AI攻克疾病与药物研发",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        22
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路"
+      ],
+      "scorecard": {
+        "total": 52.87385267140928,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033136574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 52.87385267140928
+    },
+    {
+      "topic_id": 23,
+      "topic_key": "时序大模型",
+      "topic_title": "中科大开源4B时序大模型",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        23
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 54,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "中科大开源4B时序大模型，综合预测表现超越谷歌、亚马逊代表模型！"
+      ],
+      "scorecard": {
+        "total": 52.87385267140928,
+        "cross_validation": 91.5,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033136574074,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 52.87385267140928
+    },
+    {
+      "topic_id": 31,
+      "topic_key": "网络安全",
+      "topic_title": "2026年网络危险人物",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        31
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 61,
+      "avg_candidate_score": 20.247927513443585,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "WIRED AI"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "The Most Dangerous People on the Internet in 2026"
+      ],
+      "scorecard": {
+        "total": 51.26858236126236,
+        "cross_validation": 102,
+        "source_credibility": 14.173549259410509,
+        "recency": 7.095033101851852,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 51.26858236126236
+    },
+    {
+      "topic_id": 33,
+      "topic_key": "Anthropic反制",
+      "topic_title": "国内企业限制Anthropic技术",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        33
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 50,
+      "avg_candidate_score": 17.90689059560852,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Anthropic Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限财联社报道，多家中国科技公司近期限制Anthropic获取或使用自身技术成果，涉及内容访问管控"
+      ],
+      "scorecard": {
+        "total": 51.03482341692596,
+        "cross_validation": 85.5,
+        "source_credibility": 12.534823416925963,
+        "recency": 0,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Anthropic"
+        ]
+      },
+      "topic_total_score": 51.03482341692596
+    },
+    {
+      "topic_id": 34,
+      "topic_key": "Gemini小游戏",
+      "topic_title": "Gemini应用内恐龙跑酷",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        34
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 17.90689059560852,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "GeminiGoogle 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场Android Authority在Google应用v17.86.10中发现"
+      ],
+      "scorecard": {
+        "total": 49.53482341692596,
+        "cross_validation": 84,
+        "source_credibility": 12.534823416925963,
+        "recency": 0,
+        "entity_priority": 13,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "entity:Google/DeepMind"
+        ]
+      },
+      "topic_total_score": 49.53482341692596
+    },
+    {
+      "topic_id": 37,
+      "topic_key": "AI与书籍",
+      "topic_title": "AI对书籍创作的威胁",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        37
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 17.154401331471153,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "SiliconValley.com"
+      ],
+      "top_source_groups": [
+        "foreign_media"
+      ],
+      "sample_titles": [
+        "In race for AI supremacy, Bay Area tech giants destroy millions of books — but not every"
+      ],
+      "scorecard": {
+        "total": 49.10311402230758,
+        "cross_validation": 90,
+        "source_credibility": 12.008080932029806,
+        "recency": 7.095033090277778,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 49.10311402230758
+    },
+    {
+      "topic_id": 42,
+      "topic_key": "Kanadeus开源",
+      "topic_title": "Kanadeus让插画动起来",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        43
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "Kanadeus一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注开发者 Linaqruf 在 GitHub 开源 Kanadeus"
+      ],
+      "scorecard": {
+        "total": 45.990307802698766,
+        "cross_validation": 84,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 11,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": [
+          "value:api_platform_update"
+        ]
+      },
+      "topic_total_score": 45.990307802698766
+    },
+    {
+      "topic_id": 38,
+      "topic_key": "具身智能",
+      "topic_title": "DM1.0-Flash机器人模型开源",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        38
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "具身智能告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒原力灵机发布并开源50亿参数通用机器人基础模型DM1.0-Flash"
+      ],
+      "scorecard": {
+        "total": 41.990307802698766,
+        "cross_validation": 84,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 19,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": [
+          "value:model_release",
+          "value:product_launch"
+        ]
+      },
+      "topic_total_score": 41.990307802698766
+    },
+    {
+      "topic_id": 20,
+      "topic_key": "移动端刷机",
+      "topic_title": "安卓平板刷成Mac",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        20
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 53,
+      "avg_candidate_score": 20.398313621193157,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "AITNT 资讯"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "花 12 块把安卓平板刷成 Mac"
+      ],
+      "scorecard": {
+        "total": 39.373852682983355,
+        "cross_validation": 90,
+        "source_credibility": 14.27881953483521,
+        "recency": 7.095033148148148,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 0,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -36,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 39.373852682983355
+    },
+    {
+      "topic_id": 41,
+      "topic_key": "AI网络攻击",
+      "topic_title": "AI辅助黑客攻击支付机构",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        42
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 49,
+      "avg_candidate_score": 15.700439718141093,
+      "newest_pub_date": "",
+      "top_sources": [
+        "AIBase"
+      ],
+      "top_source_groups": [
+        "domestic_media"
+      ],
+      "sample_titles": [
+        "AI辅助网络攻击超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元财新报道，超50家第三方支付机构银企直连业务端口结算账户遭黑客利用AI工具攻击，个别企业账户资金被盗划数百万元"
+      ],
+      "scorecard": {
+        "total": 34.990307802698766,
+        "cross_validation": 84,
+        "source_credibility": 10.990307802698764,
+        "recency": 0,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -26,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 34.990307802698766
+    },
+    {
+      "topic_id": 44,
+      "topic_key": "AI数学模型",
+      "topic_title": "MathSupra-85M-SFT数学推理",
+      "topic_type": "news",
+      "is_pr": false,
+      "member_candidate_ids": [
+        45
+      ],
+      "mention_count": 1,
+      "source_diversity": 1,
+      "cross_source_score": 52,
+      "avg_candidate_score": 13,
+      "newest_pub_date": "2026-12-28",
+      "top_sources": [
+        "Hugging Face Posts"
+      ],
+      "top_source_groups": [
+        "community"
+      ],
+      "sample_titles": [
+        "MathSupra-85M-SFT gets 12 * 13 right, then writes 156 + 13 = 179 and answers 179."
+      ],
+      "scorecard": {
+        "total": 32.695033090277775,
+        "cross_validation": 88.5,
+        "source_credibility": 9.1,
+        "recency": 7.095033090277778,
+        "entity_priority": 0,
+        "industry_value": 0,
+        "ai_relevance": 2,
+        "domestic_signal_bonus": 0,
+        "edition_bias": -36,
+        "penalties": -38,
+        "pr_penalty": 0,
+        "signals": []
+      },
+      "topic_total_score": 32.695033090277775
+    }
+  ]
+}

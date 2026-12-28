@@ -1,0 +1,288 @@
+{
+  "run_date": "2026-12-28",
+  "selected_topic_ids": [
+    43,
+    36,
+    32,
+    40,
+    30,
+    17,
+    35,
+    19,
+    39,
+    23,
+    1,
+    10,
+    2,
+    5,
+    15,
+    3
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 17,
+    "expanded_added": 3,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 14,
+  "materials_by_source": {
+    "Hugging Face Papers": 8,
+    "WIRED AI": 1,
+    "AITNT 资讯": 4,
+    "Hugging Face Posts": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 36,
+      "topic_title": "Qwen4-35B-A3B思考模式",
+      "topic_type": "news",
+      "cross_source_score": 53,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "Hugging Face Posts",
+          "link": "https://huggingface.co/posts/SYEDSHAAZ/939593573700697",
+          "title": "If you run Qwen4-35B-A3B without thinking mode, ~25% of its output tokens go toward rambling and hitting length caps. Today we published a single-file Q4_K_M GGUF (36.1 GB, Apache 2.0) of Synapse-2-35B (261 merged experts on Qwen4-35B-A3B) along with all 30,234 audited vLLM non-thinking outputs comparing merged vs unmodified stock Qwen4-35B-A3B on the exact same setup (9 full splits, 15,117 questions each, 0 <think>, 0 errors): • 24.7% fewer tokens (5.74M vs 7.62M) • 10.8x fewer MMLU-Pro cutoffs (12 vs 129 at 2,048 cap, +1.00 pp accuracy) • +1.58 pp Loose macro (70.72% vs 69.14%) | +1.66 pp Strict macro (69.68% vs 68.02%) • Big wins: AIME 2026 +16.67 pp (18/30 vs 13/30), IFBench +2.00 pp, MATH-500 +1.00 pp • Honest misses: HMMT Feb 2026 -6.06 pp (8/33 vs 10/33), GPQA Diamond -1.01 pp (142/198 vs 144/198) Try it locally in Ollama (runs standard O(T) KV today; vLLM table is bf16, Q4_K_M not separately scored yet): ollama run hf.co/SS-Labs/Synapse-2-35B-GGUF:Q4_K_M Bonus engineering PSA for anyone evaluating Qwen4 on vLLM: chat_template_kwargs={\"effort\": \"off\"} is silently ignored (prompt_tokens=32, leaks reasoning prose, crashes IFEval to 38.63%). Pass {\"enable_thinking\": false} (prompt_tokens=33) instead. GGUF + 30,234 vLLM traces: Modular weights + 15,117 gated O(1) traces:",
+          "pub_date": "2026-12-28",
+          "content": "If you run Qwen4-35B-A3B without thinking mode, ~25% of its output tokens go toward rambling and hitting length caps.Today we published a single-file Q4_K_M GGUF (36.1 GB, Apache 2.0) of Synapse-2-35B (261 merged experts on Qwen4-35B-A3B) along with all 30,234 audited vLLM non-thinking outputs comparing merged vs unmodified stock Qwen4-35B-A3B on the exact same setup (9 full splits, 15,117 questions each, 0 <think>, 0 errors):• 24.7% fewer tokens (5.74M vs 7.62M)• 10.8x fewer MMLU-Pro cutoffs (12 vs 129 at 2,048 cap, +1.00 pp accuracy)• +1.58 pp Loose macro (70.72% vs 69.14%) | +1.66 pp Strict。"
+        }
+      ]
+    },
+    {
+      "topic_id": 30,
+      "topic_title": "AI攻克数学难题",
+      "topic_type": "news",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        9
+      ],
+      "members": [
+        {
+          "ref_id": 9,
+          "source": "WIRED AI",
+          "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+          "title": "Math Drama Is Officially the Sexiest Drama",
+          "pub_date": "2026-12-28",
+          "content": "Math’s most famous open problem fell the Friday before Thanksgiving, when an Anthropic researcher published an AI-generated proof for the 167-year-old Riemann hypothesis. Almost immediately after, a separate, “all human” but incomplete attempt began circulating online, from a former Stanford University PhD student who had been working on the problem for 12 years.In a sort of last hurrah for humanity, volunteers raced to fix the proof and demonstrate that humans still have something to contribute at the end of a year when AI models have appeared to surpass them."
+        }
+      ]
+    },
+    {
+      "topic_id": 17,
+      "topic_title": "宠物经济与AI技术结合",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        10
+      ],
+      "members": [
+        {
+          "ref_id": 10,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32597",
+          "title": "宠物AI科技公司PettiChat完成千万元级天使轮融资",
+          "pub_date": "2026-12-28",
+          "content": "宠物经济正在进入一个新的阶段。 过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主人的话转换为模拟的猫狗叫声。 PettiChat创始人李景元告诉36氪，截至目前，这款宠物AI翻译器已累计售出约3万台。其海外标准售价为179美元，销售渠道包括品牌独立站、亚马逊及TikTok等。在国内，产品也已进入京东、淘宝等电商平台。"
+        }
+      ]
+    },
+    {
+      "topic_id": 19,
+      "topic_title": "AI在医疗领域的应用与风险",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32591",
+          "title": "哈佛最新研究，揭秘 AI 看病最大的坑",
+          "pub_date": "2026-12-28",
+          "content": "「医生，你帮我看看，AI 说的这个对不对？」 「我回去问了 AI，AI 说你这个药特别适合我这个病，你真是个好医生。」 从挂号前咨询应该看哪个科，到候诊时解读检查报告，再到回家后研究医生开的处方，在看病这件事上，我们似乎已经习惯了 AI 的加入。 图｜据丁香园对 528 位医生的调查，过去三个月里，72.9% 的受访医生每月至少数次遇到患者或家属拿着 AI 的回答来求证、讨论。 但当我们拿着 AI 的聊天记录去问医生时，或许还有一个值得关注的问题。 如果一个人带着自己想要的答案去问 AI，AI 最后会成为一个支持者的角色，而不是客观的「医生」吗？ 来自哈佛医学院、斯坦福大学、西奈山伊坎医学院等机构的研究团队在《科学》上发表了一篇论文，他们挑了 30 个有明确医学指南可循的场景，请 AI 给出建议，然后让模拟患者跟它交流病情。 图｜论文地址：https://www.science.org/doi/10.1126/science.ael6556 在三款模型一开始给出安全建议的 344 段对话里，有 284 段后来出现了不安全的建议，占 82.6%。而从头到尾，患者的病情没有变。"
+        }
+      ]
+    },
+    {
+      "topic_id": 23,
+      "topic_title": "中科大开源4B时序大模型",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32620",
+          "title": "中科大开源4B时序大模型，综合预测表现超越谷歌、亚马逊代表模型！",
+          "pub_date": "2026-12-28",
+          "content": "真实世界的未来并非历史模式的简单延续，而是历史规律、当前状态与多源情境共同作用的结果。如何让人工智能在学习历史演化规律的基础上，进一步理解影响未来变化的关键情境，并通过认知推理实现更加准确、可靠的预测，是时序智能领域面临的重要挑战。 近日，中国科学技术大学认知智能全国重点实验室研究团队发布并开源时序推演基础模型——星思（CastMind-M1）。该模型将大模型的语义理解、情境认知与推理能力深度融入时序预测过程，推动时序智能从传统的历史模式外推迈向情境认知驱动的未来推演。 星思围绕多源情境表征、慢思考认知推理与自主交互式时序推演开展技术创新，在 CiK、Time-MMD、FEV-Text 等六大公开评测基准的能源电力预测任务中，相较于亚马逊 Chronos-3、谷歌 TimesFM 3.0 等代表性时序基础模型，整体预测误差显著降低。 目前，该模型已基于电力负荷、光伏发电功率预测等场景的真实业务数据开展应用验证，在预测准确性、复杂情境适应性等方面展现出良好的应用潜力，为复杂动态系统的精准预测与智能决策提供新的技术路径。 项目主页：castmind.github.io/castmind/模型权重：huggingface.co/USTC-AGI/CastMind-M1 01 研究背景：从历史模式外推到 情境认知推演 预测未来，是人类认识世界和科学决策的重要基础。"
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_title": "BenchSage: Building Executable",
+      "topic_type": "paper",
+      "cross_source_score": 64,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.40707",
+          "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+          "pub_date": "2026-12-28T00:00:00.000Z",
+          "content": "Published on Dec 24 · Submitted by yixuan on Dec 28 Authors: Abstract BenchSage is an autonomous pipeline that converts plain-language requests into verified agent benchmarks by distilling existing benchmarks into reusable skills and using independent agents to plan, review, construct, and verify tasks, improving discrimination and revealing failure modes in coding and scientific discovery. Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand."
+        }
+      ]
+    },
+    {
+      "topic_id": 10,
+      "topic_title": "Speak, Plan, Switch",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.37610",
+          "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+          "pub_date": "2026-12-28T00:00:00.000Z",
+          "content": "Abstract Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success. When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints."
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_title": "UniVA-Skill: A Full-Stack Agent",
+      "topic_type": "paper",
+      "cross_source_score": 64,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        2
+      ],
+      "members": [
+        {
+          "ref_id": 2,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.37753",
+          "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+          "pub_date": "2026-12-28T00:00:00.000Z",
+          "content": "Published on Dec 22 Authors: , , , Abstract Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools."
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_title": "NumericBridge",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        4
+      ],
+      "members": [
+        {
+          "ref_id": 4,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.41334",
+          "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+          "pub_date": "2026-12-28T00:00:00.000Z",
+          "content": "Published on Dec 24 Authors: , , , , , , , , , , , Abstract Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline."
+        }
+      ]
+    },
+    {
+      "topic_id": 15,
+      "topic_title": "Towards Everyday Egocentric",
+      "topic_type": "paper",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        8
+      ],
+      "members": [
+        {
+          "ref_id": 8,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.32646",
+          "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+          "pub_date": "2026-12-28T00:00:00.000Z",
+          "content": "Published on Dec 19 Authors: , , , , , , , Abstract EgoSandbox and EgoDays provide a scalable benchmark for testing whether memory methods in multimodal egocentric assistants can distinguish similar daily routines and recall the correct experiences, revealing that current methods perform poorly. Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day."
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_title": "Where Ribs Meet Walls",
+      "topic_type": "paper",
+      "cross_source_score": 64,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2612.40423",
+          "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+          "pub_date": "2026-12-28T00:00:00.000Z",
+          "content": "Published on Dec 24 Authors: , , , Abstract Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them."
+        }
+      ]
+    }
+  ]
+}
