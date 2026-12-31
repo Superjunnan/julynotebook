@@ -1,0 +1,378 @@
+{
+  "run_date": "2026-12-31",
+  "selected_topic_ids": [
+    74,
+    76,
+    64,
+    69,
+    63,
+    53,
+    67,
+    72,
+    65,
+    66,
+    5,
+    7,
+    18,
+    20,
+    15,
+    8
+  ],
+  "deep_read_plan_stats": {
+    "selected_topic_count": 16,
+    "base_members_added": 16,
+    "expanded_added": 4,
+    "dropped_by_time": 0,
+    "dropped_by_domain_cap": 0,
+    "dropped_by_missing_date": 0,
+    "dropped_by_stale_arxiv": 0,
+    "soft_min_target": 20,
+    "soft_max_target": 25,
+    "final_targets": 20,
+    "global_cap": 30
+  },
+  "deep_read_links": 20,
+  "materials_total": 20,
+  "materials_windowed": 20,
+  "materials_usable": 19,
+  "materials_by_source": {
+    "arXiv cs.AI": 9,
+    "Hugging Face Papers": 1,
+    "Latent Space": 1,
+    "WIRED AI": 1,
+    "AITNT 资讯": 6,
+    "爱范儿早报": 1
+  },
+  "topic_dossiers": [
+    {
+      "topic_id": 76,
+      "topic_title": "华为2026年业绩与鸿蒙生态",
+      "topic_type": "news",
+      "cross_source_score": 54,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        19
+      ],
+      "members": [
+        {
+          "ref_id": 19,
+          "source": "爱范儿早报",
+          "link": "https://www.ifanr.com/1705509#__brief-1",
+          "title": "华为预计 2026 年销售收入突破万亿元，鸿蒙手机、平板和 PC 合计超 1 亿台",
+          "pub_date": "2026-12-31",
+          "content": "📱华为预计 2026 年销售收入突破万亿元，鸿蒙手机、平板和 PC 合计超 1 亿台 💬微信聊天记录云备份功能曝光 🛡️曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 🧠超 1.8 万个 GitHub 仓库采用「拒绝 Claude」许可 🤝马斯克称特斯拉已与 Anthropic 签下长期使用协议 🏢福特中国新设总裁和首席营销官，杨博、贾鸣镝将分别出任 💼Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 ✨曝字节拟在春节前后推出 Seedance 3.0，生成视频后能接着聊、逐处改 🧠高盛预计，AI 相关安全支出年增速或达 45% 至 50% 🤖元点交付第 5000 台人形机器人 M1，首次开放苏州量产工厂 📱中兴旗下申启纪元独立运作，倪飞透露正推进搭载豆包手机助手的新品 💾王兴兴旗下两家企业成立上海长昇科技，经营范围含生物医学工程和芯片设计 🌐香港金管局公布 AI 网络防卫案例，拟明年选取部分方案测试 🧠Google 将从 Pixel 10 和 11 系列移除 AI 拍照教练 🏛️平台经济首个强制性国标发布，商家资质不能藏在多层跳转后 🏢中兴通讯董事长方榕：如何把规模增长转化为利润，是中兴必须回答的问题 💡微软 AI 负责人预测，明年可能发生严重的 AI 失控事件 🎮米哈游《雨之城》、腾讯《。"
+        }
+      ]
+    },
+    {
+      "topic_id": 64,
+      "topic_title": "AI Agent推理节点与算力消耗",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        15
+      ],
+      "members": [
+        {
+          "ref_id": 15,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32705",
+          "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
+          "pub_date": "2026-12-31",
+          "content": "智能体正推动通算、智算、存储高效协同 OpenRouter汇总了2025年12月至2026年11月的调用数据发现，过去12个月其总Token消耗量达到3130万亿，同比暴涨25倍。 Token使用量爆发的首要原因，是具备自主能力的智能体走上台前，模型不再局限于单轮文本对话，而是具备规划、调用工具、处理超长上下文的能力。 这样的变化，正在重新定义算力消耗的底层逻辑。 在Agentic时代算力底座这个系列专题中，我们用一条公式概括了智能体时代的资源消耗规律：Token消耗量≈多智能体协同×单智能体资源消耗×单任务执行次数。 正如前文所述，智能体的核心特点，就是需要持续、反复地推理，其在执行任务时需要拆解目标任务、挑选并调用工具、接收工具返回结果、校验信息、复盘判断偏差，再重新规划下一步动作、发起新一轮调用，循环往复，直到完成目标、交付最终结果。整个链条里，每一轮循环，都要重新回到大模型完成一次思考与决策。 基于此，我们沿着智能体思考、编排、推理、记忆再到执行的完整运行链路，去探讨异构算力分工、安全隔离、分层存储、交付形态、全栈可控这些支撑Agent落地的底层命题。 在前序篇章里，我们已经先后拆解了记忆底座、沙箱调度节点两大关键模块。顺着这条主线往下，今天我们要回答一个核心问题：承载智能体思考、编排与执行的AI算力单元，究竟要具备什么样的能力，才能扛住Agent工作流的全新压力？"
+        }
+      ]
+    },
+    {
+      "topic_id": 69,
+      "topic_title": "AI Agents在医疗领域的应用",
+      "topic_type": "news",
+      "cross_source_score": 63,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        11
+      ],
+      "members": [
+        {
+          "ref_id": 11,
+          "source": "Latent Space",
+          "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+          "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "pub_date": "2026-12-31",
+          "content": "Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare. Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared device that lets patients check their blood counts at home. Then they offered to help doctors bill for it."
+        }
+      ]
+    },
+    {
+      "topic_id": 63,
+      "topic_title": "AI Agent化趋势",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        16
+      ],
+      "members": [
+        {
+          "ref_id": 16,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32710",
+          "title": "整个世界都已经 Agent 化了，本月值得关注的 12 款 AI 产品",
+          "pub_date": "2026-12-31",
+          "content": "整个世界都已经 Agent 化了。 这是 12 月份我们聊过的这些 AI 产品，给我们的最大感受。 做 Personal Agent 的团队里，有人在尝试用语音重新设计 AI 助手，有人把主要精力放在了判断用户下一步该做什么上，还有人专门给金融顾问、保险经纪人做了一个管理客户关系的 Agent。 有意思的是，很多创业者在设计产品时，已经默认用户手里有了一个，甚至好几个 Agent。 有人让不同的 Agent 共享历史对话，有人让 Claude 和 Codex 共用一台电脑。过去，买数据、订阅服务要人去看文档、签合同、付费，现在也有团队开始为 Agent 设计一套查找数据、询价和支付的流程。 连做游戏的团队也在考虑这件事。既然很多开发者已经在用 Codex 写代码，能不能直接给 Codex 配一套游戏开发工具，让它自己生成素材、操作游戏引擎、运行和调试游戏？ 这个月，我们选了 12 款产品，推荐给大家。 01Personal Agent，创业者都在从哪里切入？ Orilo：百川智能联合创始人焦可，做了一款语音版 Personal Agent 产品官网：orilo.live 做过 AI 电台「来福」的 Echotime 团队，最近发布了一款语音版 Personal Agent Orilo。团队创始人是百川智能联合创始人焦可。"
+        }
+      ]
+    },
+    {
+      "topic_id": 53,
+      "topic_title": "蛋白质设计与大模型进展",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        13
+      ],
+      "members": [
+        {
+          "ref_id": 13,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32700",
+          "title": "1.38亿条抗体序列！中国AI团队亮出「秘密武器」，让AI从读懂抗体走向主动设计",
+          "pub_date": "2026-12-31",
+          "content": "科技巨头，正在加速杀入蛋白质设计领域。 Anthropic公布Claude从头设计蛋白质结合分子的研究成果，在15个目标中，成功为14个目标设计出结合分子。 OpenAI也不甘落后，GPT-6.2开始展示蛋白质设计能力，不仅能够设计新的蛋白质结合分子，还尝试重新设计抗体。 与此同时，AI制药公司的商业合作也在持续升温。Chai Discovery接连与诺华、吉利德等跨国药企达成合作，AI设计平台开始接受大型药企的实验评估，并逐步进入早期研发流程。 但一个问题也随之浮现：AI已经能够设计新的蛋白质，甚至尝试改造抗体，距离真正理解抗体的独特规律，并生成值得实验验证的候选药物，还有多远？ 这正是AI抗体研发需要进一步突破的方向。 近日，AI原生TechBio公司极昼生科推出多项抗体研发研究成果，涵盖数据构建、模型评估与抗体生成。其中，VHHlex负责学习抗体序列特征，VHHCompass建立模型评估体系，VHHCast则进一步探索根据目标抗原直接生成完整单域抗体序列。 图：极昼生科技术报告 从让AI读懂已有抗体序列，到根据目标抗原生成新的候选分子，极昼生科试图推动AI抗体研发从序列分析走向主动设计，为抗体发现探索新的技术路径。 1.38亿条序列构建AI抗体研发的数据底座 AI抗体研发，模型参数并不是唯一的竞争力。"
+        }
+      ]
+    },
+    {
+      "topic_id": 67,
+      "topic_title": "AI造抗体大模型公司",
+      "topic_type": "news",
+      "cross_source_score": 56,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        14
+      ],
+      "members": [
+        {
+          "ref_id": 14,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32709",
+          "title": "上海跑出一家「AI造抗体大模型」公司，复旦长江学者领衔，复旦科创浦东创投领投",
+          "pub_date": "2026-12-31",
+          "content": "抗体及生物大分子药物已经占据全球医药市场约四分之一至三分之一份额，可直到今天，发现一款新抗体的底层逻辑依然像在海底捞针。研发团队通常要向动物免疫、构建庞大的天然免疫库，再耗费数月甚至数年做海量实验筛选，一旦碰上结构隐蔽的“难成药靶点”或全新抗原表位，这套老办法往往直接失灵。 近几年，生成式 AI 冲进了生物医药赛道，却很快撞上另一道现实断层：纯互联网算法团队手握大模型，却缺高质量的真实湿实验数据，算出来的抗体常常纸面亲和力极高、一进实验室就聚沉失效；而传统生物药企坐拥免疫学积累，又很难从底层重构 AI 智药基础设施。 2026 年 12 月 16 日，成立不到三个月的上海浦东新锐 复创智源（上海复创智源科技有限公司）宣布完成种子轮融资，由复旦科创领投、浦东创投共同领投，德同资本与仟港汇跟投。这家依托上海创智学院与复旦大学孵化的公司，由连续孵化三家生物医药企业的复旦教授应天雷领衔，试图用 MOBIUS 生物智药大模型 叠加自研 AURORA 全自动高通量实验平台，把抗体研发从“被动盲筛”彻底改写成“干湿闭环主动设计”。 ｜当抗体发现不再受限于天然免疫库的运气，谁能把生物智药大模型与自动化湿实验咬合成飞轮，谁就握住了下一代免疫新药的造物尺。 01 · 行业困局撑起全球近三分之一药市的抗体药，为什么依然绕不开“大海捞针”的死结？"
+        }
+      ]
+    },
+    {
+      "topic_id": 72,
+      "topic_title": "AI医疗记录助手护士视角",
+      "topic_type": "news",
+      "cross_source_score": 62,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        12
+      ],
+      "members": [
+        {
+          "ref_id": 12,
+          "source": "WIRED AI",
+          "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+          "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+          "pub_date": "2026-12-31",
+          "content": "This article is republished from The Conversation under a Creative Commons license.Imagine you’re recovering from surgery in the hospital. Your nurse comes in to check your incision, takes out a hospital-provided smartphone, and asks if it’s OK to record your conversation using an AI scribe. The nurse explains that this software listens as the two of you talk and uses artificial intelligence to draft notes for your medical record, so nurses can spend less time typing.Seems harmless, so you agree."
+        }
+      ]
+    },
+    {
+      "topic_id": 65,
+      "topic_title": "AI硬件设备Echo知音豆评测",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        17
+      ],
+      "members": [
+        {
+          "ref_id": 17,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32694",
+          "title": "戴着这颗不到 9g 的Echo知音豆生活了两周，我第一次觉得 AI 真的认识我了",
+          "pub_date": "2026-12-31",
+          "content": "过去两年，大多数人对AI的认知仍停留在对话框：打字提问，接收答案。工具很好用，但却始终隔着一层屏幕。 通用大模型像一个聪明的陌生人，它读过全世界的书，比爱因斯坦还聪明，却可能连你昨天跟朋友谈了什么、上周见过哪些人、过去一年在忙什么，都一无所知。 我们最近体验的Echo知音豆（也被用户称为Echo录音豆），一款以声音为感知入口的个人AI Agent硬件，试图让AI跳出屏幕，倾听现实世界里的对话、灵感与日常碎片。 当前市面上的大部分 AI 产品都在强调「效率」和「生产力」。但能真正进入每个人生活的 AI，几乎还是一片空白。 Echo录音豆背后的公司「暂得于己」WithEcho正是瞄准了这片蓝海。这种选择和创始人邹皓的过往经历不无关系。 ▲「暂得于己」WithEcho创始人邹皓 邹皓是人大的文学博士，曾在金山、智谱、百度担任产品经理，他给公司起名为「暂得于己」，名字取自王羲之的《兰亭集序》；英文名Echo意为回响——希望那些一闪而过的灵感、重要的讨论和微妙的情绪，不再随风消散。 使用Echo的这段时间，我已经忘了说过多少句「wow~」了。回过头看，它不仅是一个「生活记忆体」，还让我重新理解了自己。 当现实世界的声音源源不断输入，生活本身就变成了AI的提示词。这或许是个人AI伙伴的另一种实现路径。"
+        }
+      ]
+    },
+    {
+      "topic_id": 66,
+      "topic_title": "B站AI评测挑战赛",
+      "topic_type": "news",
+      "cross_source_score": 55,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        18
+      ],
+      "members": [
+        {
+          "ref_id": 18,
+          "source": "AITNT 资讯",
+          "link": "https://aitntnews.com/newDetail.html?newId=32696",
+          "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+          "pub_date": "2026-12-31",
+          "content": "现在小年轻们评测AI能力的姿势，真是又野又下饭。 让全球顶尖AI通通化身奸商来玩《和珅造桥》，这你不炸了吗？？？ 前情提要，“和珅造桥”是B站游戏区的传统艺能。玩《桥梁建造师》（Poly Bridge），给十万块预算，恨不得花五千块把桥修好，剩下九万五全揣自己兜里。 至于桥的质量嘛，车过去之前别塌就行 如今，UP主@喵了个猫了个咪了个猫（以下简称喵了个咪）把这门手艺传给了9个AI大模型，限时90分钟，比比谁最会省工程款。 负责验收工程的是物理引擎，谁来打招呼都不好使。 更损的是，9位承包商还得各自设计一辆捣蛋车，去把别家的桥给创飞。 我们找喵了个咪一打听，才知道这期拿下551.3万播放的视频，居然是临时凑出来的周更。 他本来等着GPT和Claude发新模型做测评，结果等到周五晚上，俩模型一个都没发。 大厂可以鸽，UP主不能鸽啊。 在B站，掐着日子等新模型发版的UP主还有一大群。11月以来，GPT-6.3 Astra、Claude Opus 5.6、MiniMax M4等接连发布，技术报告还没捂热，最快两小时就有UP主交出了实测视频。 最近，B站聚合UP主自制大模型同题PK测评内容的专区“AI无限竞技场”升级了大模型评测榜单，细分出编程开发、画面生成、实用提效三大场景，顺着排名还能找到UP主的原始实测视频。 与此同时，B站“AI无限竞技场”还发布了2026年度AI测评趋势观察。"
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_title": "MICAR-bench: Multi-scenario",
+      "topic_type": "paper",
+      "cross_source_score": 65,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        1
+      ],
+      "members": [
+        {
+          "ref_id": 1,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.48363",
+          "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation. They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details. We introduce MICAR-bench (Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark), a benchmark of 1,000 Chinese-language tasks grounded in five fictional user profiles, life-event timelines, and 300 simulated trips."
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_title": "Win the Whole",
+      "topic_type": "paper",
+      "cross_source_score": 65,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        2
+      ],
+      "members": [
+        {
+          "ref_id": 2,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.47318",
+          "title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System",
+          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Multi-agent systems are a powerful paradigm for tackling complex tasks by coordinating specialized large language model (LLM) agents that reason independently toward shared goals. Compared to a single model, hosting multiple foundation models simultaneously imposes severer GPU memory bottlenecks, especially at the edge. However, existing compression techniques mainly consider isolated models, ignoring the interplay among different models within the system. We first study why multi-agent compression should be optimized jointly at the system level."
+        }
+      ]
+    },
+    {
+      "topic_id": 18,
+      "topic_title": "ProtoGuard: Safe and Token",
+      "topic_type": "paper",
+      "cross_source_score": 65,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        5
+      ],
+      "members": [
+        {
+          "ref_id": 5,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.48936",
+          "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance."
+        }
+      ]
+    },
+    {
+      "topic_id": 20,
+      "topic_title": "Same Agent, Same Task",
+      "topic_type": "paper",
+      "cross_source_score": 65,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        6
+      ],
+      "members": [
+        {
+          "ref_id": 6,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.47484",
+          "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:The same coding agent, run five times on the same task, often succeeds in some runs and fails in others. On public leaderboard data with five runs per agent and task (two SWE-rebench sets with 48 configurations and the Terminal-Bench 2.0 leaderboard with 67), we audit which simple harness policies recover that variance with the agent's model held fixed, comparing each finding with a null model or noise baseline."
+        }
+      ]
+    },
+    {
+      "topic_id": 15,
+      "topic_title": "Meta-Rubrics",
+      "topic_type": "paper",
+      "cross_source_score": 65,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        7
+      ],
+      "members": [
+        {
+          "ref_id": 7,
+          "source": "arXiv cs.AI",
+          "link": "https://arxiv.org/abs/2612.49083",
+          "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "content": "View PDF HTML (experimental) Abstract:Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success."
+        }
+      ]
+    },
+    {
+      "topic_id": 8,
+      "topic_title": "Harvesting SWE Benchmarks from",
+      "topic_type": "paper",
+      "cross_source_score": 65,
+      "mention_count": 1,
+      "source_count": 1,
+      "member_count": 1,
+      "refs": [
+        3
+      ],
+      "members": [
+        {
+          "ref_id": 3,
+          "source": "Hugging Face Papers",
+          "link": "https://huggingface.co/papers/2611.02440",
+          "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+          "pub_date": "2026-12-31T00:00:00.000Z",
+          "content": "Published on Dec 26 Authors: , , , , , , Abstract An automated framework harvests noisy developer-agent interaction logs into executable software engineering tasks with calibrated tests and rubrics, enabling reproducible evaluation of coding agents. Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries."
+        }
+      ]
+    }
+  ]
+}
